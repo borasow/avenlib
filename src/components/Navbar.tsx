@@ -86,18 +86,18 @@ export default function Navbar() {
   return (
     <nav
       className="w-full sticky top-0 z-50"
-      style={{ backgroundColor: "#F1EFE8", borderBottom: "0.5px solid #D3D1C7" }}
+      style={{ backgroundColor: "rgba(241,239,232,0.88)", backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)", borderBottom: "1px solid rgba(44,44,42,0.08)" }}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-3 md:py-5 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-6 py-3.5 md:py-4 flex items-center justify-between">
 
         {/* Logo */}
-        <Link href="/" className="flex items-center shrink-0">
+        <Link href="/" className="flex items-center shrink-0 mr-4">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-avenlib.png" alt="Avenlib" style={{ height: "clamp(60px, 10vw, 100px)", width: "auto" }} />
+          <img src="/logo-avenlib-nav.png" alt="Avenlib" style={{ height: "clamp(26px, 2.6vw, 32px)", width: "auto" }} />
         </Link>
 
         {/* Desktop */}
-        <div className="hidden xl:flex items-center gap-5 2xl:gap-8">
+        <div className="hidden xl:flex items-center gap-4 2xl:gap-7">
           {NAV_LINKS.slice(0, 3).map((l) => (
             <Link key={l.label} href={l.href} className="transition-opacity hover:opacity-70" style={linkStyle}>
               {l.label}

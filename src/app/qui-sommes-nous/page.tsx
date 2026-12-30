@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import BilanLink from "@/components/BilanLink";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -36,6 +37,9 @@ export default function PageQuiSommesNous() {
             En France, plus d&apos;une personne en emploi sur dix travaille à son compte, souvent sans filet. Avenlib existe pour que chacun sache où il en est, gratuitement.
           </p>
         </section>
+        <div className="max-w-5xl mx-auto px-6 pb-12">
+          <Image src="/photos/qui-sommes-nous.jpg" alt="Une indépendante réfléchit à son bureau, près d'une fenêtre" width={1400} height={933} className="w-full h-auto rounded-xl" sizes="(min-width: 1024px) 960px, 100vw" />
+        </div>
         <section className="max-w-3xl mx-auto px-6 pb-16 space-y-4">
           {BLOCS.map((b) => (
             <div key={b.t} className="rounded-3xl p-7" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>

@@ -23,10 +23,11 @@ export default function PageBanque() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Banque professionnelle
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Banque pro indépendant : quel compte choisir en 2026 ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -42,7 +43,7 @@ export default function PageBanque() {
               { chiffre: "68 %", label: "Des freelances insatisfaits de leur banque pro actuelle" },
               { chiffre: "72 h", label: "Ouverture d'un compte pro en ligne contre 3-4 semaines en agence" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageBanque() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -109,15 +110,15 @@ export default function PageBanque() {
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <div className="space-y-4">
                   <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
-                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Qonto — dès 9€/mois HT</p>
+                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Qonto : dès 9€/mois HT</p>
                     <p className="text-sm mt-1">La référence pour les freelances et TPE. Facturation intégrée, cartes Mastercard, export comptable automatique, IBAN français. Idéal pour les structures qui grandissent. Intégration native avec la plupart des logiciels comptables.</p>
                   </div>
                   <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
-                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Shine — gratuit ou dès 9€/mois</p>
+                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Shine : gratuit ou dès 9€/mois</p>
                     <p className="text-sm mt-1">Parfait pour les freelances solo. Accompagnement à la création d'entreprise, facturation, déclarations TVA simplifiées, épargne intégrée. L'offre gratuite couvre les besoins basiques.</p>
                   </div>
                   <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
-                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Blank — dès 9€/mois</p>
+                    <p className="font-semibold" style={{ color: "#2C2C2A" }}>Blank : dès 9€/mois</p>
                     <p className="text-sm mt-1">100% mobile, sans frais cachés. Idéal pour démarrer son activité ou les indépendants qui préfèrent la simplicité. Cartes Visa, virements SEPA instantanés, gestion des notes de frais.</p>
                   </div>
                 </div>
@@ -166,16 +167,16 @@ export default function PageBanque() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ta situation financière complète →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
               Le bilan Avenlib analyse 9 domaines de votre situation d'indépendant en 13 questions et vous oriente vers les meilleures solutions du marché, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

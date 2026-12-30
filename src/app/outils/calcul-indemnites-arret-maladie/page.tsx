@@ -19,8 +19,9 @@ export default function PageCalculateur() {
       <Navbar />
       <main style={{ backgroundColor: "#F1EFE8" }}>
         <section className="max-w-5xl mx-auto px-6 pt-16 pb-8">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>Outil gratuit</p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5" style={{ color: "#2C2C2A" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />Outil gratuit</p>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-5" style={{ color: "#2C2C2A" }}>
             Si tu tombes malade, tu touches combien ?
           </h1>
           <p className="text-lg leading-relaxed max-w-2xl" style={{ color: "#6B6B67" }}>
@@ -31,7 +32,7 @@ export default function PageCalculateur() {
           <Calculateur />
         </section>
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl p-8 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF", color: "#4B4B47" }}>
+          <div className="rounded-3xl p-8 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)", color: "#4B4B47" }}>
             <h2 className="text-xl font-bold" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
             <p>L&apos;indemnité journalière correspond à 1/730 de ton revenu annuel moyen des 3 dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 060 €), soit 65,84 € brut par jour au maximum. Elle démarre après 3 jours de carence.</p>
             <p>Pour un micro-entrepreneur, le revenu retenu est le chiffre d&apos;affaires moins l&apos;abattement forfaitaire (71 % vente, 50 % services, 34 % libéral BNC).</p>

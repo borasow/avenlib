@@ -22,14 +22,15 @@ export default function PagePrevoyance() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Prévoyance & protection
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Prévoyance indépendant : que se passe-t-il en arrêt maladie ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
-            Un salarié malade est indemnisé dès le 4e jour. Un indépendant, lui, peut attendre 3 mois sans rien. Cette réalité, peu de gens la connaissent — jusqu'au jour où elle les touche.
+            Un salarié malade est indemnisé dès le 4e jour. Un indépendant, lui, peut attendre 3 mois sans rien. Cette réalité, peu de gens la connaissent, jusqu'au jour où elle les touche.
           </p>
         </section>
 
@@ -41,7 +42,7 @@ export default function PagePrevoyance() {
               { chiffre: "3 jours", label: "De carence avant le début de l'indemnisation" },
               { chiffre: "12 mois", label: "D'affiliation continue nécessaires pour ouvrir droit aux indemnités" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -51,7 +52,7 @@ export default function PagePrevoyance() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -122,9 +123,9 @@ export default function PagePrevoyance() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires prévoyance recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Wemind</strong> — Prévoyance conçue pour les freelances, devis en 2 minutes, entre 50 et 100€/mois</li>
-                    <li><strong>April</strong> — Prévoyance arrêt maladie pour indépendants, dès 30€/mois</li>
-                    <li><strong>Swiss Life</strong> — Solutions prévoyance complètes TNS, entre 40 et 100€/mois</li>
+                    <li><strong>Wemind</strong> : prévoyance conçue pour les freelances, devis en 2 minutes, entre 50 et 100€/mois</li>
+                    <li><strong>April</strong> : prévoyance arrêt maladie pour indépendants, dès 30€/mois</li>
+                    <li><strong>Swiss Life</strong> : solutions prévoyance complètes TNS, entre 40 et 100€/mois</li>
                   </ul>
                 </div>
               </div>
@@ -170,8 +171,8 @@ export default function PagePrevoyance() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ta prévoyance gratuitement →
             </h2>
@@ -180,8 +181,8 @@ export default function PagePrevoyance() {
             </p>
             <Link
               href="/diagnostic"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }}
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }}
             >
               Évaluer ma prévoyance gratuitement <ArrowRight size={18} />
             </Link>

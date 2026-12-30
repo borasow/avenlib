@@ -23,10 +23,11 @@ export default function PagePortage() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Portage salarial
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Portage salarial freelance : la solution pour se lancer sans risque
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -38,11 +39,11 @@ export default function PagePortage() {
         <section className="max-w-3xl mx-auto px-6 pb-12">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {[
-              { chiffre: "900 000", label: "Salariés portés en France en 2024 — un marché en forte croissance" },
+              { chiffre: "900 000", label: "Salariés portés en France en 2024, un marché en forte croissance" },
               { chiffre: "5 à 10 %", label: "Frais de gestion prélevés sur le CA HT par les sociétés de portage" },
               { chiffre: "100 %", label: "Des protections salariales : chômage, retraite, mutuelle, prévoyance" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PagePortage() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -60,7 +61,7 @@ export default function PagePortage() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <p>
-                  Le portage salarial est un arrangement tripartite : toi (le consultant), ta société de portage (qui te porte administrativement), et ton client (qui paie la prestation). Tu trouves tes missions et tu les réalises — la société de portage transforme ton chiffre d'affaires en salaire après déduction des charges sociales et de ses frais de gestion.
+                  Le portage salarial est un arrangement tripartite : toi (le consultant), ta société de portage (qui te porte administrativement), et ton client (qui paie la prestation). Tu trouves tes missions et tu les réalises, la société de portage transforme ton chiffre d'affaires en salaire après déduction des charges sociales et de ses frais de gestion.
                 </p>
                 <p>
                   Ce qui rend ce statut particulièrement attractif pour les freelances : tu restes <strong>totalement libre dans le choix de tes missions</strong>, tu n'as pas de lien de subordination avec la société de portage, et tu bénéficies de toutes les protections du droit du travail : <strong>allocations chômage (ARE) en fin de mission, retraite complémentaire AGIRC-ARRCO, mutuelle d'entreprise, prévoyance, congés payés</strong>.
@@ -85,7 +86,7 @@ export default function PagePortage() {
                     <li><strong>Retraite complémentaire :</strong> tu cotises à l'AGIRC-ARRCO, nettement plus favorable que le régime SSI des indépendants.</li>
                     <li><strong>Mutuelle collective :</strong> prise en charge à 50 % minimum par la société de portage.</li>
                     <li><strong>Prévoyance :</strong> couverture arrêt maladie, invalidité, décès dès le premier jour.</li>
-                    <li><strong>Zéro comptabilité :</strong> la société de portage gère tout — facturation, déclarations sociales, bulletins de paie.</li>
+                    <li><strong>Zéro comptabilité :</strong> la société de portage gère tout : facturation, déclarations sociales, bulletins de paie.</li>
                     <li><strong>Accès à la formation :</strong> droit au CPF (Compte Personnel de Formation) comme tout salarié.</li>
                   </ul>
                 </div>
@@ -159,9 +160,9 @@ export default function PagePortage() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires portage salarial recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Jumpwork</strong> — 100% en ligne, simulation instantanée, frais 5 à 8% du CA HT</li>
-                    <li><strong>Webportage</strong> — Spécialiste numérique & conseil, frais 5 à 7% du CA HT</li>
-                    <li><strong>Portageo</strong> — Flexible, toutes activités, frais 4 à 9% du CA HT</li>
+                    <li><strong>Jumpwork</strong> : 100% en ligne, simulation instantanée, frais 5 à 8% du CA HT</li>
+                    <li><strong>Webportage</strong> : spécialiste numérique & conseil, frais 5 à 7% du CA HT</li>
+                    <li><strong>Portageo</strong> : flexible, toutes activités, frais 4 à 9% du CA HT</li>
                   </ul>
                 </div>
               </div>
@@ -185,7 +186,7 @@ export default function PagePortage() {
                 <p className="mt-2">Il est moins adapté si :</p>
                 <ul className="space-y-1 pl-4">
                   <li>Vos revenus sont irréguliers (le salaire minimum conventionnel (environ 2 800 € brut) doit être respecté chaque mois d'activité)</li>
-                  <li>Vous avez de nombreuses charges professionnelles déductibles (frais de déplacement, matériel important) — le réel sera plus avantageux</li>
+                  <li>Vous avez de nombreuses charges professionnelles déductibles (frais de déplacement, matériel important) : le réel sera plus avantageux</li>
                   <li>Vous avez déjà une épargne de précaution solide et une clientèle stable</li>
                 </ul>
                 <p>
@@ -215,16 +216,16 @@ export default function PagePortage() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Portage salarial ou indépendant ? Découvre ce qui est fait pour toi →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
               Le bilan Avenlib analyse ton profil en 13 questions et te dit si le portage salarial est adapté à ta situation, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

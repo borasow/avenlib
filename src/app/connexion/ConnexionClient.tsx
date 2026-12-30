@@ -64,12 +64,12 @@ export default function ConnexionClient() {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center px-6 py-16" style={{ backgroundColor: "#FAFAFA" }}>
+    <div className="min-h-screen flex items-center justify-center px-6 py-16" style={{ backgroundColor: "#F1EFE8" }}>
       <div className="w-full max-w-md">
 
         {/* Formulaire de connexion */}
-        <div className="bg-white border border-gray-100 rounded-2xl p-8 mb-4">
-          <h1 className="text-2xl font-bold mb-1" style={{ color: "#2C2C2A" }}>
+        <div className="bg-white rounded-3xl p-8 md:p-10 mb-4" style={{ boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 16px 40px -20px rgba(31,74,63,0.22)" }}>
+          <h1 className="text-3xl mb-2" style={{ color: "#2C2C2A" }}>
             Connexion
           </h1>
           <p className="text-sm mb-8" style={{ color: "#6B6B67" }}>
@@ -86,7 +86,7 @@ export default function ConnexionClient() {
                 value={email}
                 onChange={(e) => { setEmail(e.target.value); setError(""); }}
                 placeholder="marie@exemple.fr"
-                className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                 required
                 autoComplete="email"
               />
@@ -102,7 +102,7 @@ export default function ConnexionClient() {
                   value={password}
                   onChange={(e) => { setPassword(e.target.value); setError(""); }}
                   placeholder="Ton mot de passe"
-                  className="w-full border border-gray-200 rounded-xl px-4 py-3 pr-11 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                  className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 pr-11 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                   required
                   autoComplete="current-password"
                 />
@@ -132,8 +132,8 @@ export default function ConnexionClient() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
-              style={{ backgroundColor: "#15805F" }}
+              className="w-full flex items-center justify-center gap-2 py-4 rounded-full text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
+              style={{ backgroundColor: "#15805F", boxShadow: "0 12px 28px -12px rgba(21,128,95,0.7)" }}
             >
               {loading ? "Connexion..." : <>Se connecter <ArrowRight size={18} /></>}
             </button>
@@ -152,8 +152,8 @@ export default function ConnexionClient() {
 
         {/* Bloc "Pas encore de compte ?" */}
         <div
-          className="rounded-2xl p-6 text-center"
-          style={{ backgroundColor: "#F1EFE8", border: "0.5px solid #D3D1C7" }}
+          className="rounded-3xl p-6 text-center"
+          style={{ backgroundColor: "#DDF1E8" }}
         >
           <p className="font-semibold mb-1" style={{ color: "#2C2C2A", fontSize: "15px" }}>
             Pas encore de compte ?
@@ -161,7 +161,7 @@ export default function ConnexionClient() {
           <p className="text-sm mb-5" style={{ color: "#6B6B67", lineHeight: "1.6" }}>
             Faites votre bilan gratuit en 13 questions et créez votre compte à la fin.
           </p>
-          <BilanLink className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm transition-opacity hover:opacity-90"
+          <BilanLink className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-white font-semibold text-sm transition-opacity hover:opacity-90"
             style={{ backgroundColor: "#15805F" }} label="Faire mon bilan" icon={<ArrowRight size={16} />} />
         </div>
 

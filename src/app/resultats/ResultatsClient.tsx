@@ -1,321 +1,140 @@
 "use client";
-import { useEffect, useState, ElementType } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import BilanLink from "@/components/BilanLink";
-import { calculerScores, DiagnosticAnswers, ScoreDomaine, fourchettePension } from "@/lib/scoring";
-import { getPartenaires, DOMAINE_META, Partenaire } from "@/lib/partenaires";
-import { slugify, PARTENAIRES_AVEC_ACCORD } from "@/lib/partenaires-utils";
-import {
-  ArrowRight, TrendingUp, Shield, Heart, Calculator, AlertTriangle,
-  ChevronDown, Smile, Building2, ShieldCheck, PiggyBank,
-  Landmark, Briefcase,
-} from "lucide-react";
+import TableauDeBord from "@/app/compte/TableauDeBord";
+import { calculerScores, DiagnosticAnswers, fourchettePension } from "@/lib/scoring";
+import { AlertTriangle, ArrowRight, ArrowUpRight, Hourglass, Smile } from "lucide-react";
 
-const DOMAINE_CONFIG: Record<string, { label: string; icon: ElementType }> = {
-  retraite:      { label: "Retraite",                   icon: TrendingUp },
-  prevoyance:    { label: "Prévoyance arrêt maladie",   icon: Shield },
-  sante:         { label: "Mutuelle santé",              icon: Heart },
-  fiscalite:     { label: "Optimisation fiscale",        icon: Calculator },
-  deces:         { label: "Prévoyance décès/invalidité", icon: AlertTriangle },
-  banque_pro:    { label: "Banque professionnelle",      icon: Building2 },
-  assurance_pro: { label: "Assurance RC Pro",            icon: ShieldCheck },
-  epargne:       { label: "Épargne & investissement",    icon: PiggyBank },
-  credit:          { label: "Crédit immobilier",           icon: Landmark },
-  portage_salarial: { label: "Portage salarial",            icon: Briefcase },
-};
-
-
-function getNiveauColor(niveau: ScoreDomaine["niveau"]) {
-  if (niveau === "urgent")    return { bg: "#FFF1F1", border: "#FECACA", text: "#DC2626", badge: "🔴 Urgent" };
-  if (niveau === "optimiser") return { bg: "#FFFBEB", border: "#FDE68A", text: "#D97706", badge: "🟡 À optimiser" };
-  return                             { bg: "#EFF9F5", border: "#A7F3D0", text: "#059669", badge: "🟢 OK" };
-}
-
-async function trackClick(domaine: string, partenaire: string) {
-  try {
-    const stored = localStorage.getItem("avenlib_profile");
-    if (!stored) return;
-    const { answers } = JSON.parse(stored);
-    await fetch("/api/track-click", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email: answers.email, domaine, partenaire }),
-    });
-  } catch {}
-}
-
-function PartenaireItem({ p, domaine }: { p: Partenaire; domaine: string }) {
-  const [imgError, setImgError] = useState(false);
-  return (
-    <div
-      className="flex items-center justify-between gap-3 rounded-lg px-4 py-3"
-      style={{ backgroundColor: "rgba(255,255,255,0.85)", border: "0.5px solid rgba(0,0,0,0.06)" }}
-    >
-      <div className="flex-1 min-w-0">
-        <div className="flex items-center gap-2 mb-0.5 flex-wrap">
-          {p.logo && !imgError ? (
-            <div style={{ width: "180px", height: "72px", backgroundColor: "#fff", border: "1px solid #F0F0F0", borderRadius: "8px", display: "flex", alignItems: "center", justifyContent: "center", padding: "8px 16px" }}>
-              <img
-                src={p.logo}
-                alt={p.nom}
-                style={{ maxHeight: "62px", maxWidth: "100%", objectFit: "contain" }}
-                onError={() => setImgError(true)}
-              />
-            </div>
-          ) : (
-            <span className="text-sm font-semibold" style={{ color: "#2C2C2A" }}>{p.nom}</span>
-          )}
-          {p.tag && (
-            <span className="text-xs px-1.5 py-0.5 rounded-full font-medium" style={{ backgroundColor: "#EFF9F5", color: "#085041" }}>
-              {p.tag}
-            </span>
-          )}
-        </div>
-        {p.tarif && (
-          <p style={{ fontSize: "11px", color: "#15805F", fontWeight: 500, marginBottom: "2px" }}>{p.tarif} *</p>
-        )}
-        <p className="text-xs leading-relaxed" style={{ color: "#6B6B67" }}>{p.description}</p>
-      </div>
-      {PARTENAIRES_AVEC_ACCORD.has(slugify(p.nom)) ? (
-        <Link
-          href={`/partenaires/${slugify(p.nom)}?domaine=${domaine}`}
-          onClick={() => trackClick(domaine, p.nom)}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-white transition-opacity hover:opacity-90"
-          style={{ backgroundColor: "#15805F" }}
-        >
-          Être recontacté <ArrowRight size={12} />
-        </Link>
-      ) : (
-        <a
-          href={p.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => trackClick(domaine, p.nom)}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-white transition-opacity hover:opacity-90"
-          style={{ backgroundColor: "#15805F" }}
-        >
-          Voir l'offre <ArrowRight size={12} />
-        </a>
-      )}
-    </div>
-  );
-}
+const ENCRE = "#2C2C2A";
+const GRIS = "#5A5A56";
+const VERT = "#15805F";
+const OMBRE = { boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" };
 
 export default function ResultatsClient() {
   const [profile, setProfile] = useState<{ prenom: string; answers: DiagnosticAnswers } | null>(null);
-  const [openDomaine, setOpenDomaine] = useState<string | null>(null);
 
   useEffect(() => {
     const stored = localStorage.getItem("avenlib_profile");
     if (stored) {
       try {
-        const parsed = JSON.parse(stored);
-        setProfile(parsed);
-        const scores = calculerScores(parsed.answers);
-        const lowestKey = Object.keys(scores).reduce((a, b) =>
-          scores[a].score < scores[b].score ? a : b
-        );
-        setOpenDomaine(lowestKey);
+        setProfile(JSON.parse(stored));
       } catch {}
     }
   }, []);
 
   if (!profile) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
-        <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>Aucun bilan trouvé</h2>
-        <p className="text-secondary mb-8">Tu dois d'abord faire ton bilan pour voir tes résultats.</p>
-        <BilanLink className="inline-flex items-center gap-2 px-6 py-3 rounded-btn text-white font-semibold" style={{ backgroundColor: "#15805F" }} label="Faire mon bilan" icon={<ArrowRight size={18} />} />
+      <div className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center" style={{ backgroundColor: "#F1EFE8" }}>
+        <h1 className="font-titre mb-4 text-3xl md:text-4xl" style={{ color: ENCRE }}>Aucun bilan trouvé</h1>
+        <p className="mb-8 max-w-md text-lg" style={{ color: GRIS }}>Fais d&apos;abord ton bilan pour voir tes résultats. Ça prend 3 minutes.</p>
+        <BilanLink
+          className="inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white"
+          style={{ backgroundColor: VERT, boxShadow: "0 12px 28px -12px rgba(21,128,95,0.7)" }}
+          label="Faire mon bilan"
+          icon={<ArrowRight size={18} />}
+        />
       </div>
     );
   }
 
   const scores = calculerScores(profile.answers);
-  const NIVEAU_ORDER: Record<string, number> = { urgent: 0, optimiser: 1, ok: 2 };
-  const scoreKeys = Object.keys(scores).sort((a, b) => {
-    const niveauDiff = NIVEAU_ORDER[scores[a].niveau] - NIVEAU_ORDER[scores[b].niveau];
-    if (niveauDiff !== 0) return niveauDiff;
-    return scores[a].score - scores[b].score;
-  });
-  const urgentCount = scoreKeys.filter((k) => scores[k].niveau === "urgent").length;
+  const retraite = scores.retraite;
   const ressenti = profile.answers.ressenti ?? "";
   const isTresInquiet = ressenti === "Très inquiet, j'ai besoin d'aide rapidement";
   const isSerein = ressenti === "Serein, j'ai tout en place";
+  const prenom = profile.prenom.trim().charAt(0).toUpperCase() + profile.prenom.trim().slice(1);
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
-      <div className="max-w-3xl mx-auto px-6 py-12">
+    <div style={{ backgroundColor: "#F1EFE8" }}>
+      <div className="mx-auto max-w-4xl px-6 py-12 md:py-16">
 
-        {/* Header */}
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold mb-2" style={{ color: "#2C2C2A" }}>
-            Bonjour {profile.prenom.trim().charAt(0).toUpperCase() + profile.prenom.trim().slice(1)}, voici ton bilan
+        <header className="mb-10">
+          <h1 className="font-titre mb-5 text-4xl leading-[1.05] md:text-6xl" style={{ color: ENCRE }}>
+            Bonjour {prenom}, voici ton bilan
           </h1>
-          <div className="flex items-center gap-3 flex-wrap">
-            <span className="text-sm px-3 py-1 rounded-full font-medium" style={{ backgroundColor: "#EFF9F5", color: "#085041" }}>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="font-mono-avl rounded-full px-3.5 py-1.5 text-xs font-semibold" style={{ backgroundColor: "#FFFFFF", color: "#0E3B32", ...OMBRE }}>
               {profile.answers.statut}
             </span>
-            <span className="text-sm px-3 py-1 rounded-full font-medium" style={{ backgroundColor: "#F3F4F6", color: "#6B7280" }}>
-              {profile.answers.revenus}/an
+            <span className="font-mono-avl rounded-full px-3.5 py-1.5 text-xs font-semibold" style={{ backgroundColor: "#FFFFFF", color: GRIS, ...OMBRE }}>
+              {profile.answers.revenus} par an
             </span>
           </div>
-        </div>
+        </header>
 
-        {/* Bandeau ressenti, Très inquiet */}
         {isTresInquiet && (
-          <div className="rounded-xl p-4 mb-6 flex items-start gap-3" style={{ backgroundColor: "#FFF1F1", border: "1px solid #FECACA" }}>
-            <AlertTriangle size={20} style={{ color: "#DC2626", flexShrink: 0, marginTop: 2 }} />
+          <div className="mb-6 flex items-start gap-3 rounded-2xl p-5" style={{ backgroundColor: "#FBECEB" }}>
+            <AlertTriangle size={20} className="mt-0.5 shrink-0" style={{ color: "#B3342F" }} />
             <div>
-              <p className="font-semibold text-sm mb-0.5" style={{ color: "#DC2626" }}>Tu n'es pas seul(e) dans cette situation</p>
-              <p className="text-sm" style={{ color: "#991B1B" }}>
-                Beaucoup d'indépendants se retrouvent dans cette position. Nos recommandations ci-dessous sont conçues pour t'aider à agir rapidement, étape par étape.
+              <p className="mb-0.5 font-semibold" style={{ color: "#B3342F" }}>Tu n&apos;es pas seul(e) dans cette situation</p>
+              <p className="text-[15px] leading-relaxed" style={{ color: "#7A2622" }}>
+                Beaucoup d&apos;indépendants se retrouvent dans cette position. Les recommandations ci-dessous t&apos;aident à agir étape par étape, en commençant par le plus urgent.
               </p>
             </div>
           </div>
         )}
 
-        {/* Bandeau ressenti, Serein */}
         {isSerein && (
-          <div className="rounded-xl p-4 mb-6 flex items-start gap-3" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
-            <Smile size={20} style={{ color: "#059669", flexShrink: 0, marginTop: 2 }} />
+          <div className="mb-6 flex items-start gap-3 rounded-2xl p-5" style={{ backgroundColor: "#E1F5EE" }}>
+            <Smile size={20} className="mt-0.5 shrink-0" style={{ color: "#0F6B50" }} />
             <div>
-              <p className="font-semibold text-sm mb-0.5" style={{ color: "#059669" }}>Bonne nouvelle : tu as déjà de bonnes bases</p>
-              <p className="text-sm" style={{ color: "#065F46" }}>
-                Ton bilan confirme que ta situation est solide. Quelques optimisations ciblées pourraient néanmoins améliorer encore ta protection et réduire ta fiscalité.
+              <p className="mb-0.5 font-semibold" style={{ color: "#0F6B50" }}>Bonne nouvelle : tu as déjà de bonnes bases</p>
+              <p className="text-[15px] leading-relaxed" style={{ color: "#0E3B32" }}>
+                Ton bilan confirme que ta situation est solide. Quelques optimisations ciblées pourraient encore améliorer ta protection et réduire ta fiscalité.
               </p>
             </div>
           </div>
         )}
 
-        {/* Résumé alerte */}
-        {urgentCount > 0 && (
-          <div className="rounded-xl p-4 mb-8 flex items-start gap-3" style={{ backgroundColor: "#FFF1F1", border: "1px solid #FECACA" }}>
-            <AlertTriangle size={20} style={{ color: "#DC2626", flexShrink: 0, marginTop: 2 }} />
-            <div>
-              <p className="font-semibold text-sm" style={{ color: "#DC2626" }}>
-                {urgentCount} domaine{urgentCount > 1 ? "s" : ""} nécessite{urgentCount > 1 ? "nt" : ""} une action urgente
-              </p>
-              <p className="text-sm" style={{ color: "#991B1B" }}>
-                Ces lacunes peuvent avoir de lourdes conséquences financières. Consulte les recommandations ci-dessous.
-              </p>
-            </div>
-          </div>
-        )}
+        <TableauDeBord scores={scores} entete={false} />
 
-        {/* Accordéon principal, tous les domaines scorés */}
-        <div className="space-y-3 mb-6">
-          {scoreKeys.map((key) => {
-            const score = scores[key];
-            const config = DOMAINE_CONFIG[key];
-            if (!config) return null;
-            const colors = getNiveauColor(score.niveau);
-            const Icon = config.icon;
-            const meta = DOMAINE_META[key];
-            const partenaires = getPartenaires(key, profile.answers);
-            const isOpen = openDomaine === key;
-
-            return (
-              <div
-                key={key}
-                className="rounded-xl border overflow-hidden"
-                style={{ borderColor: isOpen ? colors.border : "#D3D1C7", backgroundColor: isOpen ? colors.bg : "#FFFFFF" }}
-              >
-                {/* Header */}
-                <button
-                  className="w-full text-left px-5 py-4 flex items-center gap-4 transition-colors"
-                  onClick={() => setOpenDomaine(isOpen ? null : key)}
-                >
-                  <div
-                    className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
-                    style={{ backgroundColor: isOpen ? "rgba(255,255,255,0.7)" : "#F3F4F6" }}
-                  >
-                    <Icon size={20} style={{ color: colors.text }} />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-2 flex-wrap">
-                      <span className="font-semibold text-sm" style={{ color: "#2C2C2A" }}>{score.titre}</span>
-                      <span className="text-xs font-medium">{colors.badge}</span>
-                    </div>
-                    {!isOpen && (
-                      <p className="text-xs mt-0.5 truncate" style={{ color: "#6B6B67" }}>{score.message}</p>
-                    )}
-                  </div>
-                  <ChevronDown
-                    size={18}
-                    style={{ color: "#6B6B67", transition: "transform 0.25s ease", transform: isOpen ? "rotate(180deg)" : "rotate(0deg)", flexShrink: 0 }}
-                  />
-                </button>
-
-                {/* Contenu */}
-                <div style={{ maxHeight: isOpen ? "900px" : "0px", overflow: "hidden", transition: "max-height 0.3s ease" }}>
-                  <div className="px-5 pb-5">
-                    {/* Pension estimée (retraite) */}
-                    {key === "retraite" && score.pensionEstimee && (
-                      <div className="rounded-lg px-4 py-3 mb-4 border" style={{ backgroundColor: "rgba(255,255,255,0.8)", borderColor: "rgba(0,0,0,0.06)" }}>
-                        <p className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: colors.text }}>Pension estimée</p>
-                        <div className="flex items-end gap-1">
-                          <span className="text-3xl font-bold" style={{ color: "#2C2C2A" }}>{fourchettePension(score.pensionEstimee)}</span>
-                          <span className="text-sm mb-0.5" style={{ color: "#6B6B67" }}>/mois</span>
-                        </div>
-                        <p className="text-xs mt-2" style={{ color: "#9B9B97" }}>
-                          Estimation indicative. Pour un calcul précis,{" "}
-                          <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70" style={{ color: "#6B6B67" }}>
-                            connectez-vous sur info-retraite.fr
-                          </a>
-                        </p>
-                      </div>
-                    )}
-
-                    {meta && (
-                      <>
-                        {/* Le problème */}
-                        <div className="mb-4">
-                          <p className="text-xs font-bold uppercase tracking-widest mb-1.5" style={{ color: colors.text }}>Le problème</p>
-                          <p className="text-sm leading-relaxed" style={{ color: "#2C2C2A" }}>{meta.description}</p>
-                        </div>
-                        {/* Recommandation */}
-                        <div className="rounded-lg px-4 py-3 mb-5" style={{ backgroundColor: "rgba(255,255,255,0.7)" }}>
-                          <p className="text-xs font-bold uppercase tracking-widest mb-1.5" style={{ color: "#15805F" }}>Notre recommandation</p>
-                          <p className="text-sm leading-relaxed" style={{ color: "#085041" }}>{meta.conseil}</p>
-                        </div>
-                      </>
-                    )}
-
-                    {/* Partenaires */}
-                    {partenaires.length > 0 ? (
-                      <>
-                        <div className="space-y-2">
-                          {partenaires.slice(0, 3).map((p) => (
-                            <PartenaireItem key={p.nom} p={p} domaine={key} />
-                          ))}
-                        </div>
-                        {partenaires.some((p) => p.tarif) && (
-                          <p className="mt-2" style={{ fontSize: "10px", color: "#9B9B97" }}>* Tarifs indicatifs, peuvent varier selon profil</p>
-                        )}
-                      </>
-                    ) : (
-                      <p className="text-xs text-center py-3" style={{ color: "#9B9B97" }}>
-                        Partenaires en cours de sélection, revenez bientôt
-                      </p>
-                    )}
-                  </div>
-                </div>
+        {retraite?.pensionEstimee && (
+          <div className="mb-8 flex flex-col gap-4 rounded-3xl bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7" style={OMBRE}>
+            <div className="flex items-center gap-4">
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl" style={{ backgroundColor: "#E1F5EE" }}>
+                <Hourglass size={22} style={{ color: VERT }} />
+              </span>
+              <div>
+                <p className="text-sm font-medium" style={{ color: GRIS }}>Pension de retraite estimée</p>
+                <p className="leading-none">
+                  <span className="font-titre text-4xl" style={{ color: ENCRE }}>{fourchettePension(retraite.pensionEstimee)}</span>
+                  <span className="ml-1 text-base" style={{ color: GRIS }}>/mois</span>
+                </p>
               </div>
-            );
-          })}
-        </div>
+            </div>
+            <p className="max-w-xs text-xs leading-relaxed" style={{ color: GRIS }}>
+              Estimation indicative. Pour un calcul précis, connecte-toi sur{" "}
+              <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70">
+                info-retraite.fr
+              </a>
+              .
+            </p>
+          </div>
+        )}
 
-        {/* CTA */}
-        <div className="rounded-xl p-6 text-center" style={{ backgroundColor: "#085041" }}>
-          <h3 className="text-white font-bold text-lg mb-2">Besoin d'être accompagné(e) ?</h3>
-          <p className="text-white/70 text-sm mb-4">Explore chaque domaine pour découvrir les solutions adaptées à ta situation.</p>
-          <Link
-            href="/diagnostic"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-btn text-white font-semibold text-sm transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "#15805F" }}
-          >
-            Mettre à jour mon bilan <ArrowRight size={16} />
-          </Link>
+        <div className="relative overflow-hidden rounded-[32px] px-7 py-12 text-center md:py-16" style={{ backgroundColor: "#0E3B32" }}>
+          <div
+            aria-hidden
+            className="pointer-events-none absolute left-1/2 top-[-50%] h-[420px] w-[420px] -translate-x-1/2 rounded-full"
+            style={{ background: "radial-gradient(closest-side, rgba(76,201,160,0.22), rgba(76,201,160,0))" }}
+          />
+          <h2 className="font-titre relative mx-auto mb-3 max-w-xl text-3xl text-white md:text-4xl">Besoin d&apos;être accompagné(e)&nbsp;?</h2>
+          <p className="relative mx-auto mb-8 max-w-md text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.72)" }}>
+            Ouvre un domaine pour voir pourquoi il compte et avec qui avancer. Tu peux refaire ton bilan quand ta situation change.
+          </p>
+          <div className="relative flex flex-wrap items-center justify-center gap-4">
+            <Link
+              href="/diagnostic"
+              className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }}
+            >
+              Mettre à jour mon bilan <ArrowRight size={17} />
+            </Link>
+            <Link href="/outils" className="inline-flex items-center gap-1.5 text-base font-semibold text-white">
+              Affiner avec les calculateurs <ArrowUpRight size={16} />
+            </Link>
+          </div>
         </div>
 
       </div>

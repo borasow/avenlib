@@ -23,10 +23,11 @@ export default function PageEpargne() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Épargne & investissement
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Épargne et investissement pour indépendants : par où commencer ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -42,7 +43,7 @@ export default function PageEpargne() {
               { chiffre: "72 %", label: "Des freelances n'ont pas de stratégie d'investissement définie" },
               { chiffre: "+30 %", label: "D'économie fiscale possible avec l'assurance vie et le PER combinés" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageEpargne() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -60,10 +61,10 @@ export default function PageEpargne() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <p>
-                  Avant tout investissement, tout indépendant doit constituer une <strong>épargne de précaution</strong> : un matelas financier disponible immédiatement pour faire face aux aléas de l'activité indépendante. Perte d'un client majeur, creux d'activité, imprévu fiscal, retard de paiement d'un gros client — sans épargne de précaution, chacune de ces situations peut mettre en danger votre activité et votre stabilité personnelle.
+                  Avant tout investissement, tout indépendant doit constituer une <strong>épargne de précaution</strong> : un matelas financier disponible immédiatement pour faire face aux aléas de l'activité indépendante. Perte d'un client majeur, creux d'activité, imprévu fiscal, retard de paiement d'un gros client, sans épargne de précaution, chacune de ces situations peut mettre en danger votre activité et votre stabilité personnelle.
                 </p>
                 <p>
-                  La règle classique : <strong>3 à 6 mois de charges</strong> (loyer, charges fixes, cotisations sociales minimales) placés sur un compte disponible immédiatement — Livret A, LDDS, ou compte courant rémunéré. Cette somme ne doit pas être investie en Bourse : sa vocation est la disponibilité immédiate, pas le rendement.
+                  La règle classique : <strong>3 à 6 mois de charges</strong> (loyer, charges fixes, cotisations sociales minimales) placés sur un compte disponible immédiatement, Livret A, LDDS, ou compte courant rémunéré. Cette somme ne doit pas être investie en Bourse : sa vocation est la disponibilité immédiate, pas le rendement.
                 </p>
                 <p>
                   Pour un freelance avec 3 000 € de charges mensuelles, l'épargne de précaution cible est de 9 000 à 18 000 €. C'est le socle sur lequel tout le reste se construit.
@@ -88,7 +89,7 @@ export default function PageEpargne() {
                 <div>
                   <h3 className="text-lg font-semibold mb-2" style={{ color: "#2C2C2A" }}>L'assurance vie : flexibilité et fiscalité douce</h3>
                   <p>
-                    L'assurance vie est l'enveloppe d'investissement la plus populaire en France, et pour de bonnes raisons. Elle permet d'investir dans des fonds en euros (capital garanti, rendement faible) et des unités de compte (actions, obligations, SCPI) selon votre profil de risque. Après 8 ans de détention, les plus-values bénéficient d'un abattement fiscal de 4 600 € par an (9 200 € pour un couple) — un avantage significatif pour un investisseur long terme.
+                    L'assurance vie est l'enveloppe d'investissement la plus populaire en France, et pour de bonnes raisons. Elle permet d'investir dans des fonds en euros (capital garanti, rendement faible) et des unités de compte (actions, obligations, SCPI) selon votre profil de risque. Après 8 ans de détention, les plus-values bénéficient d'un abattement fiscal de 4 600 € par an (9 200 € pour un couple), un avantage significatif pour un investisseur long terme.
                   </p>
                   <p className="mt-2">
                     Pour un indépendant, l'assurance vie présente un autre avantage : la transmission. En cas de décès, le capital est versé aux bénéficiaires désignés hors succession, avec une fiscalité très avantageuse. C'est aussi un outil de <Link href="/retraite" style={{ color: "#15805F", textDecoration: "underline" }}>préparation à la retraite</Link> complémentaire du PER.
@@ -105,9 +106,9 @@ export default function PageEpargne() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires épargne recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Nalo</strong> — Gestion de patrimoine personnalisée, assurance vie pilotée, frais max 1,6%/an</li>
-                    <li><strong>Ramify</strong> — PER et assurance vie haut de gamme, gestion pilotée, frais 1,3 à 1,6%/an</li>
-                    <li><strong>Yomoni</strong> — Gestion pilotée accessible, PEA et assurance vie, frais 0,6 à 1,6%/an</li>
+                    <li><strong>Nalo</strong> : gestion de patrimoine personnalisée, assurance vie pilotée, frais max 1,6%/an</li>
+                    <li><strong>Ramify</strong> : PER et assurance vie haut de gamme, gestion pilotée, frais 1,3 à 1,6%/an</li>
+                    <li><strong>Yomoni</strong> : gestion pilotée accessible, PEA et assurance vie, frais 0,6 à 1,6%/an</li>
                   </ul>
                 </div>
               </div>
@@ -128,7 +129,7 @@ export default function PageEpargne() {
                     <strong>Constituer l'épargne de précaution</strong> (3 à 6 mois de charges sur un Livret A ou LDDS)
                   </li>
                   <li>
-                    <strong>Ouvrir un PER</strong> si votre TMI est à 30 % ou plus — le gain fiscal immédiat est significatif
+                    <strong>Ouvrir un PER</strong> si votre TMI est à 30 % ou plus : le gain fiscal immédiat est significatif
                   </li>
                   <li>
                     <strong>Ouvrir une assurance vie</strong> pour l'épargne long terme flexible et la préparation de la retraite
@@ -167,16 +168,16 @@ export default function PageEpargne() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ta stratégie d'épargne gratuitement →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
               Le bilan Avenlib analyse votre situation financière globale et vous oriente vers les meilleures solutions d'épargne et d'investissement adaptées à votre profil, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan épargne gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan épargne gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

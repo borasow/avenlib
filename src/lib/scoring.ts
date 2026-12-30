@@ -333,7 +333,7 @@ function calculerPortage(a: DiagnosticAnswers): ScoreDomaine {
   if (rep === "Oui, je connais et ça m'intéresse") {
     return {
       niveau: "optimiser", titre: "Portage salarial", score: 55,
-      message: "Le portage salarial t'intéresse — découvre les sociétés qui peuvent t'accompagner selon ton secteur et ton niveau de revenus.",
+      message: "Le portage salarial t'intéresse, découvre les sociétés qui peuvent t'accompagner selon ton secteur et ton niveau de revenus.",
     };
   }
 

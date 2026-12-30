@@ -182,7 +182,7 @@ export default function Navbar() {
             )
           )}
 
-          <BilanLink className="font-semibold px-4 py-2 rounded-xl text-white transition-opacity hover:opacity-90"
+          <BilanLink className="font-semibold px-5 py-2.5 rounded-full text-white transition-opacity hover:opacity-90"
             style={{ backgroundColor: "#15805F", fontSize: "15px", whiteSpace: "nowrap" }} label="Faire mon bilan" />
         </div>
 
@@ -265,7 +265,7 @@ export default function Navbar() {
 
           <BilanLink
             label="Faire mon bilan"
-            className="font-semibold px-4 py-2.5 rounded-xl text-white text-center transition-opacity hover:opacity-90"
+            className="font-semibold px-4 py-3 rounded-full text-white text-center transition-opacity hover:opacity-90"
             style={{ backgroundColor: "#15805F", fontSize: "17px" }}
             onClick={() => setMobileOpen(false)}
           />

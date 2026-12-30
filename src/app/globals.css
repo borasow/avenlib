@@ -57,3 +57,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .avl-barre, .avl-ligne { animation: none; }
 }
+
+/* Tous les grands titres du site partagent la même typographie */
+h1, h2 {
+  font-family: "Plus Jakarta Sans Variable", "Inter Variable", system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.028em;
+  word-spacing: 0.07em;
+}

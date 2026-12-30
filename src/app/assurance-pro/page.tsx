@@ -23,10 +23,11 @@ export default function PageAssurancePro() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Assurance professionnelle
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             RC Pro indépendant : êtes-vous vraiment couvert ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -40,9 +41,9 @@ export default function PageAssurancePro() {
             {[
               { chiffre: "1/3", label: "Des indépendants exercent sans RC Pro en France" },
               { chiffre: "15 000 €", label: "Montant moyen d'un sinistre RC Pro pour un consultant" },
-              { chiffre: "25 €/mois", label: "Coût moyen d'une RC Pro pour un freelance — moins d'1€/jour" },
+              { chiffre: "25 €/mois", label: "Coût moyen d'une RC Pro pour un freelance, moins d'1€/jour" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageAssurancePro() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -88,7 +89,7 @@ export default function PageAssurancePro() {
                 <div>
                   <h3 className="text-lg font-semibold mb-2" style={{ color: "#2C2C2A" }}>Professions pour lesquelles la RC Pro est fortement recommandée</h3>
                   <p>
-                    Pour les consultants, développeurs, designers, rédacteurs, photographes, coachs, formateurs, traducteurs et tous les prestataires de services intellectuels, la RC Pro n'est pas légalement obligatoire — mais elle est indispensable en pratique. De nombreux donneurs d'ordre (grandes entreprises, ETI) exigent d'ailleurs une attestation RC Pro avant de signer un contrat de prestation.
+                    Pour les consultants, développeurs, designers, rédacteurs, photographes, coachs, formateurs, traducteurs et tous les prestataires de services intellectuels, la RC Pro n'est pas légalement obligatoire, mais elle est indispensable en pratique. De nombreux donneurs d'ordre (grandes entreprises, ETI) exigent d'ailleurs une attestation RC Pro avant de signer un contrat de prestation.
                   </p>
                 </div>
 
@@ -114,14 +115,14 @@ export default function PageAssurancePro() {
                   <li><strong>La franchise :</strong> montant restant à votre charge en cas de sinistre. Une franchise de 500 à 1 500 € est standard.</li>
                   <li><strong>Les garanties incluses :</strong> dommages immatériels (les plus courants pour les prestataires intellectuels), dommages matériels, dommages corporels, cyber-risques.</li>
                   <li><strong>La protection juridique :</strong> couvre vos frais d'avocat en cas de litige. Souvent disponible en option ou incluse.</li>
-                  <li><strong>Le délai de souscription :</strong> privilégiez les assureurs qui émettent une attestation immédiate — certains clients en ont besoin avant de signer.</li>
+                  <li><strong>Le délai de souscription :</strong> privilégiez les assureurs qui émettent une attestation immédiate : certains clients en ont besoin avant de signer.</li>
                 </ul>
 
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires RC Pro recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Hiscox</strong> — Leader RC Pro professions libérales et cyber-risques, devis personnalisé en ligne</li>
-                    <li><strong>Simplis</strong> — RC Pro consultants et freelances, souscription 100% en ligne, dès 9,99€/mois</li>
+                    <li><strong>Hiscox</strong> : leader RC Pro professions libérales et cyber-risques, devis personnalisé en ligne</li>
+                    <li><strong>Simplis</strong> : RC Pro consultants et freelances, souscription 100% en ligne, dès 9,99€/mois</li>
                   </ul>
                 </div>
               </div>
@@ -173,16 +174,16 @@ export default function PageAssurancePro() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Vérifie ta couverture RC Pro gratuitement →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
               Le bilan Avenlib identifie si vous êtes correctement couvert en RC Pro et vous oriente vers les meilleures offres adaptées à votre activité, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

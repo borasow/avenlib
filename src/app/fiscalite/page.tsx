@@ -23,10 +23,11 @@ export default function PageFiscalite() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Fiscalité & optimisation
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Optimisation fiscale freelance : les leviers à connaître
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -42,7 +43,7 @@ export default function PageFiscalite() {
               { chiffre: "PER", label: "Versements déductibles du revenu imposable dans la limite d'un plafond" },
               { chiffre: "Expert", label: "Validez toute stratégie avec un expert-comptable" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageFiscalite() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -130,7 +131,7 @@ export default function PageFiscalite() {
                   Le Plan d'Épargne Retraite est le dispositif fiscal le plus puissant pour réduire ses impôts légalement en tant qu'indépendant. Son fonctionnement est simple : vous versez de l'argent sur le PER, vous déduisez ces versements de votre revenu imposable, et votre capital fructifie jusqu'à la retraite.
                 </p>
                 <p>
-                  Le plafond de déduction est généreux : 10 % du bénéfice imposable (dans la limite de 8 plafonds de la Sécurité sociale), majorés de 15 % de la part comprise entre 1 et 8 plafonds, avec un minimum de 4 806 € et un maximum de 88 911 € pour les versements 2026. Si vous n'avez pas utilisé tout votre plafond les 3 dernières années, vous pouvez le rattraper — c'est le « carry-forward » du PER.
+                  Le plafond de déduction est généreux : 10 % du bénéfice imposable (dans la limite de 8 plafonds de la Sécurité sociale), majorés de 15 % de la part comprise entre 1 et 8 plafonds, avec un minimum de 4 806 € et un maximum de 88 911 € pour les versements 2026. Si vous n'avez pas utilisé tout votre plafond les 3 dernières années, vous pouvez le rattraper, c'est le « carry-forward » du PER.
                 </p>
                 <p>
                   Exemple concret : un consultant indépendant avec 80 000 € de bénéfice net et une TMI à 41 % verse 8 000 € sur son PER. Il économise 3 280 € d'impôts cette année, tout en constituant un capital retraite. Le PER est donc simultanément un outil d'optimisation fiscale à court terme et un outil de <Link href="/retraite" style={{ color: "#15805F", textDecoration: "underline" }}>préparation à la retraite</Link>.
@@ -138,9 +139,9 @@ export default function PageFiscalite() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires PER recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Caravel</strong> — Spécialiste PER indépendants, frais 1,38%/an, ouverture en ligne en 10 min</li>
-                    <li><strong>Ramify</strong> — PER haut de gamme, gestion pilotée, frais 1,3 à 1,6%/an</li>
-                    <li><strong>Linxea</strong> — PER sans frais d'entrée, frais de gestion parmi les plus bas du marché</li>
+                    <li><strong>Caravel</strong> : spécialiste PER indépendants, frais 1,38%/an, ouverture en ligne en 10 min</li>
+                    <li><strong>Ramify</strong> : PER haut de gamme, gestion pilotée, frais 1,3 à 1,6%/an</li>
+                    <li><strong>Linxea</strong> : PER sans frais d'entrée, frais de gestion parmi les plus bas du marché</li>
                   </ul>
                 </div>
               </div>
@@ -162,9 +163,9 @@ export default function PageFiscalite() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires comptabilité recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Dougs</strong> — Expert-comptable en ligne, accompagnement personnalisé, dès 29€/mois</li>
-                    <li><strong>Indy</strong> — Comptabilité automatisée, connexion bancaire, gratuit ou dès 12€/mois</li>
-                    <li><strong>Pennylane</strong> — Gestion financière tout-en-un pour entrepreneurs, dès 14€/mois HT</li>
+                    <li><strong>Dougs</strong> : expert-comptable en ligne, accompagnement personnalisé, dès 29€/mois</li>
+                    <li><strong>Indy</strong> : comptabilité automatisée, connexion bancaire, gratuit ou dès 12€/mois</li>
+                    <li><strong>Pennylane</strong> : gestion financière tout-en-un pour entrepreneurs, dès 14€/mois HT</li>
                   </ul>
                 </div>
               </div>
@@ -191,16 +192,16 @@ export default function PageFiscalite() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ton niveau d'optimisation fiscale →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
-              Le bilan Avenlib identifie vos leviers fiscaux inexploités en 13 questions et vous oriente vers les bons experts et outils — gratuitement.
+              Le bilan Avenlib identifie vos leviers fiscaux inexploités en 13 questions et vous oriente vers les bons experts et outils, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan fiscal gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan fiscal gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

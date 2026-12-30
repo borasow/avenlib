@@ -19,7 +19,7 @@ export default function Contact() {
         >
           <Mail size={28} style={{ color: "#15805F" }} />
         </div>
-        <h1 className="text-3xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
+        <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-4" style={{ color: "#2C2C2A" }}>
           Nous contacter
         </h1>
         <p className="text-secondary mb-8 leading-relaxed" style={{ color: "#4B4B47" }}>

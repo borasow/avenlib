@@ -108,8 +108,8 @@ export default function Home() {
                 className="font-mono-avl inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-[13px] font-semibold mb-7"
                 style={{ backgroundColor: "#FFFFFF", color: VERT_FONCE, ...OMBRE }}
               >
-                <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
-                Bilan 100 % gratuit <span style={{ color: "#9A9A94" }}>·</span> 13 questions <span style={{ color: "#9A9A94" }}>·</span> 3 min
+                <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
+                <span>Bilan 100&nbsp;% gratuit · 13 questions · 3&nbsp;min</span>
               </p>
               <h1
                 className="font-titre leading-[1.02] text-[2.75rem] sm:text-6xl lg:text-[3.9rem] mb-6"
@@ -290,7 +290,7 @@ export default function Home() {
         </section>
 
         {/* ── Comment ça marche ── */}
-        <section className="max-w-6xl mx-auto px-6 pb-24" id="comment">
+        <section className="max-w-6xl mx-auto px-6 pb-24 scroll-mt-28 md:scroll-mt-40" id="comment">
           <div className="max-w-2xl mb-12">
             <h2 className="text-3xl md:text-5xl font-titre leading-[1.08] mb-4" style={TITRE}>
               Comment ça marche
@@ -319,7 +319,7 @@ export default function Home() {
         </section>
 
         {/* ── Pourquoi Avenlib ── */}
-        <section className="max-w-6xl mx-auto px-6 pb-24" id="pourquoi">
+        <section className="max-w-6xl mx-auto px-6 pb-24 scroll-mt-28 md:scroll-mt-40" id="pourquoi">
           <h2 className="text-3xl md:text-5xl font-titre leading-[1.08] mb-12 max-w-2xl" style={TITRE}>
             Pourquoi Avenlib
           </h2>

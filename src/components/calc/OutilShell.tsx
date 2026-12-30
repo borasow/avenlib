@@ -23,16 +23,17 @@ export default function OutilShell({ slug, children, methode }: { slug: string; 
       <Navbar />
       <main style={{ backgroundColor: "#F1EFE8" }}>
         <section className="max-w-5xl mx-auto px-6 pt-16 pb-8">
-          <Link href="/outils" className="text-xs font-bold uppercase tracking-widest mb-4 inline-block" style={{ color: "#15805F" }}>
-            Calculateur Avenlib · {o.theme}
+          <Link href="/outils" className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold" style={{ backgroundColor: "#FFFFFF", color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
+            Calculateur Avenlib <span style={{ color: "#9A9A94" }}>·</span> {o.theme}
           </Link>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5" style={{ color: "#2C2C2A" }}>{o.titre}</h1>
+          <h1 className="text-4xl sm:text-5xl leading-[1.05] mb-5" style={{ color: "#2C2C2A" }}>{o.titre}</h1>
           <p className="text-lg leading-relaxed max-w-2xl" style={{ color: "#6B6B67" }}>{o.accroche} Gratuit.</p>
         </section>
         <section className="max-w-5xl mx-auto px-6 pb-10">{children}</section>
         <section className="max-w-3xl mx-auto px-6 pb-12">
-          <div className="rounded-2xl p-8 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF", color: "#4B4B47" }}>
-            <h2 className="text-xl font-bold" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
+          <div className="rounded-3xl p-8 md:p-10 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", color: "#4B4B47", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <h2 className="text-2xl" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
             {methode}
             <p style={{ color: "#6B6B67" }}>Estimation indicative, pas un conseil personnalisé. Chiffres 2026, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier.</p>
             {(SOURCES[slug] ?? []).length > 0 && (
@@ -46,10 +47,10 @@ export default function OutilShell({ slug, children, methode }: { slug: string; 
           </div>
         </section>
         <section className="max-w-5xl mx-auto px-6 pb-20">
-          <h2 className="text-xl font-bold mb-4" style={{ color: "#2C2C2A" }}>Les autres calculateurs</h2>
+          <h2 className="text-2xl mb-5" style={{ color: "#2C2C2A" }}>Les autres calculateurs</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {autres.map((a) => (
-              <Link key={a.slug} href={`/outils/${a.slug}`} className="rounded-2xl p-5 transition-opacity hover:opacity-80" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <Link key={a.slug} href={`/outils/${a.slug}`} className="rounded-3xl p-5 transition-all duration-200 hover:-translate-y-1" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="font-bold text-sm mb-1" style={{ color: "#2C2C2A" }}>{a.nav}</p>
                 <p className="text-xs" style={{ color: "#6B6B67" }}>{a.accroche}</p>
               </Link>

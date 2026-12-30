@@ -23,14 +23,15 @@ export default function PageCredit() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Crédit & financement
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Crédit immobilier freelance : comment convaincre les banques ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
-            Les banques traditionnelles sont conçues pour les salariés. Revenus variables, absence de bulletins de paie, statut atypique — autant de raisons qui compliquent les dossiers des indépendants. Pourtant, freelance et propriétaire, c'est tout à fait possible.
+            Les banques traditionnelles sont conçues pour les salariés. Revenus variables, absence de bulletins de paie, statut atypique, autant de raisons qui compliquent les dossiers des indépendants. Pourtant, freelance et propriétaire, c'est tout à fait possible.
           </p>
         </section>
 
@@ -42,7 +43,7 @@ export default function PageCredit() {
               { chiffre: "3 ans", label: "D'historique souvent exigé par les banques classiques" },
               { chiffre: "Simulation", label: "Rapide chez certains acteurs spécialisés" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageCredit() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -60,13 +61,13 @@ export default function PageCredit() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <p>
-                  Le système bancaire français a été conçu autour du modèle du salarié en CDI : revenus fixes, stables et vérifiables via les bulletins de paie. Les algorithmes d'octroi de crédit des banques traditionnelles peinent à évaluer la solvabilité d'un freelance, dont les revenus peuvent varier de 20 à 50 % d'une année sur l'autre — même si la tendance est à la hausse.
+                  Le système bancaire français a été conçu autour du modèle du salarié en CDI : revenus fixes, stables et vérifiables via les bulletins de paie. Les algorithmes d'octroi de crédit des banques traditionnelles peinent à évaluer la solvabilité d'un freelance, dont les revenus peuvent varier de 20 à 50 % d'une année sur l'autre, même si la tendance est à la hausse.
                 </p>
                 <p>
                   Les principaux obstacles auxquels font face les indépendants pour un crédit immobilier freelance : l'absence de bulletins de paie (remplacés par des avis d'imposition et des bilans comptables), la variabilité des revenus perçue comme un risque, la demande de 3 ans d'ancienneté minimum pour la plupart des banques, et la difficulté à justifier les revenus en micro-entrepreneur (l'abattement forfaitaire peut masquer le revenu réel).
                 </p>
                 <p>
-                  La bonne nouvelle : un nombre croissant d'acteurs spécialisés et de courtiers comprennent le profil des travailleurs indépendants et savent construire un dossier convaincant — ou orienter vers les banques les plus ouvertes à ces profils.
+                  La bonne nouvelle : un nombre croissant d'acteurs spécialisés et de courtiers comprennent le profil des travailleurs indépendants et savent construire un dossier convaincant, ou orienter vers les banques les plus ouvertes à ces profils.
                 </p>
               </div>
             </div>
@@ -109,14 +110,14 @@ export default function PageCredit() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <p>
-                  La meilleure stratégie pour un indépendant qui veut obtenir un crédit immobilier est de passer par un courtier spécialisé dans les profils atypiques. Ces courtiers connaissent les banques ouvertes aux freelances, savent mettre en valeur votre dossier et négocient les taux en votre nom — gratuitement pour vous, puisqu'ils sont rémunérés par les banques à la signature.
+                  La meilleure stratégie pour un indépendant qui veut obtenir un crédit immobilier est de passer par un courtier spécialisé dans les profils atypiques. Ces courtiers connaissent les banques ouvertes aux freelances, savent mettre en valeur votre dossier et négocient les taux en votre nom, gratuitement pour vous, puisqu'ils sont rémunérés par les banques à la signature.
                 </p>
 
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires crédit recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Pretto</strong> — Courtier crédit immo spécialisé dans les dossiers indépendants, gratuit, commission à la signature</li>
-                    <li><strong>Defacto</strong> — Financement rapide de trésorerie freelance, sans abonnement, taux 0,05%/jour</li>
+                    <li><strong>Pretto</strong> : courtier crédit immo spécialisé dans les dossiers indépendants, gratuit, commission à la signature</li>
+                    <li><strong>Defacto</strong> : financement rapide de trésorerie freelance, sans abonnement, taux 0,05%/jour</li>
                   </ul>
                 </div>
               </div>
@@ -136,7 +137,7 @@ export default function PageCredit() {
                   Des acteurs comme Defacto analysent vos données réelles (factures, relevés URSSAF, compte bancaire) et peuvent mettre à disposition du financement en 24 à 48 heures, sans garantie personnelle et sans abonnement. C'est une alternative efficace à l'affacturage traditionnel pour les freelances qui ont des délais de paiement longs.
                 </p>
                 <p>
-                  L'essentiel reste de ne pas confondre besoin de trésorerie ponctuel et problème structurel de l'activité. Si vous avez régulièrement besoin de financement externe pour couvrir vos charges, c'est le signe qu'une <Link href="/epargne" style={{ color: "#15805F", textDecoration: "underline" }}>épargne de précaution</Link> insuffisante — et un problème à traiter en priorité.
+                  L'essentiel reste de ne pas confondre besoin de trésorerie ponctuel et problème structurel de l'activité. Si vous avez régulièrement besoin de financement externe pour couvrir vos charges, c'est le signe qu'une <Link href="/epargne" style={{ color: "#15805F", textDecoration: "underline" }}>épargne de précaution</Link> insuffisante, et un problème à traiter en priorité.
                 </p>
               </div>
             </div>
@@ -162,16 +163,16 @@ export default function PageCredit() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ta capacité d'emprunt gratuitement →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
               Le bilan Avenlib analyse votre profil financier et vous oriente vers les meilleures solutions de financement adaptées à votre statut d'indépendant, gratuitement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

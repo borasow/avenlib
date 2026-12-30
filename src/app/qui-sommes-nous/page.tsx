@@ -27,8 +27,9 @@ export default function PageQuiSommesNous() {
       <Navbar />
       <main style={{ backgroundColor: "#F1EFE8" }}>
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-8">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>Qui sommes-nous</p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5" style={{ color: "#2C2C2A" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />Qui sommes-nous</p>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-5" style={{ color: "#2C2C2A" }}>
             Un indépendant bien protégé est un indépendant vraiment libre.
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -37,14 +38,14 @@ export default function PageQuiSommesNous() {
         </section>
         <section className="max-w-3xl mx-auto px-6 pb-16 space-y-4">
           {BLOCS.map((b) => (
-            <div key={b.t} className="rounded-2xl p-7" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+            <div key={b.t} className="rounded-3xl p-7" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
               <h2 className="text-xl font-bold mb-2" style={{ color: "#2C2C2A" }}>{b.t}</h2>
               <p className="text-base leading-relaxed" style={{ color: "#4B4B47" }}>{b.p}</p>
             </div>
           ))}
           <div className="flex flex-wrap gap-3 pt-4">
-            <BilanLink className="rounded-lg px-5 py-3 text-sm font-bold" style={{ backgroundColor: "#15805F", color: "#FFFFFF" }} label="Faire mon bilan gratuit" />
-            <Link href="/outils/calcul-indemnites-arret-maladie" className="rounded-lg px-5 py-3 text-sm font-bold" style={{ border: "2px solid #1D9E75", color: "#15805F" }}>Calculer mes indemnités</Link>
+            <BilanLink className="rounded-full px-6 py-3.5 text-sm font-bold" style={{ backgroundColor: "#15805F", color: "#FFFFFF" }} label="Faire mon bilan gratuit" />
+            <Link href="/outils/calcul-indemnites-arret-maladie" className="rounded-full px-6 py-3.5 text-sm font-bold" style={{ boxShadow: "inset 0 0 0 2px #15805F", color: "#15805F" }}>Calculer mes indemnités</Link>
           </div>
         </section>
       </main>

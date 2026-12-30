@@ -22,10 +22,11 @@ export default function PageSante() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Santé & complémentaire
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Mutuelle santé indépendant : pourquoi la Sécu ne suffit pas
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -41,7 +42,7 @@ export default function PageSante() {
               { chiffre: "100 % Santé", label: "Des paniers de soins sans reste à charge en optique, dentaire et audiologie" },
               { chiffre: "0 employeur", label: "Pas de mutuelle collective : à vous de choisir et de financer la vôtre" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -51,7 +52,7 @@ export default function PageSante() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -68,7 +69,7 @@ export default function PageSante() {
                   Sur l'optique, le remboursement Sécu est symbolique : quelques euros pour des lunettes à 200-600 €. Sur le dentaire, un implant à 1 200 € est remboursé environ 110 € par la Sécu seule. L'hospitalisation couvre le séjour, mais pas la chambre individuelle ni les dépassements du chirurgien.
                 </p>
                 <p>
-                  La différence clé avec les salariés : ces derniers bénéficient d'une mutuelle collective obligatoire financée à 50 % minimum par l'employeur. Un indépendant doit financer seul sa complémentaire santé — mais peut, en contrepartie, déduire les cotisations de son revenu imposable via la loi Madelin (pour les TNS).
+                  La différence clé avec les salariés : ces derniers bénéficient d'une mutuelle collective obligatoire financée à 50 % minimum par l'employeur. Un indépendant doit financer seul sa complémentaire santé, mais peut, en contrepartie, déduire les cotisations de son revenu imposable via la loi Madelin (pour les TNS).
                 </p>
               </div>
             </div>
@@ -101,9 +102,9 @@ export default function PageSante() {
                 <div className="rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                   <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires mutuelle recommandés :</p>
                   <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                    <li><strong>Alan</strong> — Mutuelle santé 100% digitale pour indépendants, remboursements en 24h, dès 49€/mois</li>
-                    <li><strong>Heyme</strong> — Idéal pour les jeunes indépendants, offres modulables, dès 37€/mois</li>
-                    <li><strong>Harmonie Mutuelle</strong> — Leader en France, offres dédiées TNS et professions libérales, devis personnalisé</li>
+                    <li><strong>Alan</strong> : mutuelle santé 100% digitale pour indépendants, remboursements en 24h, dès 49€/mois</li>
+                    <li><strong>Heyme</strong> : idéal pour les jeunes indépendants, offres modulables, dès 37€/mois</li>
+                    <li><strong>Harmonie Mutuelle</strong> : leader en France, offres dédiées TNS et professions libérales, devis personnalisé</li>
                   </ul>
                 </div>
               </div>
@@ -120,10 +121,10 @@ export default function PageSante() {
                   La loi Madelin permet aux travailleurs non salariés (TNS) de déduire leurs cotisations de complémentaire santé de leur bénéfice imposable. C'est un avantage fiscal significatif, souvent méconnu des indépendants.
                 </p>
                 <p>
-                  <strong>Conditions :</strong> être TNS (artisan, commerçant, profession libérale — pas applicable aux gérants assimilés-salariés de SASU), souscrire un contrat « responsable et solidaire », et être à jour de ses cotisations sociales obligatoires.
+                  <strong>Conditions :</strong> être TNS (artisan, commerçant, profession libérale ; ne s'applique pas aux gérants assimilés-salariés de SASU), souscrire un contrat « responsable et solidaire », et être à jour de ses cotisations sociales obligatoires.
                 </p>
                 <p>
-                  <strong>Plafond de déduction :</strong> les cotisations santé Madelin sont déductibles dans une limite annuelle qui dépend de votre bénéfice et du plafond de la Sécurité sociale (à confirmer avec votre expert-comptable). Concrètement, pour un TNS à 30 % de TMI qui paie 1 200 €/an de mutuelle Madelin, l'économie d'impôts est de <strong>360 €/an</strong> — soit une mutuelle qui coûte réellement 840 € après avantage fiscal.
+                  <strong>Plafond de déduction :</strong> les cotisations santé Madelin sont déductibles dans une limite annuelle qui dépend de votre bénéfice et du plafond de la Sécurité sociale (à confirmer avec votre expert-comptable). Concrètement, pour un TNS à 30 % de TMI qui paie 1 200 €/an de mutuelle Madelin, l'économie d'impôts est de <strong>360 €/an</strong> : soit une mutuelle qui coûte réellement 840 € après avantage fiscal.
                 </p>
                 <p>
                   La mutuelle auto-entrepreneur, en revanche, ne bénéficie pas des déductions Madelin (les micro-entrepreneurs ne peuvent pas déduire leurs charges). Mais les cotisations peuvent être prises en compte dans le calcul de l'impôt sur le revenu via les frais réels si vous optez pour ce régime de déclaration.
@@ -152,8 +153,8 @@ export default function PageSante() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Évalue ta couverture santé gratuitement →
             </h2>
@@ -162,8 +163,8 @@ export default function PageSante() {
             </p>
             <Link
               href="/diagnostic"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }}
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }}
             >
               Évaluer ma couverture santé <ArrowRight size={18} />
             </Link>

@@ -23,10 +23,11 @@ export default function PageRetraite() {
 
         {/* Hero */}
         <section className="max-w-3xl mx-auto px-6 pt-16 pb-10">
-          <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#15805F" }}>
+          <p className="font-mono-avl mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#0E3B32", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
+            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: "#F2B72E" }} />
             Retraite & indépendants
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-6" style={{ color: "#2C2C2A" }}>
+          <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>
             Retraite des indépendants : combien toucherez-vous vraiment ?
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "#6B6B67" }}>
@@ -42,7 +43,7 @@ export default function PageRetraite() {
               { chiffre: "Seul", label: "Vous cotisez sans part employeur : vos droits dépendent de vos revenus" },
               { chiffre: "Gratuit", label: "Votre relevé de carrière sur info-retraite.fr" },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+              <div key={s.label} className="rounded-3xl p-6 text-center" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
                 <p className="text-4xl font-bold mb-2" style={{ color: "#15805F" }}>{s.chiffre}</p>
                 <p className="text-sm leading-snug" style={{ color: "#6B6B67" }}>{s.label}</p>
               </div>
@@ -52,7 +53,7 @@ export default function PageRetraite() {
 
         {/* Article */}
         <section className="max-w-3xl mx-auto px-6 pb-16">
-          <div className="rounded-2xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-3xl p-8 sm:p-12 space-y-10" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -121,7 +122,7 @@ export default function PageRetraite() {
                 <div>
                   <h3 className="text-lg font-semibold mb-2" style={{ color: "#2C2C2A" }}>Le PER indépendant : le levier numéro 1</h3>
                   <p>
-                    Le <strong>PER indépendant</strong> (Plan d'Épargne Retraite) est aujourd'hui le dispositif le plus efficace pour un freelance ou un auto-entrepreneur. Il permet de déduire les versements de son revenu imposable — jusqu'à 10 % du bénéfice imposable, majorés de 15 % de la part comprise entre 1 et 8 plafonds de la Sécurité sociale, soit jusqu'à 88 911 € en 2026 — ce qui réduit immédiatement la facture fiscale tout en constituant un capital pour la retraite.
+                    Le <strong>PER indépendant</strong> (Plan d'Épargne Retraite) est aujourd'hui le dispositif le plus efficace pour un freelance ou un auto-entrepreneur. Il permet de déduire les versements de son revenu imposable, jusqu'à 10 % du bénéfice imposable, majorés de 15 % de la part comprise entre 1 et 8 plafonds de la Sécurité sociale, soit jusqu'à 88 911 € en 2026, ce qui réduit immédiatement la facture fiscale tout en constituant un capital pour la retraite.
                   </p>
                   <p className="mt-2">
                     Exemple concret : un indépendant à 30 % de TMI qui verse 5 000 € sur son PER économise 1 500 € d'impôts cette année, tout en se constituant un capital retraite. La déduction est applicable dès la première année, sans plafond de revenus minimum.
@@ -132,9 +133,9 @@ export default function PageRetraite() {
                   <div className="mt-4 rounded-xl p-4 space-y-2" style={{ backgroundColor: "#EFF9F5", border: "1px solid #A7F3D0" }}>
                     <p className="font-semibold text-sm" style={{ color: "#085041" }}>Nos partenaires PER recommandés :</p>
                     <ul className="text-sm space-y-1" style={{ color: "#085041" }}>
-                      <li><strong>Caravel</strong> — Spécialiste PER indépendants, dès 50€/mois, frais 1,38%/an</li>
-                      <li><strong>Linxea</strong> — PER sans frais d'entrée, large choix de fonds, frais 0,5%/an</li>
-                      <li><strong>Yomoni</strong> — Gestion pilotée, dès 1 000€, frais 0,6 à 1,6%/an</li>
+                      <li><strong>Caravel</strong> : spécialiste PER indépendants, dès 50€/mois, frais 1,38%/an</li>
+                      <li><strong>Linxea</strong> : PER sans frais d'entrée, large choix de fonds, frais 0,5%/an</li>
+                      <li><strong>Yomoni</strong> : gestion pilotée, dès 1 000€, frais 0,6 à 1,6%/an</li>
                     </ul>
                   </div>
                 </div>
@@ -162,7 +163,7 @@ export default function PageRetraite() {
                   <strong>À 30 ans :</strong> Le capital temps est votre meilleur allié. Un versement de 200 € par mois sur un PER à 30 ans peut générer, avec un rendement moyen de 5 %, un capital de plus de 160 000 € à 65 ans. Commencer à 45 ans avec les mêmes versements n'en produit que 85 000 €. La différence est spectaculaire grâce aux intérêts composés.
                 </p>
                 <p>
-                  <strong>À 40 ans :</strong> Il est encore temps d'agir efficacement. Le PER devient particulièrement intéressant si votre tranche marginale d'imposition est à 30 % ou plus — la déduction fiscale « subventionne » votre épargne retraite.
+                  <strong>À 40 ans :</strong> Il est encore temps d'agir efficacement. Le PER devient particulièrement intéressant si votre tranche marginale d'imposition est à 30 % ou plus : la déduction fiscale « subventionne » votre épargne retraite.
                 </p>
                 <p>
                   <strong>À 50 ans :</strong> L'urgence est réelle. Deux leviers à activer immédiatement : maximiser les versements sur le PER (les plafonds non utilisés des 3 dernières années sont reportables) et consulter son relevé de carrière pour identifier les trimestres manquants éventuels.
@@ -194,16 +195,16 @@ export default function PageRetraite() {
 
         {/* CTA */}
         <section className="max-w-3xl mx-auto px-6 pb-20">
-          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#085041" }}>
-            <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
+          <div className="rounded-2xl px-8 py-14 text-center" style={{ backgroundColor: "#0E3B32" }}>
+            <p className="font-mono-avl text-xs font-semibold mb-4" style={{ color: "#4CC9A0" }}>Passez à l'action</p>
             <h2 className="text-2xl font-bold mb-3 text-white">
               Fais ton bilan retraite gratuit →
             </h2>
             <p className="text-sm mb-8 max-w-md mx-auto leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
-              Le bilan Avenlib calcule votre pension estimée en 13 questions et vous oriente vers les dispositifs les plus adaptés à votre statut — PER, Madelin, assurance vie — gratuitement et sans engagement.
+              Le bilan Avenlib calcule votre pension estimée en 13 questions et vous oriente vers les dispositifs les plus adaptés à votre statut (PER, Madelin, assurance vie), gratuitement et sans engagement.
             </p>
-            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "#15805F" }} label="Faire mon bilan retraite gratuit" icon={<ArrowRight size={18} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: "#0E3B32" }} label="Faire mon bilan retraite gratuit" icon={<ArrowRight size={18} />} />
           </div>
         </section>
 

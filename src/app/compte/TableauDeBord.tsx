@@ -4,7 +4,7 @@ import { ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { ICONES, NIVEAU } from "@/components/domaineUi";
 import type { ScoreDomaine } from "@/lib/scoring";
 
-export default function TableauDeBord({ scores }: { scores: Record<string, ScoreDomaine> }) {
+export default function TableauDeBord({ scores, entete = true }: { scores: Record<string, ScoreDomaine>; entete?: boolean }) {
   const lignes = Object.entries(scores)
     .map(([key, s]) => ({ key, ...s }))
     .sort((a, b) => NIVEAU[a.niveau].ordre - NIVEAU[b.niveau].ordre || a.score - b.score);
@@ -16,19 +16,21 @@ export default function TableauDeBord({ scores }: { scores: Record<string, Score
   const prioriteUrgente = priorite && priorite.niveau !== "ok";
 
   return (
-    <section className="mb-8" aria-labelledby="tdb-titre">
-      <div className="flex items-baseline justify-between mb-3 px-1">
-        <h2 id="tdb-titre" className="text-lg sm:text-xl font-bold" style={{ color: "#2C2C2A" }}>Ta protection en un coup d&apos;œil</h2>
-        <Link href="/resultats" className="text-sm font-semibold hover:underline whitespace-nowrap ml-3" style={{ color: "#15805F" }}>Bilan complet</Link>
-      </div>
+    <section className="mb-8" aria-label="Ta protection en un coup d'œil">
+      {entete && (
+        <div className="flex items-baseline justify-between mb-3 px-1">
+          <h2 id="tdb-titre" className="font-titre text-xl sm:text-2xl" style={{ color: "#2C2C2A" }}>Ta protection en un coup d&apos;œil</h2>
+          <Link href="/resultats" className="text-sm font-semibold hover:underline whitespace-nowrap ml-3" style={{ color: "#15805F" }}>Bilan complet</Link>
+        </div>
+      )}
 
       {/* Synthèse */}
-      <div className="rounded-3xl p-6 sm:p-7 text-white" style={{ backgroundColor: "#1F4A3F" }}>
+      <div className="rounded-3xl p-6 sm:p-7 text-white" style={{ backgroundColor: "#0E3B32" }}>
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
           <div>
             <p className="text-sm" style={{ color: "#9FE1CB" }}>Protection globale</p>
             <p className="leading-none mt-1">
-              <span className="text-6xl font-bold tracking-tight">{global}</span>
+              <span className="font-titre text-7xl">{global}</span>
               <span className="text-xl ml-1" style={{ color: "#9FE1CB" }}>/100</span>
             </p>
           </div>
@@ -61,7 +63,7 @@ export default function TableauDeBord({ scores }: { scores: Record<string, Score
         >
           <div className="min-w-0">
             <p className="text-sm" style={{ color: "#6B6B67" }}>À traiter en premier</p>
-            <p className="font-bold text-lg" style={{ color: "#2C2C2A" }}>{priorite.titre}</p>
+            <p className="font-titre text-xl" style={{ color: "#2C2C2A" }}>{priorite.titre}</p>
             <p className="text-sm mt-0.5 line-clamp-2" style={{ color: "#4B4B47" }}>{priorite.message}</p>
           </div>
           <span className="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-bold text-white" style={{ backgroundColor: "#15805F" }}>

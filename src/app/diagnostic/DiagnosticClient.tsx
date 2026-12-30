@@ -385,17 +385,18 @@ export default function DiagnosticClient() {
         loggedInUser.email?.split("@")[0] ||
         "";
       return (
-        <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
+        <div className="min-h-screen" style={{ backgroundColor: "#F1EFE8" }}>
           <ProgressBar progress={100} />
           <div className="max-w-lg mx-auto px-6 py-16">
             <button onClick={goBack} className="flex items-center gap-2 text-sm text-secondary mb-8 transition-colors">
               <ArrowLeft size={16} /> Retour
             </button>
-            <div className="bg-white border border-gray-100 rounded-2xl p-8">
+            <div className="bg-white rounded-3xl p-8 md:p-10"
+            style={{ boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 16px 40px -20px rgba(31,74,63,0.22)" }}>
               <div className="w-12 h-12 rounded-full flex items-center justify-center mb-6" style={{ backgroundColor: "#EFF9F5" }}>
                 <CheckSquare size={24} style={{ color: "#15805F" }} />
               </div>
-              <h2 className="text-2xl font-bold mb-2" style={{ color: "#2C2C2A" }}>
+              <h2 className="font-titre text-3xl mb-3" style={{ color: "#2C2C2A" }}>
                 Bilan mis à jour, {prenomUser} !
               </h2>
               <p className="mb-8" style={{ color: "#6B6B67" }}>
@@ -405,8 +406,8 @@ export default function DiagnosticClient() {
               <button
                 onClick={handleUpdate}
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-btn text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
-                style={{ backgroundColor: "#15805F" }}
+                className="w-full flex items-center justify-center gap-2 py-4 rounded-full text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
+                style={{ backgroundColor: "#15805F", boxShadow: "0 12px 28px -12px rgba(21,128,95,0.7)" }}
               >
                 {loading ? "Sauvegarde..." : <>Voir mes nouveaux résultats <ArrowRight size={18} /></>}
               </button>
@@ -418,20 +419,21 @@ export default function DiagnosticClient() {
 
     // Vue pour NOUVEL utilisateur (création de compte)
     return (
-      <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
+      <div className="min-h-screen" style={{ backgroundColor: "#F1EFE8" }}>
         <ProgressBar progress={100} />
         <div className="max-w-lg mx-auto px-6 py-16">
           <button onClick={goBack} className="flex items-center gap-2 text-sm text-secondary hover:text-secondary mb-8 transition-colors">
             <ArrowLeft size={16} /> Retour
           </button>
-          <div className="bg-white border border-gray-100 rounded-2xl p-8">
+          <div className="bg-white rounded-3xl p-8 md:p-10"
+            style={{ boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 16px 40px -20px rgba(31,74,63,0.22)" }}>
             <div
               className="w-12 h-12 rounded-full flex items-center justify-center mb-6"
               style={{ backgroundColor: "#EFF9F5" }}
             >
               <CheckSquare size={24} style={{ color: "#15805F" }} />
             </div>
-            <h2 className="text-2xl font-bold mb-2" style={{ color: "#2C2C2A" }}>
+            <h2 className="font-titre text-3xl mb-3" style={{ color: "#2C2C2A" }}>
               Parfait, tu y es presque !
             </h2>
             <p className="text-secondary mb-8">
@@ -447,7 +449,7 @@ export default function DiagnosticClient() {
                   value={prenom}
                   onChange={(e) => setPrenom(e.target.value)}
                   placeholder="Marie"
-                  className="w-full border border-gray-200 rounded-btn px-4 py-3 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                  className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                   required
                 />
               </div>
@@ -461,7 +463,7 @@ export default function DiagnosticClient() {
                   value={nom}
                   onChange={(e) => setNom(e.target.value)}
                   placeholder="Dupont"
-                  className="w-full border border-gray-200 rounded-btn px-4 py-3 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                  className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                 />
               </div>
               <div>
@@ -473,7 +475,7 @@ export default function DiagnosticClient() {
                   value={email}
                   onChange={(e) => { setEmail(e.target.value); if (error === "ALREADY_EXISTS") setError(""); }}
                   placeholder="marie@exemple.fr"
-                  className="w-full border border-gray-200 rounded-btn px-4 py-3 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                  className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                   required
                 />
               </div>
@@ -517,7 +519,7 @@ export default function DiagnosticClient() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="8 caractères minimum"
-                    className="w-full border border-gray-200 rounded-btn px-4 py-3 pr-11 text-sm focus:outline-none focus:border-gray-400 transition-colors"
+                    className="w-full border border-[#D3D1C7] rounded-xl bg-white px-4 py-3.5 pr-11 text-sm focus:outline-none focus:border-[#15805F] focus:ring-2 focus:ring-[#15805F]/20 transition-colors"
                     required
                   />
                   <button
@@ -565,8 +567,8 @@ export default function DiagnosticClient() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-btn text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
-                style={{ backgroundColor: "#15805F" }}
+                className="w-full flex items-center justify-center gap-2 py-4 rounded-full text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-60"
+                style={{ backgroundColor: "#15805F", boxShadow: "0 12px 28px -12px rgba(21,128,95,0.7)" }}
               >
                 {loading ? "Chargement..." : <>Voir mes résultats <ArrowRight size={18} /></>}
               </button>
@@ -587,9 +589,9 @@ export default function DiagnosticClient() {
   const currentAnswer = answers[q.id];
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#F1EFE8" }}>
       <ProgressBar progress={progress} />
-      <div className="max-w-lg mx-auto px-6 py-12">
+      <div className="max-w-xl mx-auto px-6 py-12 md:py-16">
         <div className="flex items-center justify-between mb-8">
           {step > 0 ? (
             <button
@@ -601,13 +603,13 @@ export default function DiagnosticClient() {
           ) : (
             <div />
           )}
-          <span className="text-sm text-secondary">
+          <span className="font-mono-avl rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold" style={{ color: "#5A5A56" }}>
             {step < 13 ? `Question ${step + 1} / 13` : "Question bonus"}
           </span>
 
         </div>
 
-        <h2 className="text-2xl font-bold mb-1" style={{ color: "#2C2C2A" }}>
+        <h2 className="font-titre text-3xl md:text-4xl leading-[1.1] mb-2" style={{ color: "#2C2C2A" }}>
           {q.titre}
         </h2>
         {"sousTitre" in q && (q as { sousTitre?: string }).sousTitre ? (
@@ -638,22 +640,29 @@ export default function DiagnosticClient() {
                 onClick={() =>
                   q.type === "single" ? selectSingle(option) : toggleMulti(option)
                 }
-                className={`w-full text-left px-5 py-4 rounded-xl border text-sm font-medium transition-all ${
-                  isSelected
-                    ? "border-2"
-                    : "border border-gray-200 hover:border-gray-300 bg-white"
-                }`}
+                className="group flex w-full items-center justify-between gap-4 rounded-2xl px-5 py-4 text-left text-[15px] font-medium transition-all duration-150 hover:-translate-y-0.5"
                 style={
                   isSelected
                     ? {
-                        borderColor: "#1D9E75",
-                        backgroundColor: "#EFF9F5",
-                        color: "#085041",
+                        backgroundColor: "#E1F5EE",
+                        color: "#0E3B32",
+                        boxShadow: "inset 0 0 0 2px #15805F",
                       }
-                    : { color: "#2C2C2A" }
+                    : {
+                        backgroundColor: "#FFFFFF",
+                        color: "#2C2C2A",
+                        boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 8px 20px -14px rgba(31,74,63,0.25)",
+                      }
                 }
               >
-                {option}
+                <span>{option}</span>
+                <span
+                  className="grid h-6 w-6 shrink-0 place-items-center rounded-full"
+                  style={isSelected ? { backgroundColor: "#15805F", color: "#FFFFFF" } : { boxShadow: "inset 0 0 0 2px #D3D1C7" }}
+                  aria-hidden
+                >
+                  {isSelected && <Check size={14} strokeWidth={3} />}
+                </span>
               </button>
             );
           })}
@@ -672,7 +681,7 @@ export default function DiagnosticClient() {
               }
             }}
             disabled={!currentAnswer || (currentAnswer as string[]).length === 0}
-            className="mt-8 w-full flex items-center justify-center gap-2 py-3.5 rounded-btn text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-40"
+            className="mt-8 w-full flex items-center justify-center gap-2 py-4 rounded-full text-white font-semibold transition-opacity hover:opacity-90 disabled:opacity-40"
             style={{ backgroundColor: "#15805F" }}
           >
             Continuer <ArrowRight size={18} />
@@ -685,9 +694,9 @@ export default function DiagnosticClient() {
 
 function ProgressBar({ progress }: { progress: number }) {
   return (
-    <div className="w-full h-1 bg-gray-100">
+    <div className="h-1.5 w-full" style={{ backgroundColor: "#E4E2D9" }}>
       <div
-        className="h-1 transition-all duration-300"
+        className="h-1.5 rounded-r-full transition-all duration-500 ease-out"
         style={{ width: `${progress}%`, backgroundColor: "#15805F" }}
       />
     </div>

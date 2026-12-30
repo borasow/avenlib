@@ -76,19 +76,20 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         {/* En-tête */}
         <section style={{ backgroundColor: "#F1EFE8" }}>
           <div className="max-w-3xl mx-auto px-6 pt-14 pb-10">
-            <Link href="/blog" className="text-sm" style={{ color: "#15805F" }}>← Tous les articles</Link>
-            <div className="text-xs mt-6 mb-3 font-medium" style={{ color: "#15805F" }}>
-              {a.categorie} · {formatDate(a.date)} · {a.lecture} de lecture
+            <Link href="/blog" className="text-sm font-semibold" style={{ color: "#15805F" }}>← Tous les articles</Link>
+            <div className="mt-6 mb-4 flex flex-wrap items-center gap-3">
+              <span className="font-mono-avl rounded-full px-3 py-1 text-[11px] font-semibold" style={{ backgroundColor: "#F6D66B", color: "#4A3A00" }}>{a.categorie}</span>
+              <span className="font-mono-avl text-xs" style={{ color: "#7A7A75" }}>{formatDate(a.date)} · {a.lecture} de lecture</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-5" style={{ color: "#2C2C2A" }}>{a.titre}</h1>
-            <p className="text-base sm:text-lg leading-relaxed mb-8" style={{ color: "#4A4A47" }}>{a.intro}</p>
+            <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>{a.titre}</h1>
+            <p className="text-lg sm:text-xl leading-relaxed mb-10" style={{ color: "#4A4A47" }}>{a.intro}</p>
             <Image
               src={COVERS[a.slug]}
               alt={a.titre}
               width={1200}
               height={630}
               priority
-              className="w-full h-auto rounded-2xl"
+              className="w-full h-auto rounded-3xl"
             />
           </div>
         </section>
@@ -96,8 +97,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         {/* Corps */}
         <section style={{ backgroundColor: "#FFFFFF" }}>
           <div className="max-w-3xl mx-auto px-6 py-12">
-            <div className="rounded-2xl p-6 mb-8" style={{ backgroundColor: "#E1F5EE", border: "1px solid #9FE1CB" }}>
-              <p className="text-sm font-bold mb-3" style={{ color: DARK }}>À retenir</p>
+            <div className="rounded-3xl p-6 md:p-8 mb-10" style={{ backgroundColor: "#E1F5EE" }}>
+              <p className="font-titre text-xl mb-4" style={{ color: DARK }}>À retenir</p>
               <ul className="space-y-2">
                 {a.aretenir.map((x) => (
                   <li key={x} className="flex gap-2 text-sm leading-relaxed" style={{ color: DARK }}>
@@ -110,7 +111,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
             {a.sections.length > 2 && (
               <nav className="mb-10 text-sm" aria-label="Sommaire">
-                <p className="font-bold mb-2" style={{ color: "#2C2C2A" }}>Sommaire</p>
+                <p className="font-titre text-xl mb-3" style={{ color: "#2C2C2A" }}>Sommaire</p>
                 <ol className="list-decimal pl-5 space-y-1" style={{ color: "#15805F" }}>
                   {a.sections.map((s) => (
                     <li key={s.titre}><a href={`#${anchor(s.titre)}`} className="underline">{s.titre}</a></li>
@@ -122,12 +123,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <article className="space-y-10">
               {a.sections.map((s) => (
                 <div key={s.titre} id={anchor(s.titre)} className="scroll-mt-24">
-                  <h2 className="text-xl sm:text-2xl font-semibold mb-3" style={{ color: "#2C2C2A" }}>{s.titre}</h2>
+                  <h2 className="text-2xl sm:text-3xl mb-4" style={{ color: "#2C2C2A" }}>{s.titre}</h2>
                   {s.paragraphes.map((p, i) => (
-                    <p key={i} className="text-base leading-relaxed mb-3" style={{ color: "#4A4A47" }}>{p}</p>
+                    <p key={i} className="text-[17px] leading-8 mb-4" style={{ color: "#3F3F3C" }}>{p}</p>
                   ))}
                   {s.liste && (
-                    <ul className="list-disc pl-5 space-y-2 text-base leading-relaxed" style={{ color: "#4A4A47" }}>
+                    <ul className="list-disc pl-5 space-y-2 text-[17px] leading-8 marker:text-[#15805F]" style={{ color: "#3F3F3C" }}>
                       {s.liste.map((l) => <li key={l}>{l}</li>)}
                     </ul>
                   )}
@@ -144,10 +145,10 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
         {/* Appel à l'action */}
         <section style={{ backgroundColor: DARK }}>
           <div className="max-w-3xl mx-auto px-6 py-14 text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold mb-3 text-white">{a.ctaTitre}</h2>
+            <h2 className="text-3xl sm:text-4xl mb-4 text-white">{a.ctaTitre}</h2>
             <p className="text-base mb-7" style={{ color: "#D5EDE4" }}>{a.ctaTexte}</p>
-            <BilanLink className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-semibold"
-              style={{ backgroundColor: "#FFFFFF", color: DARK }} label="Faire mon bilan gratuit" icon={<ArrowRight size={16} />} />
+            <BilanLink className="inline-flex items-center gap-2 px-8 py-4 rounded-full text-base font-semibold transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: "#4CC9A0", color: DARK }} label="Faire mon bilan gratuit" icon={<ArrowRight size={16} />} />
           </div>
         </section>
 

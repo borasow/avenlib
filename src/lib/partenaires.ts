@@ -273,7 +273,7 @@ export const DOMAINE_META: Record<string, { titre: string; description: string; 
   portage_salarial: {
     titre: "Portage salarial",
     description: "Le portage salarial te permet de travailler en freelance tout en bénéficiant du statut de salarié : accès au chômage, mutuelle d'entreprise, retraite complémentaire, prévoyance. Une alternative souvent ignorée des indépendants qui démarrent.",
-    conseil: "Si tu es en début d'activité ou en micro-entrepreneur, le portage salarial peut te donner accès à des protections que tu n'as pas aujourd'hui — sans renoncer à ta liberté de choisir tes missions.",
+    conseil: "Si tu es en début d'activité ou en micro-entrepreneur, le portage salarial peut te donner accès à des protections que tu n'as pas aujourd'hui, sans renoncer à ta liberté de choisir tes missions.",
   },
   credit: {
     titre: "Crédit & financement",
@@ -311,7 +311,7 @@ export function getPartenaires(
     case "retraite":
       if (existant.includes("PER / épargne retraite")) {
         return all.map((p) =>
-          p.nom === "Caravel" ? { ...p, tag: undefined, description: p.description + " (tu as déjà un PER — compare les frais)" } : p
+          p.nom === "Caravel" ? { ...p, tag: undefined, description: p.description + " (tu as déjà un PER, compare les frais)" } : p
         );
       }
       return all;

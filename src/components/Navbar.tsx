@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { label: "Qui sommes-nous ?", href: "/qui-sommes-nous" },
   { label: "Pourquoi Avenlib ?", href: "/#pourquoi" },
   { label: "Comment ça marche ?", href: "/#comment" },
+  { label: "Ton métier", href: "/metiers" },
   { label: "Blog", href: "/blog" },
 ];
 
@@ -99,7 +100,7 @@ export default function Navbar() {
         {/* Desktop */}
         <div className="hidden xl:flex items-center gap-4 2xl:gap-7">
           {NAV_LINKS.slice(0, 3).map((l) => (
-            <Link key={l.label} href={l.href} className="transition-opacity hover:opacity-70" style={linkStyle}>
+            <Link key={l.label} href={l.href} className={`transition-opacity hover:opacity-70 ${l.href === "/qui-sommes-nous" ? "hidden 2xl:block" : ""}`} style={linkStyle}>
               {l.label}
             </Link>
           ))}

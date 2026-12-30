@@ -144,8 +144,19 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="relative">
-              <ApercuBilan />
+            <div className="relative pb-10 lg:pb-0">
+              <Image
+                src="/photos/hero.jpg"
+                alt="Une indépendante sourit devant son ordinateur dans son bureau"
+                width={1100}
+                height={1375}
+                priority
+                className="ml-auto w-full max-w-md lg:max-w-none lg:w-full aspect-[4/5] rounded-2xl object-cover"
+                sizes="(min-width: 1024px) 460px, 90vw"
+              />
+              <div className="relative -mt-24 mr-auto w-[92%] max-w-sm sm:-mt-28 lg:absolute lg:-left-10 lg:-bottom-8 lg:mt-0 lg:w-[320px]">
+                <ApercuBilan compact />
+              </div>
             </div>
           </div>
         </section>

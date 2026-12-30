@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import BilanLink from "@/components/BilanLink";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -166,6 +167,27 @@ export default function Home() {
         </section>
 
         {/* ── Neuf domaines ── */}
+        {/* Pour qui */}
+        <section className="max-w-6xl mx-auto px-6 pb-24">
+          <h2 className="text-3xl md:text-5xl font-titre leading-[1.08] mb-12 max-w-3xl" style={TITRE}>
+            Pour tous ceux qui travaillent à leur compte.
+          </h2>
+          <div className="grid gap-8 md:grid-cols-2">
+            {[
+              { src: "/photos/independante.jpg", alt: "Une indépendante travaille sur son ordinateur dans son bureau", titre: "Freelances, consultants, créatifs", texte: "Micro-entrepreneurs, sociétés unipersonnelles, portage : le bilan s'adapte à ton statut." },
+              { src: "/photos/artisan.jpg", alt: "Un artisan menuisier consulte une tablette dans son atelier", titre: "Artisans, commerçants, professions libérales", texte: "Pas de patron ni de RH pour t'expliquer ta retraite ou ta prévoyance. Avenlib le fait." },
+            ].map((c) => (
+              <figure key={c.titre}>
+                <Image src={c.src} alt={c.alt} width={1400} height={933} className="w-full h-auto rounded-xl" sizes="(min-width: 768px) 560px, 100vw" />
+                <figcaption className="mt-5">
+                  <p className="text-xl font-semibold" style={{ color: ENCRE, letterSpacing: "-0.01em" }}>{c.titre}</p>
+                  <p className="mt-1 text-[15px] leading-relaxed" style={{ color: GRIS }}>{c.texte}</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
         <section className="bg-white py-24 mb-24">
           <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-2xl mb-12">

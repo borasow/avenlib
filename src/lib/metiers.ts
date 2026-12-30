@@ -69,6 +69,7 @@ export const METIERS: Metier[] = [
   },
   {
     slug: "consultant-independant",
+    photo: { src: "/photos/consultant.jpg", alt: "Un consultant indépendant travaille sur son ordinateur dans un café" },
     nom: "Consultant indépendant",
     titre: "Consultant indépendant : revenu net, protection et retraite",
     meta: "Consultant indépendant : calcule ton revenu net, ta couverture en cas d'arrêt et ta retraite. Bilan gratuit.",

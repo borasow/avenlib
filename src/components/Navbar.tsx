@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import BilanLink from "@/components/BilanLink";
+import BilanLink, { useBilanFait } from "@/components/BilanLink";
 import { OUTILS } from "@/lib/outils";
 import { createClient } from "@/lib/supabase/client";
 import { effacerBilanLocal, restaurerBilan } from "@/lib/bilanLocal";
@@ -22,6 +22,7 @@ const linkStyle = { color: "#2C2C2A", fontSize: "15px", fontWeight: 600, whiteSp
 
 export default function Navbar() {
   const [prenom, setPrenom] = useState<string | null>(null);
+  const bilanFait = useBilanFait();
   const [ready, setReady] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -98,9 +99,9 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop */}
-        <div className="hidden xl:flex items-center gap-4 2xl:gap-7">
+        <div className="hidden xl:flex items-center gap-4 2xl:gap-5">
           {NAV_LINKS.slice(0, 3).map((l) => (
-            <Link key={l.label} href={l.href} className={`transition-opacity hover:opacity-70 ${l.href === "/qui-sommes-nous" ? "hidden 2xl:block" : ""}`} style={linkStyle}>
+            <Link key={l.label} href={l.href} className={`transition-opacity hover:opacity-70 ${l.href === "/qui-sommes-nous" ? "hidden" : ""}`} style={linkStyle}>
               {l.label}
             </Link>
           ))}
@@ -178,7 +179,7 @@ export default function Navbar() {
               </div>
             ) : (
               <Link href="/connexion" className="transition-opacity hover:opacity-70" style={linkStyle}>
-                Se connecter
+                {bilanFait ? "Créer mon compte" : "Se connecter"}
               </Link>
             )
           )}
@@ -259,7 +260,7 @@ export default function Navbar() {
                 style={linkStyle}
                 onClick={() => setMobileOpen(false)}
               >
-                Se connecter
+                {bilanFait ? "Créer mon compte" : "Se connecter"}
               </Link>
             )
           )}

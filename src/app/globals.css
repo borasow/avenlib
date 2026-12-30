@@ -36,8 +36,9 @@ body {
 
 /* Petites étiquettes techniques (JetBrains Mono) */
 .font-mono-avl {
-  font-family: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
-  letter-spacing: -0.01em;
+  font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 /* Surlignage jaune sous une phrase clé */

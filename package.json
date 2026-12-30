@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.2",
-    "@fontsource-variable/jetbrains-mono": "^6.0.2",
     "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
     "@supabase/ssr": "^0.10.3",
     "@supabase/supabase-js": "^2.105.4",

@@ -3,16 +3,16 @@ import type { CSSProperties } from "react";
 type Ligne = { nom: string; fait: string; etat: string; couleur: string };
 
 const LIGNES: Ligne[] = [
-  { nom: "Retraite", fait: "environ 620 € par mois", etat: "urgent", couleur: "#B23A32" },
-  { nom: "Arrêt maladie", fait: "65,84 € par jour au maximum", etat: "urgent", couleur: "#B23A32" },
-  { nom: "Santé", fait: "mutuelle à comparer", etat: "à optimiser", couleur: "#9A6A00" },
-  { nom: "Fiscalité", fait: "régime à vérifier", etat: "à optimiser", couleur: "#9A6A00" },
-  { nom: "Banque pro", fait: "compte séparé en place", etat: "en ordre", couleur: "#15805F" },
+  { nom: "Retraite", fait: "environ 620 € par mois", etat: "urgent", couleur: "#D2554B" },
+  { nom: "Arrêt maladie", fait: "65,84 € par jour au maximum", etat: "urgent", couleur: "#D2554B" },
+  { nom: "Santé", fait: "mutuelle à comparer", etat: "à optimiser", couleur: "#E0A526" },
+  { nom: "Fiscalité", fait: "régime à vérifier", etat: "à optimiser", couleur: "#E0A526" },
+  { nom: "Banque pro", fait: "compte séparé en place", etat: "en ordre", couleur: "#2E9E78" },
 ];
 
 const FICHE: CSSProperties = {
-  border: "1.5px solid #0E3B32",
-  boxShadow: "7px 7px 0 #0E3B32",
+  border: "1px solid #E1DED3",
+  boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 24px 48px -24px rgba(31,74,63,0.25)",
 };
 
 // Aperçu illustratif d'un bilan, présenté comme une fiche papier avec des chiffres concrets.
@@ -40,7 +40,8 @@ export default function ApercuBilan() {
               <span className="block text-[15px] font-semibold" style={{ color: "#2C2C2A" }}>{l.nom}</span>
               <span className="block text-sm" style={{ color: "#5A5A56" }}>{l.fait}</span>
             </span>
-            <span className="shrink-0 text-sm font-semibold" style={{ color: l.couleur }}>
+            <span className="flex shrink-0 items-center gap-2 text-[13px]" style={{ color: "#5A5A56" }}>
+              <span className="h-2 w-2 rounded-full" style={{ backgroundColor: l.couleur }} aria-hidden />
               {l.etat}
             </span>
           </li>

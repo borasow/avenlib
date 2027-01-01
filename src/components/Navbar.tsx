@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import BilanLink, { useBilanFait } from "@/components/BilanLink";
+import BilanLink from "@/components/BilanLink";
 import { OUTILS } from "@/lib/outils";
 import { createClient } from "@/lib/supabase/client";
 import { effacerBilanLocal, restaurerBilan } from "@/lib/bilanLocal";
@@ -22,7 +22,6 @@ const linkStyle = { color: "#2C2C2A", fontSize: "15px", fontWeight: 600, whiteSp
 
 export default function Navbar() {
   const [prenom, setPrenom] = useState<string | null>(null);
-  const bilanFait = useBilanFait();
   const [ready, setReady] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -179,13 +178,18 @@ export default function Navbar() {
               </div>
             ) : (
               <Link href="/connexion" className="transition-opacity hover:opacity-70" style={linkStyle}>
-                {bilanFait ? "Créer mon compte" : "Se connecter"}
+                Se connecter
               </Link>
             )
           )}
 
-          <BilanLink className="font-semibold px-5 py-2.5 rounded-full text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "#15805F", fontSize: "15px", whiteSpace: "nowrap" }} label="Faire mon bilan" />
+          {prenom ? (
+            <BilanLink className="font-semibold px-5 py-2.5 rounded-full text-white transition-opacity hover:opacity-90"
+              style={{ backgroundColor: "#15805F", fontSize: "15px", whiteSpace: "nowrap" }} label="Faire mon bilan" />
+          ) : (
+            <Link href="/diagnostic" className="font-semibold px-5 py-2.5 rounded-full text-white transition-opacity hover:opacity-90"
+              style={{ backgroundColor: "#15805F", fontSize: "15px", whiteSpace: "nowrap" }}>Faire mon bilan</Link>
+          )}
         </div>
 
         {/* Mobile burger */}
@@ -260,17 +264,28 @@ export default function Navbar() {
                 style={linkStyle}
                 onClick={() => setMobileOpen(false)}
               >
-                {bilanFait ? "Créer mon compte" : "Se connecter"}
+                Se connecter
               </Link>
             )
           )}
 
-          <BilanLink
-            label="Faire mon bilan"
-            className="font-semibold px-4 py-3 rounded-full text-white text-center transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "#15805F", fontSize: "17px" }}
-            onClick={() => setMobileOpen(false)}
-          />
+          {prenom ? (
+            <BilanLink
+              label="Faire mon bilan"
+              className="font-semibold px-4 py-3 rounded-full text-white text-center transition-opacity hover:opacity-90"
+              style={{ backgroundColor: "#15805F", fontSize: "17px" }}
+              onClick={() => setMobileOpen(false)}
+            />
+          ) : (
+            <Link
+              href="/diagnostic"
+              className="font-semibold px-4 py-3 rounded-full text-white text-center transition-opacity hover:opacity-90"
+              style={{ backgroundColor: "#15805F", fontSize: "17px" }}
+              onClick={() => setMobileOpen(false)}
+            >
+              Faire mon bilan
+            </Link>
+          )}
         </div>
       )}
     </nav>

@@ -2,9 +2,11 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Calculateur from "./Calculateur";
 import { MAJ_CHIFFRES } from "@/lib/outils";
+import { OUTILS_SEO } from "@/lib/outilsSeo";
+import OutilSuite from "@/components/calc/OutilSuite";
 
-const TITLE = "Arrêt maladie indépendant : combien tu touches ? Calculateur gratuit";
-const DESC = "Estime tes indemnités journalières d'indépendant (SSI), le jour de carence et le manque à gagner face à tes charges. Gratuit, sans inscription.";
+const TITLE = OUTILS_SEO["calcul-indemnites-arret-maladie"].seoTitre;
+const DESC = OUTILS_SEO["calcul-indemnites-arret-maladie"].seoDescription;
 
 export const metadata = {
   title: TITLE,
@@ -31,7 +33,7 @@ export default function PageCalculateur() {
         <section className="max-w-5xl mx-auto px-6 pb-10">
           <Calculateur />
         </section>
-        <section className="max-w-3xl mx-auto px-6 pb-20">
+        <section className="max-w-3xl mx-auto px-6 pb-12">
           <div className="rounded-3xl p-8 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)", color: "#4B4B47" }}>
             <h2 className="text-xl font-bold" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
             <p>L&apos;indemnité journalière correspond à 1/730 de ton revenu annuel moyen des 3 dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 060 €), soit 65,84 € brut par jour au maximum. Elle démarre après 3 jours de carence.</p>
@@ -46,6 +48,8 @@ export default function PageCalculateur() {
             <p style={{ color: "#6B6B67" }}>Information générale, pas un conseil personnalisé. Chiffres 2026, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier. Sources : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36708" target="_blank" rel="noopener noreferrer" className="underline">service-public.gouv.fr</a>, ameli.fr.</p>
           </div>
         </section>
+        <OutilSuite slug="calcul-indemnites-arret-maladie" />
+        <div className="pb-8" />
       </main>
       <Footer />
     </>

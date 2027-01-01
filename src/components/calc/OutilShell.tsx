@@ -3,15 +3,20 @@ import { ReactNode } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MAJ_CHIFFRES, OUTILS, SOURCES } from "@/lib/outils";
+import { OUTILS_SEO } from "@/lib/outilsSeo";
+import OutilSuite from "@/components/calc/OutilSuite";
 
 export function outilMetadata(slug: string) {
   const o = OUTILS.find((x) => x.slug === slug)!;
   const url = `https://avenlib.fr/outils/${slug}`;
+  const seo = OUTILS_SEO[slug];
+  const titre = seo?.seoTitre ?? `${o.titre} | Avenlib`;
+  const description = seo?.seoDescription ?? o.meta;
   return {
-    title: `${o.titre} | Avenlib`,
-    description: o.meta,
+    title: titre,
+    description,
     alternates: { canonical: url },
-    openGraph: { title: o.titre, description: o.meta, url, images: [{ url: "https://avenlib.fr/logo-avenlib.png", alt: "Avenlib" }] },
+    openGraph: { title: titre, description, url, images: [{ url: "https://avenlib.fr/logo-avenlib.png", alt: "Avenlib" }] },
   };
 }
 
@@ -46,6 +51,7 @@ export default function OutilShell({ slug, children, methode }: { slug: string; 
             )}
           </div>
         </section>
+        <OutilSuite slug={slug} />
         <section className="max-w-5xl mx-auto px-6 pb-20">
           <h2 className="text-2xl mb-5" style={{ color: "#2C2C2A" }}>Les autres calculateurs</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">

@@ -7,6 +7,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { ARTICLES, getArticle, formatDate } from "@/lib/blog";
+import { OUTILS } from "@/lib/outils";
+import { outilsPourArticle } from "@/lib/outilsSeo";
 
 const DARK = "#1F4A3F";
 
@@ -126,6 +128,29 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 </div>
               ))}
             </article>
+
+            {outilsPourArticle(a.slug).length > 0 && (
+              <div className="mt-12">
+                <h2 className="text-2xl mb-4" style={{ color: "#2C2C2A" }}>Calculez avec vos propres chiffres</h2>
+                <ul style={{ borderTop: "2px solid #2C2C2A" }}>
+                  {outilsPourArticle(a.slug).map((slug) => {
+                    const o = OUTILS.find((x) => x.slug === slug);
+                    if (!o) return null;
+                    return (
+                      <li key={slug} style={{ borderBottom: "1px solid #D9D6CB" }}>
+                        <Link href={`/outils/${slug}`} className="flex items-center justify-between gap-4 py-4" style={{ color: "#0E3B32" }}>
+                          <span>
+                            <span className="block text-[15px] font-semibold">{o.nav}</span>
+                            <span className="block text-sm" style={{ color: "#5A5A56" }}>{o.accroche}</span>
+                          </span>
+                          <ArrowRight size={16} className="shrink-0" />
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
 
             <p className="text-xs mt-10" style={{ color: "#6B6B67" }}>
               Cet article est une information générale et ne constitue pas un conseil personnalisé. Les règles et plafonds évoluent : vérifiez-les auprès des sources officielles ou d&apos;un professionnel.

@@ -21,7 +21,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Les 3 jours de carence sont-ils indemnisés ?", r: "Non. Les indemnités ne démarrent qu'après ces 3 jours, tu les supportes donc sur tes revenus ou ton épargne." },
       { q: "Comment compenser l'écart avec mon revenu habituel ?", r: "Une prévoyance (souvent un contrat Madelin) verse une indemnité complémentaire. L'outil prévoyance calcule le montant à garantir pour couvrir tes charges." },
     ],
-    articles: ["prevoyance-independant", "protection-sociale-independant", "artisan-independant-protection-assurance"],
+    articles: ["arret-maladie-auto-entrepreneur-combien-toucher", "prevoyance-independant", "protection-sociale-independant", "artisan-independant-protection-assurance"],
   },
   "prevoyance-independant": {
     seoTitre: "Prévoyance indépendant : quel montant garantir ? Simulateur",
@@ -31,7 +31,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "C'est quoi la franchise d'une prévoyance ?", r: "C'est le nombre de jours d'arrêt avant que le contrat commence à verser. Plus elle est longue, moins la cotisation est élevée." },
       { q: "La prévoyance est-elle déductible ?", r: "Les contrats Madelin, réservés aux travailleurs non salariés, peuvent être déductibles du revenu imposable dans certaines limites. Fais confirmer le plafond par ton comptable." },
     ],
-    articles: ["prevoyance-independant", "protection-sociale-independant", "consultant-independant-protection-sociale"],
+    articles: ["prevoyance-madelin-independant-definition", "prevoyance-independant", "protection-sociale-independant", "consultant-independant-protection-sociale"],
   },
   "matelas-securite": {
     seoTitre: "Épargne de précaution indépendant : combien de mois ?",
@@ -41,7 +41,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Quelles charges compter ?", r: "Tes dépenses personnelles fixes (logement, alimentation, assurances) et tes charges professionnelles incompressibles, y compris les cotisations à payer." },
       { q: "Où placer cette épargne ?", r: "Sur un support disponible à tout moment, comme un livret. Un conseiller peut t'aider à choisir selon ta situation." },
     ],
-    articles: ["graphiste-freelance-protection-revenus", "photographe-independant-protection-revenus", "consultant-independant-protection-sociale"],
+    articles: ["epargne-de-precaution-freelance-combien-de-mois", "graphiste-freelance-protection-revenus", "photographe-independant-protection-revenus", "consultant-independant-protection-sociale"],
   },
   "revenu-net-independant": {
     seoTitre: "Revenu net micro-entrepreneur : combien je garde ? Calcul",
@@ -51,7 +51,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Les cotisations se calculent-elles sur le bénéfice ?", r: "En micro-entreprise, elles se calculent sur le chiffre d'affaires encaissé, sans déduire tes charges réelles." },
       { q: "Et l'impôt sur le revenu ?", r: "Il s'ajoute aux cotisations. En régime micro, il est calculé après un abattement forfaitaire sur ton chiffre d'affaires. L'outil l'intègre dans le net final." },
     ],
-    articles: ["micro-entrepreneur-2026-plafonds-cotisations", "developpeur-freelance-protection-sociale"],
+    articles: ["combien-garde-micro-entrepreneur-50000-chiffre-affaires", "micro-entrepreneur-2026-plafonds-cotisations", "developpeur-freelance-protection-sociale"],
   },
   "micro-ou-reel": {
     seoTitre: "Micro-entreprise ou régime réel : comparer son net",
@@ -61,7 +61,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Peut-on changer de régime ?", r: "Oui, sous conditions et dans des délais précis. Fais valider ton choix par un expert-comptable avant de te lancer." },
       { q: "Le micro est-il toujours plus simple ?", r: "Oui côté comptabilité, mais il n'est pas toujours le plus économique. L'outil compare les deux sur tes chiffres." },
     ],
-    articles: ["micro-entrepreneur-2026-plafonds-cotisations", "optimisation-fiscale-freelance", "developpeur-freelance-protection-sociale"],
+    articles: ["micro-entreprise-ou-regime-reel-comparaison", "micro-entrepreneur-2026-plafonds-cotisations", "optimisation-fiscale-freelance", "developpeur-freelance-protection-sociale"],
   },
   "tjm-freelance": {
     seoTitre: "Calcul du TJM freelance : combien facturer par jour ?",
@@ -71,7 +71,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Pourquoi mon TJM n'est-il pas mon salaire divisé par 20 ?", r: "Parce qu'en freelance, congés, maladie, prospection et administratif ne sont pas payés. Le TJM doit les couvrir, en plus des cotisations et des charges." },
       { q: "Combien de jours facturables par an ?", r: "L'outil part de 253 jours ouvrés, puis retire tes congés, ton arrêt maladie prévu et ta part de temps non facturé." },
     ],
-    articles: ["developpeur-freelance-protection-sociale", "consultant-independant-protection-sociale", "graphiste-freelance-protection-revenus"],
+    articles: ["calculer-tjm-freelance-exemple", "developpeur-freelance-protection-sociale", "consultant-independant-protection-sociale", "graphiste-freelance-protection-revenus"],
   },
   "calcul-impot-revenu": {
     seoTitre: "Calcul de l'impôt sur le revenu 2026 : barème et parts",
@@ -111,7 +111,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Et pour la vente de marchandises ?", r: "Le seuil est de 85 000 € et le seuil majoré de 93 500 €." },
       { q: "Que se passe-t-il si je dépasse le seuil ?", r: "Entre le seuil de base et le seuil majoré, tu restes sans TVA jusqu'au 31 décembre et tu la factures dès le 1er janvier. Au-delà du seuil majoré, la TVA s'applique dès le jour du dépassement." },
     ],
-    articles: ["formateur-independant-protection-revenus", "micro-entrepreneur-2026-plafonds-cotisations"],
+    articles: ["seuil-tva-micro-entrepreneur-depassement", "formateur-independant-protection-revenus", "micro-entrepreneur-2026-plafonds-cotisations"],
   },
   "freelance-vs-salarie": {
     seoTitre: "Freelance ou salarié : quel TJM pour égaler ton CDI ?",
@@ -121,7 +121,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Pourquoi le TJM doit-il être bien plus élevé que le salaire journalier ?", r: "Parce que congés, arrêts maladie et jours sans mission ne sont plus payés, et que tu paies seul tes cotisations et ta protection." },
       { q: "Qu'est-ce qu'un freelance perd en quittant le salariat ?", r: "Une mutuelle et une prévoyance financées par l'employeur, et une retraite complémentaire automatique. Le bilan Avenlib montre ce qu'il faut remplacer." },
     ],
-    articles: ["developpeur-freelance-protection-sociale", "consultant-independant-protection-sociale", "protection-sociale-independant"],
+    articles: ["freelance-ou-cdi-combien-facturer", "developpeur-freelance-protection-sociale", "consultant-independant-protection-sociale", "protection-sociale-independant"],
   },
   "echeances-independant": {
     seoTitre: "Échéances micro-entrepreneur : Urssaf, impôts, CFE",
@@ -131,7 +131,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "À quelle date est la déclaration de revenus ?", r: "Elle a lieu au printemps et la date varie selon le département. Le calendrier de l'outil est indicatif : vérifie la date officielle sur impots.gouv.fr." },
       { q: "Comment être prévenu ?", r: "Laisse ton email dans l'outil : tu reçois un rappel 5 jours avant chaque échéance. Tu peux te désinscrire à tout moment." },
     ],
-    articles: ["micro-entrepreneur-2026-plafonds-cotisations", "facture-electronique-independants-2026", "artisan-independant-protection-assurance"],
+    articles: ["declaration-urssaf-micro-entrepreneur-mensuelle-trimestrielle", "cfe-micro-entrepreneur-qui-paie-quand", "micro-entrepreneur-2026-plafonds-cotisations", "facture-electronique-independants-2026", "artisan-independant-protection-assurance"],
   },
   "devis-facture-gratuit": {
     seoTitre: "Générateur de devis et facture gratuit (PDF, micro)",
@@ -141,12 +141,12 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Quelle mention mettre si je ne facture pas la TVA ?", r: "« TVA non applicable, article 293 B du CGI ». Cette référence légale évolue avec le passage au code des impositions sur les biens et services : l'ancienne mention reste admise pour l'instant." },
       { q: "La facture électronique change-t-elle quelque chose ?", r: "L'émission de factures électroniques devient obligatoire pour les petites entreprises à partir de septembre 2027. Ce générateur convient jusque-là pour tes devis et factures en PDF." },
     ],
-    articles: ["facture-electronique-independants-2026", "photographe-independant-protection-revenus", "graphiste-freelance-protection-revenus"],
+    articles: ["mentions-obligatoires-facture-micro-entrepreneur", "facture-electronique-independants-2026", "photographe-independant-protection-revenus", "graphiste-freelance-protection-revenus"],
   },
 };
 
 export function articlesPourOutil(slug: string): Article[] {
-  return (OUTILS_SEO[slug]?.articles ?? []).map((s) => getArticle(s)).filter((a): a is Article => Boolean(a));
+  return (OUTILS_SEO[slug]?.articles ?? []).slice(0, 4).map((s) => getArticle(s)).filter((a): a is Article => Boolean(a));
 }
 
 /** Calculateurs à proposer sous un article (déduits de la liste ci-dessus). */

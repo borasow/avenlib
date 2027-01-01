@@ -1,3 +1,5 @@
+import { ARTICLES_RECHERCHE } from "@/lib/blogRecherche";
+
 export type ArticleSection = {
   titre: string;
   paragraphes: string[];
@@ -19,7 +21,7 @@ export type Article = {
   sources: { label: string; url: string }[];
 };
 
-export const ARTICLES: Article[] = [
+const ARTICLES_BASE: Article[] = [
   {
     slug: "retraite-freelance",
     titre: "Retraite freelance : combien toucherez-vous vraiment ?",
@@ -856,6 +858,8 @@ export const ARTICLES: Article[] = [
     ]
   },
 ];
+
+export const ARTICLES: Article[] = [...ARTICLES_BASE, ...ARTICLES_RECHERCHE];
 
 export function getArticle(slug: string): Article | undefined {
   return ARTICLES.find((a) => a.slug === slug);

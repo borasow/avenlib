@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { Resend } from "resend";
 import { timingSafeEqual } from "crypto";
+import { envoyerSuiviMensuel } from "@/lib/suivi";
 import { SITE_URL, unsubscribeApiUrl, unsubscribePageUrl } from "@/lib/newsletter";
 
 export const dynamic = "force-dynamic";
@@ -70,5 +71,10 @@ export async function GET(req: NextRequest) {
       envoyes++;
     }
   }
-  return NextResponse.json({ ok: true, candidats: data?.length ?? 0, envoyes });
+  // Le 1er du mois, on envoie aussi le suivi du mois écoulé (évite une tâche planifiée de plus).
+  let suivi: unknown = undefined;
+  if (new Date().getUTCDate() === 1) {
+    try { suivi = await envoyerSuiviMensuel(); } catch (e) { suivi = { ok: false, erreur: String(e) }; }
+  }
+  return NextResponse.json({ ok: true, candidats: data?.length ?? 0, envoyes, suivi });
 }

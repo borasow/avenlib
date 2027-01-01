@@ -5,7 +5,7 @@ import { calculerIj, Statut, CARENCE_JOURS } from "@/lib/ij";
 import { Cta, EmailCapture } from "@/components/calc/ui";
 
 const fmt = (n: number) => n.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
-const fieldStyle = { border: "2px solid #E8E6DF", backgroundColor: "#FFFFFF", color: "#2C2C2A" };
+const fieldStyle = { border: "1px solid #D9D6CB", backgroundColor: "#FFFFFF", color: "#2C2C2A" };
 
 export default function Calculateur() {
   const [statut, setStatut] = useState<Statut>("reel");
@@ -27,7 +27,7 @@ export default function Calculateur() {
   return (
     <div>
     <div className="grid md:grid-cols-2 gap-6">
-      <div className="rounded-2xl p-6 space-y-5" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+      <div className="rounded-2xl p-6 space-y-5" style={{ backgroundColor: "#FFFFFF", border: "1px solid #D9D6CB" }}>
         <label className="block text-sm font-semibold" style={{ color: "#2C2C2A" }}>
           Ton statut
           <select value={statut} onChange={(e) => setStatut(e.target.value as Statut)} className="mt-2 w-full rounded-lg px-3 py-3 text-base" style={fieldStyle}>

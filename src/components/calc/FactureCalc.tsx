@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 type Ligne = { d: string; q: string; p: string };
-const fieldStyle = { border: "2px solid #E8E6DF", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
+const fieldStyle = { border: "1px solid #D9D6CB", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
 const eur = (n: number) => n.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
 const num = (s: string) => { const n = parseFloat(s.replace(",", ".")); return isFinite(n) ? n : 0; };
 
@@ -45,7 +45,7 @@ export default function FactureCalc() {
     <div>
       <style>{`@media print { body * { visibility: hidden !important; } #doc, #doc * { visibility: visible !important; } #doc { position: absolute; left: 0; top: 0; width: 100%; border: none !important; } }`}</style>
       <div className="grid lg:grid-cols-2 gap-6 items-start">
-        <div className="rounded-2xl p-6 space-y-4" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+        <div className="rounded-2xl p-6 space-y-4" style={{ backgroundColor: "#FFFFFF", border: "1px solid #D9D6CB" }}>
           <div className="flex gap-2">
             {(["facture", "devis"] as const).map((t) => (
               <button key={t} type="button" onClick={() => setType(t)} className="flex-1 rounded-lg px-4 py-2 text-sm font-bold" style={{ backgroundColor: type === t ? "#1D9E75" : "#F1EFE8", color: type === t ? "#FFFFFF" : "#2C2C2A" }}>
@@ -88,7 +88,7 @@ export default function FactureCalc() {
           <p className="text-xs" style={{ color: "#6B6B67" }}>Rien n&apos;est envoyé ni enregistré : tout reste dans ton navigateur. Dans la fenêtre d&apos;impression, choisis &laquo; Enregistrer au format PDF &raquo;.</p>
         </div>
 
-        <div id="doc" className="rounded-2xl p-8 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF", color: "#2C2C2A" }}>
+        <div id="doc" className="rounded-2xl p-8 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", border: "1px solid #D9D6CB", color: "#2C2C2A" }}>
           <div className="flex justify-between gap-6 mb-8">
             <div>
               <p className="text-2xl font-bold uppercase" style={{ color: "#1F4A3F" }}>{type}</p>
@@ -109,10 +109,10 @@ export default function FactureCalc() {
             <p>{adresseC}</p>
           </div>
           <table className="w-full mb-6">
-            <thead><tr className="text-left text-xs uppercase" style={{ color: "#6B6B67", borderBottom: "2px solid #E8E6DF" }}>
+            <thead><tr className="text-left text-xs uppercase" style={{ color: "#6B6B67", borderBottom: "1px solid #D9D6CB" }}>
               <th className="py-2">Désignation</th><th className="py-2 text-right">Qté</th><th className="py-2 text-right">PU HT</th><th className="py-2 text-right">Total HT</th></tr></thead>
             <tbody>{lignes.map((l, i) => (
-              <tr key={i} style={{ borderBottom: "1px solid #E8E6DF" }}>
+              <tr key={i} style={{ borderBottom: "1px solid #D9D6CB" }}>
                 <td className="py-2">{l.d}</td><td className="py-2 text-right">{l.q}</td><td className="py-2 text-right">{eur(num(l.p))}</td><td className="py-2 text-right">{eur(num(l.q) * num(l.p))}</td>
               </tr>))}
             </tbody>
@@ -133,7 +133,7 @@ export default function FactureCalc() {
               <p>Devis reçu avant l&apos;exécution : date, signature du client précédée de la mention &laquo; Bon pour accord &raquo;.</p>
             )}
           </div>
-          {type === "devis" && <div className="mt-10 h-20 rounded-lg" style={{ border: "2px dashed #E8E6DF" }}><p className="p-2 text-xs" style={{ color: "#6B6B67" }}>Bon pour accord, date et signature :</p></div>}
+          {type === "devis" && <div className="mt-10 h-20 rounded-lg" style={{ border: "1px dashed #D9D6CB" }}><p className="p-2 text-xs" style={{ color: "#6B6B67" }}>Bon pour accord, date et signature :</p></div>}
         </div>
       </div>
     </div>

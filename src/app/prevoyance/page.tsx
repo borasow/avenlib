@@ -71,7 +71,7 @@ export default function PagePrevoyance() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -104,7 +104,7 @@ export default function PagePrevoyance() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -131,7 +131,7 @@ export default function PagePrevoyance() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -151,7 +151,7 @@ export default function PagePrevoyance() {
             </div>
 
             {/* Liens internes */}
-            <div className="rounded-xl p-5" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
+            <div className="rounded-xl p-5" style={{ backgroundColor: "#F9F8F4", border: "1px solid #D9D6CB" }}>
               <p className="text-sm font-semibold mb-3" style={{ color: "#2C2C2A" }}>En lien avec la prévoyance :</p>
               <div className="flex flex-wrap gap-2">
                 {[

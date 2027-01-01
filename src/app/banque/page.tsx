@@ -72,7 +72,7 @@ export default function PageBanque() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -101,7 +101,7 @@ export default function PageBanque() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -109,15 +109,15 @@ export default function PageBanque() {
               </h2>
               <div className="space-y-4 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
                 <div className="space-y-4">
-                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
+                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #D9D6CB" }}>
                     <p className="font-semibold" style={{ color: "#2C2C2A" }}>Qonto : dès 9€/mois HT</p>
                     <p className="text-sm mt-1">La référence pour les freelances et TPE. Facturation intégrée, cartes Mastercard, export comptable automatique, IBAN français. Idéal pour les structures qui grandissent. Intégration native avec la plupart des logiciels comptables.</p>
                   </div>
-                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
+                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #D9D6CB" }}>
                     <p className="font-semibold" style={{ color: "#2C2C2A" }}>Shine : gratuit ou dès 9€/mois</p>
                     <p className="text-sm mt-1">Parfait pour les freelances solo. Accompagnement à la création d'entreprise, facturation, déclarations TVA simplifiées, épargne intégrée. L'offre gratuite couvre les besoins basiques.</p>
                   </div>
-                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
+                  <div className="rounded-xl p-4" style={{ backgroundColor: "#F9F8F4", border: "1px solid #D9D6CB" }}>
                     <p className="font-semibold" style={{ color: "#2C2C2A" }}>Blank : dès 9€/mois</p>
                     <p className="text-sm mt-1">100% mobile, sans frais cachés. Idéal pour démarrer son activité ou les indépendants qui préfèrent la simplicité. Cartes Visa, virements SEPA instantanés, gestion des notes de frais.</p>
                   </div>
@@ -130,7 +130,7 @@ export default function PageBanque() {
               </div>
             </div>
 
-            <hr style={{ borderColor: "#E8E6DF" }} />
+            <hr style={{ borderColor: "#D9D6CB" }} />
 
             <div>
               <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>
@@ -147,7 +147,7 @@ export default function PageBanque() {
             </div>
 
             {/* Liens internes */}
-            <div className="rounded-xl p-5" style={{ backgroundColor: "#F9F8F4", border: "1px solid #E8E6DF" }}>
+            <div className="rounded-xl p-5" style={{ backgroundColor: "#F9F8F4", border: "1px solid #D9D6CB" }}>
               <p className="text-sm font-semibold mb-3" style={{ color: "#2C2C2A" }}>En lien avec la banque pro :</p>
               <div className="flex flex-wrap gap-2">
                 {[

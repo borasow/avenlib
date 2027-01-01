@@ -23,7 +23,7 @@ export default function DesabonnementPage({ searchParams }: { searchParams: { e?
       <Navbar />
       <main style={{ backgroundColor: "#F1EFE8" }}>
         <section className="max-w-xl mx-auto px-6 py-20">
-          <div className="rounded-2xl p-8 text-center" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+          <div className="rounded-2xl p-8 text-center" style={{ backgroundColor: "#FFFFFF", border: "1px solid #D9D6CB" }}>
             {valid ? (
               <DesabonnementClient email={e} token={t} />
             ) : (

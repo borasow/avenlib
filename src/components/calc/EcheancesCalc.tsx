@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Periodicite, prochaines, formatJour } from "@/lib/echeances";
 
-const fieldStyle = { border: "2px solid #E8E6DF", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
+const fieldStyle = { border: "1px solid #D9D6CB", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
 const COULEURS = { urssaf: "#1D9E75", impot: "#E24B4A", cfe: "#2C6B8F" } as const;
 
 export default function EcheancesCalc() {
@@ -27,7 +27,7 @@ export default function EcheancesCalc() {
 
   return (
     <div className="grid md:grid-cols-2 gap-6 items-start">
-      <div className="rounded-2xl p-6 space-y-5" style={{ backgroundColor: "#FFFFFF", border: "2px solid #E8E6DF" }}>
+      <div className="rounded-2xl p-6 space-y-5" style={{ backgroundColor: "#FFFFFF", border: "1px solid #D9D6CB" }}>
         <label className="block">
           <span className="block text-sm font-semibold mb-1" style={{ color: "#2C2C2A" }}>Tu déclares ton chiffre d'affaires</span>
           <select value={per} onChange={(e) => setPer(e.target.value as Periodicite)} className="w-full rounded-lg px-3 py-3 text-base" style={fieldStyle}>

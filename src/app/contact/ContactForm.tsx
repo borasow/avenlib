@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 const MOTIFS = ["Question sur mon bilan", "Partenariat", "Presse", "Signaler une erreur sur le site", "Supprimer mes données", "Autre"];
-const field = { border: "2px solid #E8E6DF", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
+const field = { border: "1px solid #D9D6CB", color: "#2C2C2A", backgroundColor: "#FFFFFF" };
 
 export default function ContactForm() {
   const [v, setV] = useState({ prenom: "", nom: "", email: "", motif: MOTIFS[0], message: "", website: "" });

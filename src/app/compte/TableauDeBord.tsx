@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { NIVEAU } from "@/components/domaineUi";
 import type { ScoreDomaine } from "@/lib/scoring";
+import PartagerScore from "@/components/PartagerScore";
 
 export default function TableauDeBord({ scores, entete = true }: { scores: Record<string, ScoreDomaine>; entete?: boolean }) {
   const lignes = Object.entries(scores)
@@ -52,6 +53,7 @@ export default function TableauDeBord({ scores, entete = true }: { scores: Recor
             <span key={l.key} title={`${l.titre} : ${NIVEAU[l.niveau].label}`} className="h-2.5 flex-1 rounded-full" style={{ backgroundColor: NIVEAU[l.niveau].bar }} />
           ))}
         </div>
+        <PartagerScore score={global} urgent={compte("urgent")} optimiser={compte("optimiser")} ok={compte("ok")} priorite={prioriteUrgente ? priorite.titre : undefined} />
       </div>
 
       {/* Priorité */}

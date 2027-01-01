@@ -508,6 +508,353 @@ export const ARTICLES: Article[] = [
       { label: "impots.gouv.fr, régime micro", url: "https://www.impots.gouv.fr" },
     ],
   },
+  {
+    "slug": "graphiste-freelance-protection-revenus",
+    "titre": "Graphiste freelance : protéger ses revenus quand on travaille seul",
+    "description": "Graphiste ou designer indépendant : arrêt maladie, retraite, trésorerie irrégulière. Les réflexes à mettre en place, sans jargon.",
+    "categorie": "Graphiste",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Un graphiste freelance vit de ses projets, pas d'un salaire versé chaque mois. Quand un client tarde à payer ou qu'une mission s'arrête, rien n'amortit le choc. Voici les points à régler en premier pour travailler l'esprit plus tranquille.",
+    "aretenir": [
+      "Votre revenu est irrégulier : préparez un matelas de sécurité.",
+      "L'arrêt maladie est peu indemnisé et démarre après 3 jours de carence.",
+      "La retraite se construit seul : regardez votre relevé de carrière."
+    ],
+    "sections": [
+      {
+        "titre": "Un revenu qui varie d'un mois à l'autre",
+        "paragraphes": [
+          "Entre deux gros projets, il y a souvent des creux. Sans salaire fixe, la première protection est la trésorerie : de quoi payer vos charges personnelles et professionnelles pendant plusieurs mois sans rentrée.",
+          "Le calculateur de matelas de sécurité vous donne le nombre de mois que vous tenez aujourd'hui avec votre épargne actuelle."
+        ]
+      },
+      {
+        "titre": "Que se passe-t-il si vous ne pouvez plus travailler",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Vos charges, elles, continuent : loyer, logement, assurances, logiciels et abonnements. Un graphiste qui ne peut plus dessiner pendant plusieurs semaines voit son activité s'arrêter net, d'où l'intérêt d'examiner une prévoyance."
+        ]
+      },
+      {
+        "titre": "Assurer son activité",
+        "paragraphes": [
+          "La responsabilité civile professionnelle couvre les dommages causés à un client dans le cadre de votre travail. Elle n'est pas obligatoire pour tous les métiers de la création, mais un client peut l'exiger dans un contrat. Vérifiez vos contrats et demandez conseil à un professionnel pour savoir ce qui s'applique à votre situation."
+        ]
+      },
+      {
+        "titre": "La retraite, à construire dès maintenant",
+        "paragraphes": [
+          "Sans employeur qui cotise pour vous, votre pension dépend de ce que vous versez vous-même. Consultez votre relevé de carrière sur info-retraite.fr et estimez votre future pension avec le calculateur dédié, puis décidez si un complément (PER, assurance-vie) a du sens pour vous."
+        ]
+      }
+    ],
+    "ctaTitre": "Où en est votre protection de graphiste ?",
+    "ctaTexte": "Le bilan Avenlib passe en revue neuf domaines en 3 minutes et vous oriente vers des acteurs qui connaissent les indépendants. Gratuit.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
+  {
+    "slug": "developpeur-freelance-protection-sociale",
+    "titre": "Développeur freelance : arrêt maladie, retraite et TJM, ce qu'il faut vérifier",
+    "description": "Développeur indépendant : comment calculer un TJM réaliste et quelles protections mettre en place (arrêt maladie, retraite, assurance).",
+    "categorie": "Développeur",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Les développeurs freelances facturent souvent bien, ce qui donne l'impression que tout va bien. Mais un bon TJM ne protège ni d'un arrêt maladie, ni d'une mission qui s'arrête, ni d'une retraite modeste. Voici les points à regarder.",
+    "aretenir": [
+      "Un TJM doit couvrir vos jours non facturés, pas seulement votre salaire.",
+      "En arrêt, l'indemnité reste plafonnée quel que soit votre TJM.",
+      "Prévoyance et retraite se décident seul, sans employeur."
+    ],
+    "sections": [
+      {
+        "titre": "Partir de son TJM, pas de son salaire",
+        "paragraphes": [
+          "Un freelance ne facture pas 365 jours par an : congés, intercontrats, formation, prospection et administratif réduisent les jours payés. Le calculateur de TJM tient compte de ces jours pour vous donner un tarif journalier réaliste.",
+          "Le comparateur freelance ou salarié convertit un salaire brut de CDI en TJM équivalent, avec les cotisations du micro-entrepreneur."
+        ]
+      },
+      {
+        "titre": "Un bon TJM ne change pas l'indemnité d'arrêt",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Un développeur qui facture bien mais tombe malade verra donc un écart important entre ses revenus habituels et ses indemnités. La prévoyance sert à combler cette différence."
+        ]
+      },
+      {
+        "titre": "Choisir son statut avec soin",
+        "paragraphes": [
+          "Micro-entreprise, société unipersonnelle, portage salarial : chaque option change vos cotisations, votre protection et vos démarches. Comparez le micro et le réel avec le simulateur, puis faites valider votre choix par un expert-comptable."
+        ]
+      },
+      {
+        "titre": "Se protéger sans y passer des heures",
+        "paragraphes": [
+          "Mutuelle, prévoyance, retraite complémentaire, épargne de précaution : faites une liste des priorités plutôt que de tout traiter d'un coup. Le bilan classe vos domaines du plus urgent au plus solide."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre protection est-elle à la hauteur de votre TJM ?",
+    "ctaTexte": "Le bilan Avenlib identifie vos lacunes en 3 minutes. Gratuit et sans engagement.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
+  {
+    "slug": "consultant-independant-protection-sociale",
+    "titre": "Consultant indépendant : les protections à mettre en place avant la première mission",
+    "description": "Consultant indépendant : arrêt maladie, prévoyance, retraite, responsabilité professionnelle. Ce que votre mission ne vous apporte pas.",
+    "categorie": "Consultant",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Une mission de conseil bien payée donne une impression de stabilité. Pourtant, vous n'avez ni mutuelle d'entreprise, ni prévoyance, ni retraite complémentaire versées par un employeur. Voici comment combler l'écart.",
+    "aretenir": [
+      "Votre client ne vous couvre pas : ni santé, ni arrêt, ni retraite.",
+      "La responsabilité civile professionnelle est souvent exigée en mission.",
+      "Un matelas de sécurité protège des fins de mission."
+    ],
+    "sections": [
+      {
+        "titre": "Ce que vous perdez en quittant le salariat",
+        "paragraphes": [
+          "En CDI, l'employeur finance une partie de la mutuelle, cotise à la prévoyance et à la retraite complémentaire. En indépendant, tout cela devient votre responsabilité. Le comparateur freelance ou salarié chiffre le tarif nécessaire pour égaler votre ancien revenu net."
+        ]
+      },
+      {
+        "titre": "L'arrêt maladie, le risque sous-estimé",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Pour un consultant qui facture à la journée, chaque jour d'arrêt est un jour sans facture. Calculez ce qu'il vous manque avec le calculateur d'indemnités."
+        ]
+      },
+      {
+        "titre": "La responsabilité professionnelle",
+        "paragraphes": [
+          "Une erreur de conseil peut engager votre responsabilité. Les grands comptes demandent souvent une attestation d'assurance avant de signer. Renseignez-vous auprès d'un courtier ou d'un assureur spécialisé pour connaître les garanties adaptées à votre activité."
+        ]
+      },
+      {
+        "titre": "Les fins de mission",
+        "paragraphes": [
+          "Entre deux missions, aucun revenu n'arrive et le chômage n'est pas automatique pour un indépendant. Un matelas de sécurité de plusieurs mois de charges reste la meilleure protection. Mesurez le vôtre avec l'outil dédié."
+        ]
+      }
+    ],
+    "ctaTitre": "Prêt pour votre prochaine mission ?",
+    "ctaTexte": "Faites le bilan Avenlib en 3 minutes pour savoir ce qu'il vous manque. Gratuit.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
+  {
+    "slug": "artisan-independant-protection-assurance",
+    "titre": "Artisan indépendant : assurance, arrêt maladie et retraite, les trois chantiers",
+    "description": "Artisan ou commerçant indépendant : assurances liées au métier, protection en cas d'arrêt, préparation de la retraite.",
+    "categorie": "Artisan",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Quand le travail repose sur vos mains, un arrêt de quelques semaines arrête aussi les revenus. Les artisans cumulent les risques : accident, matériel, responsabilité envers les clients. Voici ce qu'il faut examiner en priorité.",
+    "aretenir": [
+      "Certaines assurances sont obligatoires selon votre métier.",
+      "Un arrêt prolongé coupe directement vos revenus.",
+      "La retraite se prépare sans attendre les dernières années."
+    ],
+    "sections": [
+      {
+        "titre": "Les assurances liées au métier",
+        "paragraphes": [
+          "Selon votre activité, certaines assurances peuvent être obligatoires, notamment dans le bâtiment. La nature exacte de vos obligations dépend de votre métier et de vos chantiers : confirmez-la auprès d'un professionnel de l'assurance avant de commencer.",
+          "Au-delà des obligations, pensez à couvrir votre matériel et vos locaux, qui font partie de votre outil de travail."
+        ]
+      },
+      {
+        "titre": "Quand le corps ne suit plus",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Pour un artisan, la prévoyance est donc un sujet central. Elle prévoit des indemnités complémentaires et, selon les contrats, une rente en cas d'invalidité."
+        ]
+      },
+      {
+        "titre": "Gérer les échéances sans stress",
+        "paragraphes": [
+          "Cotisations, impôts, CFE : un oubli coûte cher. Le calendrier des échéances indique les dates clés, et vous pouvez recevoir un rappel par email quelques jours avant."
+        ]
+      },
+      {
+        "titre": "La retraite, un travail de long terme",
+        "paragraphes": [
+          "Les droits à la retraite d'un indépendant dépendent de ses cotisations. Estimez votre future pension avec le calculateur dédié et regardez si un complément est adapté à votre situation."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre activité est-elle bien protégée ?",
+    "ctaTexte": "Le bilan Avenlib examine assurance pro, prévoyance et retraite en 3 minutes. Gratuit.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
+  {
+    "slug": "photographe-independant-protection-revenus",
+    "titre": "Photographe indépendant : saisonnalité, matériel et protection sociale",
+    "description": "Photographe indépendant : gérer un revenu saisonnier, assurer son matériel et se protéger en cas d'arrêt.",
+    "categorie": "Photographe",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Mariages au printemps, événements à l'automne, creux en hiver : le revenu d'un photographe est rarement régulier. En plus, son matériel est son outil de travail. Voici comment organiser sa protection.",
+    "aretenir": [
+      "La saisonnalité rend la trésorerie essentielle.",
+      "Le matériel a de la valeur : pensez à l'assurer.",
+      "Un arrêt maladie est peu indemnisé et coûte des séances."
+    ],
+    "sections": [
+      {
+        "titre": "Lisser un revenu saisonnier",
+        "paragraphes": [
+          "Mettre de côté pendant les bonnes périodes permet de tenir les mois creux. Le calculateur de matelas de sécurité vous indique combien de mois vous pouvez tenir avec votre épargne actuelle.",
+          "Le calculateur de revenu net vous montre ce qu'il reste de votre chiffre d'affaires après cotisations, charges et impôt."
+        ]
+      },
+      {
+        "titre": "Assurer son matériel et son activité",
+        "paragraphes": [
+          "Boîtiers, objectifs, éclairage : un vol ou un dommage peut représenter un gros investissement à remplacer. Une assurance adaptée peut couvrir le matériel et votre responsabilité envers les clients. Demandez un devis détaillé pour comparer les garanties réelles."
+        ]
+      },
+      {
+        "titre": "En cas d'arrêt maladie",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Une séance ou un mariage manqué, c'est aussi un client à rembourser ou à reporter. Mesurez l'écart avec le calculateur d'indemnités."
+        ]
+      },
+      {
+        "titre": "Facturer proprement dès le départ",
+        "paragraphes": [
+          "Le générateur de devis et factures crée un document avec les mentions obligatoires, en PDF, pour formaliser chaque prestation sans difficulté."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre activité de photographe est-elle protégée ?",
+    "ctaTexte": "Faites le bilan Avenlib en 3 minutes, gratuitement, et repérez vos priorités.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
+  {
+    "slug": "formateur-independant-protection-revenus",
+    "titre": "Formateur indépendant : revenus, TVA et protection sociale",
+    "description": "Formateur indépendant : gérer la TVA, stabiliser ses revenus et se protéger en cas d'arrêt maladie.",
+    "categorie": "Formateur",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "Les formateurs indépendants dépendent de quelques clients et de leur calendrier. Entre organismes, entreprises et particuliers, les règles de facturation et de TVA peuvent prêter à confusion. Voici les points à vérifier.",
+    "aretenir": [
+      "Le seuil de franchise de TVA en prestation de services est de 37 500 €.",
+      "Les revenus dépendent de quelques gros clients.",
+      "La prévoyance compense une partie de l'arrêt maladie."
+    ],
+    "sections": [
+      {
+        "titre": "La TVA, un point à vérifier tôt",
+        "paragraphes": [
+          "En prestation de services, la franchise en base de TVA s'applique jusqu'à 37 500 € de chiffre d'affaires. Au-delà, vous devez facturer la TVA. Certaines formations peuvent avoir un régime particulier : faites confirmer votre situation par un expert-comptable ou par l'administration fiscale.",
+          "Le calculateur de seuil de TVA vérifie où vous vous situez."
+        ]
+      },
+      {
+        "titre": "Dépendre de quelques clients",
+        "paragraphes": [
+          "Un organisme qui annule un programme, une entreprise qui réduit son budget : quand deux ou trois clients représentent l'essentiel de votre chiffre d'affaires, un changement pèse lourd. Un matelas de sécurité vous laisse le temps de rebondir."
+        ]
+      },
+      {
+        "titre": "Se protéger en cas d'arrêt",
+        "paragraphes": [
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "Une formation annulée pour cause de maladie, c'est un revenu perdu. La prévoyance peut prendre le relais, à condition de choisir une franchise et un niveau d'indemnisation adaptés."
+        ]
+      },
+      {
+        "titre": "Rester en règle",
+        "paragraphes": [
+          "Déclaration Urssaf, impôt, CFE : le calendrier des échéances rassemble les dates à ne pas manquer, avec un rappel par email."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre situation de formateur est-elle solide ?",
+    "ctaTexte": "Le bilan Avenlib examine votre protection en 3 minutes. Gratuit et sans engagement.",
+    "sources": [
+      {
+        "label": "ameli.fr, indemnités journalières des indépendants",
+        "url": "https://www.ameli.fr"
+      },
+      {
+        "label": "Urssaf, protection sociale des indépendants",
+        "url": "https://www.urssaf.fr"
+      },
+      {
+        "label": "service-public.fr, entreprendre",
+        "url": "https://entreprendre.service-public.fr"
+      }
+    ]
+  },
 ];
 
 export function getArticle(slug: string): Article | undefined {

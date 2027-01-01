@@ -26,7 +26,11 @@ export const metadata = {
 const OMBRE = { boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" };
 
 export default function BlogPage() {
-  const articles = [...ARTICLES].sort((x, y) => (x.date < y.date ? 1 : x.date > y.date ? -1 : 0));
+  // Guides généraux d'abord (du plus récent au plus ancien), articles par métier ensuite.
+  const parMetier = (slug: string) => (couverture(slug).startsWith("/photos/") ? 1 : 0);
+  const articles = [...ARTICLES].sort(
+    (x, y) => parMetier(x.slug) - parMetier(y.slug) || (x.date < y.date ? 1 : x.date > y.date ? -1 : 0),
+  );
   const [une, ...autres] = articles;
   return (
     <>

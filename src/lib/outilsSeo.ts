@@ -81,7 +81,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Le quotient familial est-il limité ?", r: "Oui, l'avantage procuré par les demi-parts supplémentaires est plafonné. L'outil applique ce plafonnement." },
       { q: "Sur quoi un micro-entrepreneur est-il imposé ?", r: "Sur son chiffre d'affaires après abattement forfaitaire, sauf s'il a opté pour le versement libératoire." },
     ],
-    articles: ["optimisation-fiscale-freelance", "micro-entrepreneur-2026-plafonds-cotisations"],
+    articles: ["versement-liberatoire-micro-entrepreneur-conditions-taux", "per-independant-deduction-plafond-micro-entrepreneur", "optimisation-fiscale-freelance", "micro-entrepreneur-2026-plafonds-cotisations"],
   },
   "retraite-independant": {
     seoTitre: "Retraite indépendant : estimer sa future pension (SSI)",
@@ -91,7 +91,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Où voir mes droits réels ?", r: "Ton relevé de carrière est gratuit sur info-retraite.fr. C'est la référence pour un calcul précis." },
       { q: "Comment compléter sa retraite ?", r: "Avec un PER ou une assurance-vie, plus tôt c'est plus léger. Compare les frais et les supports avant de choisir." },
     ],
-    articles: ["retraite-freelance", "artisan-independant-protection-assurance"],
+    articles: ["retraite-micro-entrepreneur-trimestres-chiffre-affaires", "retraite-freelance", "per-independant-deduction-plafond-micro-entrepreneur", "artisan-independant-protection-assurance"],
   },
   "capacite-emprunt-independant": {
     seoTitre: "Capacité d'emprunt indépendant : simulateur immobilier",
@@ -141,7 +141,7 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
       { q: "Quelle mention mettre si je ne facture pas la TVA ?", r: "« TVA non applicable, article 293 B du CGI ». Cette référence légale évolue avec le passage au code des impositions sur les biens et services : l'ancienne mention reste admise pour l'instant." },
       { q: "La facture électronique change-t-elle quelque chose ?", r: "L'émission de factures électroniques devient obligatoire pour les petites entreprises à partir de septembre 2027. Ce générateur convient jusque-là pour tes devis et factures en PDF." },
     ],
-    articles: ["mentions-obligatoires-facture-micro-entrepreneur", "facture-electronique-independants-2026", "photographe-independant-protection-revenus", "graphiste-freelance-protection-revenus"],
+    articles: ["mentions-obligatoires-facture-micro-entrepreneur", "facture-electronique-micro-entrepreneur-septembre-2027", "facture-electronique-independants-2026", "photographe-independant-protection-revenus", "graphiste-freelance-protection-revenus"],
   },
 };
 

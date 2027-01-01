@@ -569,4 +569,258 @@ export const ARTICLES_RECHERCHE: Article[] = [
       }
     ]
   },
+  {
+    "slug": "retraite-micro-entrepreneur-trimestres-chiffre-affaires",
+    "titre": "Retraite micro-entrepreneur : quel chiffre d'affaires pour valider 4 trimestres ?",
+    "description": "Combien de chiffre d'affaires faut-il pour valider des trimestres de retraite en micro-entreprise en 2026 ? Ordres de grandeur par activité et exemple.",
+    "categorie": "Retraite",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "En micro-entreprise, un trimestre de retraite ne se gagne pas en travaillant une saison : il dépend du chiffre d'affaires que vous déclarez. Avec un petit chiffre d'affaires, vous pouvez donc valider moins de quatre trimestres dans l'année. Voici comment cela fonctionne.",
+    "aretenir": [
+      "Vous ne pouvez pas valider plus de 4 trimestres par an.",
+      "Le nombre de trimestres dépend du chiffre d'affaires, selon votre activité.",
+      "Pour les 4 trimestres, comptez de l'ordre de 24 000 € en vente, 14 000 € en services et 11 000 € en profession libérale."
+    ],
+    "sections": [
+      {
+        "titre": "Le principe : le chiffre d'affaires décide",
+        "paragraphes": [
+          "Vos cotisations de retraite sont calculées sur votre chiffre d'affaires. C'est le montant cotisé dans l'année qui détermine le nombre de trimestres validés, dans la limite de 4 par an. Le seuil de validation d'un trimestre correspond à un revenu équivalent à 150 heures de Smic.",
+          "Un chiffre d'affaires à zéro ne valide rien, et un chiffre d'affaires très modeste en valide peu. L'année se juge globalement, pas mois par mois."
+        ]
+      },
+      {
+        "titre": "Les ordres de grandeur en 2026",
+        "paragraphes": [
+          "Le chiffre d'affaires à atteindre pour valider les 4 trimestres dépend de l'activité, parce que le taux de cotisation et l'abattement ne sont pas les mêmes. Les montants publiés varient de quelques dizaines d'euros d'une source à l'autre, car ils reposent sur des arrondis. Retenez l'ordre de grandeur :"
+        ],
+        "liste": [
+          "Vente de marchandises : environ 24 000 €",
+          "Prestations de services commerciales ou artisanales : environ 14 000 €",
+          "Professions libérales non réglementées : environ 10 900 €",
+          "Professions libérales réglementées relevant de la Cipav : environ 11 200 €"
+        ]
+      },
+      {
+        "titre": "Un exemple officiel",
+        "paragraphes": [
+          "Un micro-entrepreneur qui vend des marchandises et réalise 12 100 € de chiffre d'affaires en 2026, en étant à jour de ses cotisations, valide 2 trimestres. Il lui aurait fallu environ le double pour en valider 4."
+        ]
+      },
+      {
+        "titre": "Valider des trimestres ne fait pas la pension",
+        "paragraphes": [
+          "Les trimestres servent à vérifier que vous avez la durée d'assurance requise. Le montant de la pension de base, lui, est calculé sur vos 25 meilleures années de revenus. Un chiffre d'affaires juste suffisant pour valider vos trimestres donne donc une pension faible.",
+          "Pour éviter une mauvaise surprise, regardez votre relevé de carrière et estimez votre pension avec le calculateur de retraite d'indépendant."
+        ]
+      },
+      {
+        "titre": "Vérifier le chiffre exact",
+        "paragraphes": [
+          "Les seuils sont actualisés chaque 1er janvier. Pour le chiffre exact de votre activité, consultez le site de l'Urssaf, qui publie les montants officiels."
+        ]
+      }
+    ],
+    "ctaTitre": "Quelle pension vous attend ?",
+    "ctaTexte": "Le bilan Avenlib estime l'écart entre votre retraite future et votre niveau de vie. Gratuit.",
+    "sources": [
+      {
+        "label": "service-public.fr, retraite du micro-entrepreneur",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23369"
+      },
+      {
+        "label": "Urssaf, statut du micro-entrepreneur",
+        "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html"
+      }
+    ]
+  },
+  {
+    "slug": "per-independant-deduction-plafond-micro-entrepreneur",
+    "titre": "PER pour indépendant : combien peut-on déduire de ses impôts ?",
+    "description": "PER et travailleur indépendant : plafond de déduction (10 % du revenu de l'année précédente), report des plafonds non utilisés, exemple chiffré.",
+    "categorie": "Fiscalité",
+    "date": "2027-01-01",
+    "lecture": "6 min",
+    "intro": "Le plan d'épargne retraite permet de déduire ses versements de son revenu imposable. Pour un indépendant, le plafond se calcule sur le bénéfice de l'année précédente. Voici la règle, un exemple et les cas où ce n'est pas un bon réflexe.",
+    "aretenir": [
+      "Vous déduisez jusqu'à 10 % de votre revenu d'activité de l'année précédente.",
+      "Vous pouvez reporter les plafonds non utilisés des cinq années précédentes.",
+      "Votre plafond personnel est indiqué sur votre avis d'impôt."
+    ],
+    "sections": [
+      {
+        "titre": "La règle du plafond",
+        "paragraphes": [
+          "Les sommes versées sur un PER individuel sont déductibles de vos revenus imposables de l'année, dans la limite d'un plafond. Pour un indépendant, ce plafond est de 10 % de vos revenus d'activité professionnelle de l'année précédente, retenus dans la limite de huit fois le plafond annuel de la Sécurité sociale.",
+          "Le plafond qui vous est applicable figure sur votre avis d'impôt, à la rubrique « Plafond épargne retraite »."
+        ]
+      },
+      {
+        "titre": "Un exemple chiffré",
+        "paragraphes": [
+          "Avec un bénéfice imposable de 50 000 € l'année précédente, le plafond de déduction est de 5 000 €, soit 10 % du bénéfice. Si votre tranche marginale d'imposition est de 30 %, un versement de 5 000 € réduit votre impôt d'environ 1 500 €.",
+          "Pour un micro-entrepreneur, le revenu pris en compte est en principe le bénéfice imposable, c'est-à-dire le chiffre d'affaires après l'abattement forfaitaire."
+        ]
+      },
+      {
+        "titre": "Les nouveautés de 2026",
+        "paragraphes": [
+          "Depuis le 1er janvier 2026, les versements faits après 70 ans ne sont plus déductibles. En revanche, vous pouvez désormais mobiliser les plafonds de déduction non utilisés des cinq années précédentes, à partir des sommes versées en 2026."
+        ]
+      },
+      {
+        "titre": "Quand le PER n'est pas adapté",
+        "paragraphes": [
+          "Si vous payez peu ou pas d'impôt, la déduction ne vous fait rien gagner. Votre argent est aussi bloqué jusqu'à la retraite, sauf cas prévus par la loi, comme l'achat de la résidence principale. Tant que votre matelas de sécurité n'est pas constitué, commencez par lui.",
+          "Le PER n'est pas non plus un substitut à la prévoyance : il prépare la retraite mais ne vous protège pas en cas d'arrêt maladie."
+        ]
+      },
+      {
+        "titre": "Calculer l'effet sur votre impôt",
+        "paragraphes": [
+          "Le calculateur d'impôt sur le revenu vous permet de comparer votre impôt avec et sans versement, pour décider si l'effort en vaut la peine."
+        ]
+      }
+    ],
+    "ctaTitre": "L'épargne retraite est-elle votre priorité ?",
+    "ctaTexte": "Le bilan Avenlib classe vos priorités de protection et d'épargne. Gratuit.",
+    "sources": [
+      {
+        "label": "economie.gouv.fr, plan d'épargne retraite individuel",
+        "url": "https://economie.gouv.fr/particuliers/plan-epargne-retraite-individuel"
+      },
+      {
+        "label": "BOFiP, limites de déduction de l'épargne retraite",
+        "url": "https://bofip.impots.gouv.fr/bofip/1124-PGP"
+      }
+    ]
+  },
+  {
+    "slug": "versement-liberatoire-micro-entrepreneur-conditions-taux",
+    "titre": "Versement libératoire : conditions, taux et cas où il coûte plus cher",
+    "description": "Versement libératoire de l'impôt sur le revenu du micro-entrepreneur : taux 2026 (1 %, 1,7 %, 2,2 %), seuil de revenu, délai pour opter, exemple.",
+    "categorie": "Fiscalité",
+    "date": "2027-01-01",
+    "lecture": "6 min",
+    "intro": "Le versement libératoire permet de payer son impôt sur le revenu en même temps que ses cotisations, avec un pourcentage fixe du chiffre d'affaires. Ce n'est pas toujours avantageux. Voici les conditions et comment savoir si vous y gagnez.",
+    "aretenir": [
+      "Les taux sont de 1 %, 1,7 % ou 2,2 % du chiffre d'affaires selon l'activité.",
+      "L'option est réservée aux foyers sous un plafond de revenu fiscal de référence.",
+      "Si votre foyer paie peu d'impôt, le versement libératoire peut coûter plus cher."
+    ],
+    "sections": [
+      {
+        "titre": "Comment il fonctionne",
+        "paragraphes": [
+          "Avec l'option, vous versez chaque mois ou trimestre un pourcentage de votre chiffre d'affaires, en plus de vos cotisations sociales. Ce versement vous libère de l'impôt sur le revenu dû à raison de cette activité. Votre chiffre d'affaires n'entre alors que dans le calcul du taux d'imposition de votre foyer."
+        ]
+      },
+      {
+        "titre": "Les taux",
+        "paragraphes": [
+          "Le taux dépend de la nature de l'activité, et il s'ajoute au taux de cotisations sociales :"
+        ],
+        "liste": [
+          "1 % du chiffre d'affaires pour la vente de marchandises",
+          "1,7 % pour les prestations de services commerciales ou artisanales",
+          "2,2 % pour les prestations de services libérales relevant des BNC"
+        ]
+      },
+      {
+        "titre": "La condition de revenu",
+        "paragraphes": [
+          "L'option est réservée aux foyers dont le revenu fiscal de référence n'excède pas un plafond par part de quotient familial. Pour l'option en 2026, le plafond est de 29 315 € par part, selon le revenu fiscal de référence de 2024. Pour 2027, il passe à 29 579 € par part, selon celui de 2025, soit 59 158 € pour un couple.",
+          "Pour une création d'activité, l'option se choisit dans un délai précis : pour une création en août 2026, par exemple, elle devait être exercée au plus tard le 30 novembre 2026. Vérifiez la date qui vous concerne sur le site de l'Urssaf."
+        ]
+      },
+      {
+        "titre": "Sans option : le régime classique",
+        "paragraphes": [
+          "Sans l'option, votre chiffre d'affaires est réduit d'un abattement forfaitaire : 71 % pour la vente, 50 % pour les services commerciaux ou artisanaux, 34 % pour les activités libérales relevant des BNC. Le revenu obtenu s'ajoute à ceux du foyer et est imposé au barème."
+        ]
+      },
+      {
+        "titre": "Quand il coûte plus cher",
+        "paragraphes": [
+          "Si votre foyer n'est pas ou peu imposé, le régime classique vous coûte 0 € d'impôt, alors que le versement libératoire vous fait payer un pourcentage du chiffre d'affaires dès le premier euro. À l'inverse, il est souvent intéressant si votre tranche marginale est élevée.",
+          "Exemple : avec 40 000 € de chiffre d'affaires en profession libérale, le versement libératoire représente 880 € (2,2 %). En régime classique, l'impôt dépend de l'ensemble des revenus de votre foyer : il peut être inférieur ou supérieur. Comparez avec votre situation avant de choisir."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre revenu net, une fois tout compté",
+    "ctaTexte": "Le bilan Avenlib fait le point sur vos cotisations, votre impôt et votre protection. Gratuit.",
+    "sources": [
+      {
+        "label": "impots.gouv.fr, versement libératoire",
+        "url": "https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-ai-je-toujours-interet-opter-pour-le"
+      },
+      {
+        "label": "Urssaf, statut du micro-entrepreneur",
+        "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html"
+      },
+      {
+        "label": "service-public.fr, régime fiscal de la micro-entreprise",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23267"
+      }
+    ]
+  },
+  {
+    "slug": "facture-electronique-micro-entrepreneur-septembre-2027",
+    "titre": "Facture électronique : que doit faire un micro-entrepreneur avant septembre 2027 ?",
+    "description": "Micro-entrepreneur et facturation électronique : dates (réception depuis septembre 2026, émission en septembre 2027), plateforme agréée, e-reporting et liste d'actions.",
+    "categorie": "Facturation",
+    "date": "2027-01-01",
+    "lecture": "5 min",
+    "intro": "La facturation électronique concerne aussi les micro-entrepreneurs, même sans TVA. Vous devez déjà pouvoir recevoir des factures électroniques, et vous devrez en émettre au plus tard le 1er septembre 2027. Voici ce qu'il faut préparer.",
+    "aretenir": [
+      "Depuis le 1er septembre 2026, vous devez pouvoir recevoir des factures électroniques.",
+      "Au plus tard le 1er septembre 2027, vous devez en émettre et transmettre vos données de transaction.",
+      "Tout passe par une plateforme agréée."
+    ],
+    "sections": [
+      {
+        "titre": "Les dates à retenir",
+        "paragraphes": [
+          "Depuis le 1er septembre 2026, toutes les entreprises, quelle que soit leur taille, doivent être en mesure de recevoir des factures électroniques. Les petites entreprises et les micro-entreprises doivent être en capacité d'en émettre, et de transmettre leurs données de transaction (l'e-reporting), au plus tard le 1er septembre 2027."
+        ]
+      },
+      {
+        "titre": "Êtes-vous concerné ?",
+        "paragraphes": [
+          "Oui, que vous facturiez ou non de la TVA. Dès lors que vous exercez une activité économique à titre habituel et de manière indépendante, vous entrez dans la réforme. Selon la nature de votre client, vous adressez une facture électronique ou vous faites une déclaration de données de transaction."
+        ]
+      },
+      {
+        "titre": "Une plateforme agréée est nécessaire",
+        "paragraphes": [
+          "L'émission, la transmission et la réception des factures électroniques se font par l'intermédiaire d'une plateforme agréée. Vous pouvez anticiper l'échéance de septembre 2027 en vous rapprochant dès maintenant d'une plateforme."
+        ]
+      },
+      {
+        "titre": "Votre liste d'actions",
+        "paragraphes": [
+          "Commencez par choisir une plateforme agréée, ou vérifier que votre logiciel de facturation en propose une. Vérifiez ensuite que vos factures contiennent toutes les mentions requises, et testez l'envoi d'une facture avant l'échéance. Gardez une trace de vos démarches : l'administration distingue les entreprises qui agissent de celles qui n'ont rien entrepris."
+        ]
+      },
+      {
+        "titre": "Pour aller plus loin",
+        "paragraphes": [
+          "Notre générateur de devis et factures gratuit vous aide à produire des documents conformes. Pour le calendrier général de la réforme, consultez aussi notre guide sur la facture électronique des indépendants."
+        ]
+      }
+    ],
+    "ctaTitre": "Votre gestion est-elle à jour ?",
+    "ctaTexte": "Le bilan Avenlib fait le point sur vos obligations et votre protection. Gratuit.",
+    "sources": [
+      {
+        "label": "economie.gouv.fr, facturation électronique",
+        "url": "https://www.economie.gouv.fr/tout-savoir-sur-la-facturation-electronique-pour-les-entreprises"
+      },
+      {
+        "label": "impots.gouv.fr, facturation électronique des micro-entreprises",
+        "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/facturation-electronique---depliant-microentreprises.pdf"
+      }
+    ]
+  },
 ];

@@ -59,7 +59,7 @@ export default function Footer() {
           className="mt-14 flex flex-col items-start justify-between gap-3 pt-6 text-sm sm:flex-row sm:items-center"
           style={{ borderTop: "1px solid rgba(255,255,255,0.14)" }}
         >
-          <span>© 2026 Avenlib. Tous droits réservés.</span>
+          <span>© {new Date().getFullYear()} Avenlib. Tous droits réservés.</span>
           <span className="flex gap-6">
             <Link href="/mentions-legales" className="transition-colors hover:text-white">Mentions légales</Link>
             <Link href="/cgu" className="transition-colors hover:text-white">CGU</Link>

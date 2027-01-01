@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { ArrowRight } from "lucide-react";
 
 export const metadata = {
+  alternates: { canonical: "https://avenlib.fr/assurance-pro" },
   title: "RC Pro indépendant : êtes-vous vraiment couvert ?",
   description: "La RC Pro est indispensable pour tout indépendant. Découvrez les meilleures offres du marché et pourquoi votre patrimoine personnel est en jeu.",
   openGraph: {
@@ -14,6 +15,13 @@ export const metadata = {
     images: [{ url: "https://avenlib.fr/logo-avenlib.png", alt: "Avenlib" }],
   },
 };
+
+const FAQ = [
+  { q: "La RC Pro est-elle obligatoire pour un freelance ?", r: "Cela dépend de votre activité. Certaines professions réglementées et le bâtiment ont une obligation légale d'assurance. Pour les prestations intellectuelles, elle n'est en général pas obligatoire, mais un client peut l'exiger dans son contrat. Vérifiez votre cas auprès d'un assureur ou d'un courtier." },
+  { q: "Que couvre une RC Pro ?", r: "Elle couvre les dommages que vous causez à un tiers dans le cadre de votre activité, ainsi que les frais de défense. Les garanties exactes, les plafonds et les exclusions varient d'un contrat à l'autre : lisez les conditions générales avant de souscrire." },
+  { q: "Puis-je obtenir une attestation rapidement ?", r: "Beaucoup d'assureurs en ligne délivrent une attestation après la souscription. Vérifiez le délai annoncé si un client vous la demande avant de signer." },
+  { q: "RC Pro et protection juridique, quelle différence ?", r: "La RC Pro indemnise les dommages causés à un tiers. La protection juridique prend en charge vos frais d'avocat ou de procédure en cas de litige. Elles se complètent et sont souvent proposées ensemble." },
+];
 
 export default function PageAssurancePro() {
   return (
@@ -151,6 +159,30 @@ export default function PageAssurancePro() {
                   Pour un freelance tech ou consultant qui facture 50 000 à 100 000 € par an, payer 200 à 300 €/an pour une RC Pro qui couvre jusqu'à 1 M€ de responsabilité est l'un des meilleurs rapports protection/coût du marché.
                 </p>
               </div>
+            </div>
+
+            <hr style={{ borderColor: "#D9D6CB" }} />
+
+            <div>
+              <h2 className="text-2xl font-bold mb-4" style={{ color: "#2C2C2A" }}>Questions fréquentes sur la RC Pro</h2>
+              <div className="space-y-5 text-base leading-relaxed" style={{ color: "#4B4B47" }}>
+                {FAQ.map((f) => (
+                  <div key={f.q}>
+                    <h3 className="text-lg font-semibold mb-1" style={{ color: "#2C2C2A" }}>{f.q}</h3>
+                    <p>{f.r}</p>
+                  </div>
+                ))}
+              </div>
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.r } })),
+                  }),
+                }}
+              />
             </div>
 
             {/* Liens internes */}

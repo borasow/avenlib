@@ -9,7 +9,6 @@ import CookieBanner from "@/components/CookieBanner";
 import { OUTILS } from "@/lib/outils";
 import { METIERS } from "@/lib/metiers";
 import ApercuBilan from "@/components/ApercuBilan";
-import { ICONES } from "@/components/domaineUi";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, ClipboardList, Gift, MessageCircle, Users, X } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -70,10 +69,10 @@ const faq = [
 
 // Cas concrets tirés des calculateurs (chiffres 2026 vérifiés, exemples libellés comme tels)
 const CAS = [
-  { slug: "freelance-vs-salarie", tag: "freelance ou cdi", chiffre: "283 €", unite: "par jour", texte: "À facturer pour égaler 45 000 € brut en CDI (exemple, micro-entrepreneur BNC).", cta: "Calculer mon TJM" },
-  { slug: "calcul-indemnites-arret-maladie", tag: "arrêt maladie", chiffre: "65,84 €", unite: "par jour, au maximum", texte: "Indemnité journalière d'un indépendant en 2026, après 3 jours de carence.", cta: "Estimer mes indemnités" },
-  { slug: "seuil-tva-independant", tag: "tva", chiffre: "37 500 €", unite: "de chiffre d'affaires", texte: "Seuil de la franchise de TVA en prestation de services. Au-delà, tu factures la TVA.", cta: "Vérifier mon seuil" },
-  { slug: "echeances-independant", tag: "échéances", chiffre: "5 jours", unite: "avant chaque date", texte: "On t'envoie un rappel par email pour l'Urssaf, les impôts et la CFE.", cta: "Recevoir mes rappels" },
+  { slug: "freelance-vs-salarie", tag: "Freelance ou CDI", chiffre: "283 €", unite: "par jour", texte: "À facturer pour égaler 45 000 € brut en CDI (exemple, micro-entrepreneur BNC).", cta: "Calculer mon TJM" },
+  { slug: "calcul-indemnites-arret-maladie", tag: "Arrêt maladie", chiffre: "65,84 €", unite: "par jour, au maximum", texte: "Indemnité journalière d'un indépendant en 2026, après 3 jours de carence.", cta: "Estimer mes indemnités" },
+  { slug: "seuil-tva-independant", tag: "TVA", chiffre: "37 500 €", unite: "de chiffre d'affaires", texte: "Seuil de la franchise de TVA en prestation de services. Au-delà, tu factures la TVA.", cta: "Vérifier mon seuil" },
+  { slug: "echeances-independant", tag: "Échéances", chiffre: "5 jours", unite: "avant chaque date", texte: "On t'envoie un rappel par email pour l'Urssaf, les impôts et la CFE.", cta: "Recevoir mes rappels" },
 ];
 
 /* ─────────────── Style commun ─────────────── */
@@ -163,16 +162,20 @@ export default function Home() {
 
         {/* ── Chiffres du bilan ── */}
         <section className="max-w-6xl mx-auto px-6 pb-20">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+          <div className="grid grid-cols-2 md:grid-cols-4" style={{ borderTop: `2px solid ${ENCRE}` }}>
             {[
               { n: "13", l: "questions simples" },
               { n: "9", l: "domaines analysés" },
               { n: "3 min", l: "pour tout savoir" },
               { n: "0 €", l: "gratuit, sans carte" },
-            ].map((x) => (
-              <div key={x.l} className="rounded-3xl bg-white p-6" style={OMBRE}>
+            ].map((x, i) => (
+              <div
+                key={x.l}
+                className={`py-6 pr-4 md:py-8 ${i % 2 === 1 ? "border-l pl-6" : "pl-0"} ${i > 0 ? "md:border-l md:pl-6" : ""} ${i > 1 ? "border-t md:border-t-0" : ""}`}
+                style={{ borderColor: "#D9D6CB" }}
+              >
                 <p className="font-titre text-4xl md:text-5xl" style={{ color: VERT }}>{x.n}</p>
-                <p className="font-mono-avl mt-2 text-xs" style={{ color: GRIS }}>{x.l}</p>
+                <p className="mt-2 text-sm font-medium" style={{ color: GRIS }}>{x.l}</p>
               </div>
             ))}
           </div>
@@ -218,31 +221,21 @@ export default function Home() {
               Ton bilan passe en revue neuf domaines. Clique sur l&apos;un d&apos;eux pour comprendre les enjeux.
             </p>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {piliers.map((p) => {
-              const Icone = ICONES[p.cle];
-              return (
-                <Link
-                  key={p.cle}
-                  href={p.href}
-                  className="group relative flex flex-col rounded-3xl p-7 transition-all duration-200 hover:-translate-y-1 hover:shadow-lg"
-                  style={{ backgroundColor: "#F1EFE8" }}
-                >
-                  <span className="mb-6 grid h-12 w-12 place-items-center rounded-2xl bg-white">
-                    <Icone size={22} style={{ color: VERT }} />
-                  </span>
-                  <h3 className="text-xl font-semibold mb-2" style={{ color: ENCRE, letterSpacing: "-0.01em" }}>{p.titre}</h3>
-                  <p className="text-[15px] leading-relaxed flex-1" style={{ color: GRIS }}>{p.description}</p>
-                  <span
-                    className="absolute right-6 top-6 grid h-9 w-9 place-items-center rounded-full opacity-0 transition-opacity group-hover:opacity-100"
-                    style={{ backgroundColor: VERT, color: "#FFFFFF" }}
-                    aria-hidden
-                  >
-                    <ArrowUpRight size={16} />
-                  </span>
-                </Link>
-              );
-            })}
+          <div className="grid grid-cols-1 gap-x-12 sm:grid-cols-2 lg:grid-cols-3" style={{ borderTop: `2px solid ${ENCRE}` }}>
+            {piliers.map((p) => (
+              <Link
+                key={p.cle}
+                href={p.href}
+                className="group flex flex-col py-7 transition-colors"
+                style={{ borderBottom: "1px solid #D9D6CB" }}
+              >
+                <span className="flex items-center justify-between gap-3">
+                  <h3 className="text-xl font-semibold" style={{ color: ENCRE, letterSpacing: "-0.01em" }}>{p.titre}</h3>
+                  <ArrowUpRight size={18} className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" style={{ color: VERT }} aria-hidden />
+                </span>
+                <p className="mt-2 text-[15px] leading-relaxed" style={{ color: GRIS }}>{p.description}</p>
+              </Link>
+            ))}
           </div>
           </div>
         </section>
@@ -263,21 +256,19 @@ export default function Home() {
               Voir les {OUTILS.length} calculateurs <ArrowRight size={16} />
             </Link>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {CAS.map((c) => (
               <Link
                 key={c.slug}
                 href={`/outils/${c.slug}`}
-                className="group flex min-h-[260px] flex-col rounded-3xl bg-white p-6 transition-all duration-200 hover:-translate-y-1"
-                style={OMBRE}
+                className="group flex flex-col pt-5"
+                style={{ borderTop: `2px solid ${VERT_FONCE}` }}
               >
-                <span className="font-mono-avl mb-5 w-fit rounded-full px-3 py-1 text-[11px] font-semibold" style={{ backgroundColor: "#F6D66B", color: "#4A3A00" }}>
-                  {c.tag}
-                </span>
-                <p className="font-titre text-3xl leading-none md:text-4xl" style={{ color: VERT }}>{c.chiffre}</p>
+                <p className="text-sm font-semibold" style={{ color: VERT_FONCE }}>{c.tag}</p>
+                <p className="font-titre mt-4 text-4xl leading-none md:text-5xl" style={{ color: VERT }}>{c.chiffre}</p>
                 <p className="mt-1 text-sm font-semibold" style={{ color: VERT_FONCE }}>{c.unite}</p>
-                <p className="mt-4 text-[15px] leading-relaxed" style={{ color: GRIS }}>{c.texte}</p>
-                <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold" style={{ color: VERT_FONCE }}>
+                <p className="mt-4 text-[15px] leading-relaxed" style={{ color: "#3F4A46" }}>{c.texte}</p>
+                <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold underline decoration-[#F2B72E] decoration-2 underline-offset-4" style={{ color: VERT_FONCE }}>
                   {c.cta} <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
                 </span>
               </Link>

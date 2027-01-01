@@ -118,7 +118,7 @@ export default function Home() {
               >
                 L&apos;indépendance
                 <br />
-                <span className="surligne" style={{ color: VERT }}>sans l&apos;inquiétude.</span>
+                <span className="surligne surligne-anime" style={{ color: VERT }}>sans l&apos;inquiétude.</span>
               </h1>
               <p className="text-lg md:text-xl leading-relaxed max-w-xl mb-9" style={{ color: GRIS }}>
                 Retraite, arrêt maladie, mutuelle, impôts : en 3 minutes, tu vois où tu es exposé et par quoi commencer.

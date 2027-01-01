@@ -1,20 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
+import { couverture } from "@/lib/blogCovers";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ArrowRight } from "lucide-react";
 import { ARTICLES, formatDate } from "@/lib/blog";
 
-const COVERS: Record<string, string> = {
-  "retraite-freelance": "/blog/retraite.png",
-  "prevoyance-independant": "/blog/prevoyance.png",
-  "mutuelle-auto-entrepreneur": "/blog/mutuelle.png",
-  "optimisation-fiscale-freelance": "/blog/fiscalite.png",
-  "protection-sociale-independant": "/blog/protection.png",
-  "acre-2026-reduction-exoneration": "/blog/acre-2026.png",
-  "facture-electronique-independants-2026": "/blog/facture-electronique.png",
-  "micro-entrepreneur-2026-plafonds-cotisations": "/blog/micro-2026.png",
-};
 
 const title = "Blog Avenlib : protection financière des freelances et indépendants";
 const description =
@@ -61,7 +52,7 @@ export default function BlogPage() {
             className="group mb-6 grid items-center overflow-hidden rounded-[32px] bg-white transition-transform duration-200 hover:-translate-y-1 md:grid-cols-2"
             style={OMBRE}
           >
-            <Image src={COVERS[une.slug]} alt={une.titre} width={1200} height={630} priority className="h-auto w-full" />
+            <Image src={couverture(une.slug)} alt={une.titre} width={1200} height={630} priority className="aspect-[1200/630] h-auto w-full object-cover" />
             <div className="flex flex-col justify-center p-7 md:p-12">
               <p className="font-mono-avl mb-4 w-fit rounded-full px-3 py-1 text-[11px] font-semibold" style={{ backgroundColor: "#F6D66B", color: "#4A3A00" }}>
                 {une.categorie}
@@ -83,7 +74,7 @@ export default function BlogPage() {
                 className="group flex flex-col overflow-hidden rounded-3xl bg-white transition-transform duration-200 hover:-translate-y-1"
                 style={OMBRE}
               >
-                <Image src={COVERS[a.slug]} alt={a.titre} width={1200} height={630} className="h-auto w-full" />
+                <Image src={couverture(a.slug)} alt={a.titre} width={1200} height={630} className="aspect-[1200/630] h-auto w-full object-cover" />
                 <div className="flex flex-1 flex-col p-6">
                   <p className="font-mono-avl mb-3 w-fit rounded-full px-3 py-1 text-[11px] font-semibold" style={{ backgroundColor: "#E1F5EE", color: "#0E3B32" }}>
                     {a.categorie}

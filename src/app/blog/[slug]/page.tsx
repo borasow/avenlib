@@ -1,6 +1,7 @@
 import Link from "next/link";
 import BilanLink from "@/components/BilanLink";
 import Image from "next/image";
+import { couverture } from "@/lib/blogCovers";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -9,16 +10,6 @@ import { ARTICLES, getArticle, formatDate } from "@/lib/blog";
 
 const DARK = "#1F4A3F";
 
-const COVERS: Record<string, string> = {
-  "retraite-freelance": "/blog/retraite.png",
-  "prevoyance-independant": "/blog/prevoyance.png",
-  "mutuelle-auto-entrepreneur": "/blog/mutuelle.png",
-  "optimisation-fiscale-freelance": "/blog/fiscalite.png",
-  "protection-sociale-independant": "/blog/protection.png",
-  "acre-2026-reduction-exoneration": "/blog/acre-2026.png",
-  "facture-electronique-independants-2026": "/blog/facture-electronique.png",
-  "micro-entrepreneur-2026-plafonds-cotisations": "/blog/micro-2026.png",
-};
 
 function anchor(t: string) {
   return t
@@ -37,7 +28,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   const a = getArticle(params.slug);
   if (!a) return {};
   const url = `https://avenlib.fr/blog/${a.slug}`;
-  const cover = `https://avenlib.fr${COVERS[a.slug]}`;
+  const cover = `https://avenlib.fr${couverture(a.slug)}`;
   return {
     title: a.titre,
     description: a.description,
@@ -84,12 +75,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-6" style={{ color: "#2C2C2A" }}>{a.titre}</h1>
             <p className="text-lg sm:text-xl leading-relaxed mb-10" style={{ color: "#4A4A47" }}>{a.intro}</p>
             <Image
-              src={COVERS[a.slug]}
+              src={couverture(a.slug)}
               alt={a.titre}
               width={1200}
               height={630}
               priority
-              className="w-full h-auto rounded-3xl"
+              className="aspect-[1200/630] w-full h-auto rounded-3xl object-cover"
             />
           </div>
         </section>

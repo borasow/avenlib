@@ -1,15 +1,15 @@
 "use client";
-import { Briefcase, CalendarClock, Check, Scale, ShieldPlus, Target, User, Users, Wallet, type LucideIcon } from "lucide-react";
+import { Check, Target } from "lucide-react";
 import type { DiagnosticAnswers } from "@/lib/scoring";
 
-const FAITS: { key: keyof DiagnosticAnswers; label: string; Icone: LucideIcon }[] = [
-  { key: "statut", label: "Statut", Icone: Scale },
-  { key: "secteur", label: "Secteur", Icone: Briefcase },
-  { key: "anciennete", label: "Ancienneté", Icone: CalendarClock },
-  { key: "revenus", label: "Revenus annuels", Icone: Wallet },
-  { key: "situation_familiale", label: "Situation", Icone: Users },
-  { key: "age", label: "Âge", Icone: User },
-  { key: "prevoyance_niveau", label: "Prévoyance actuelle", Icone: ShieldPlus },
+const FAITS: { key: keyof DiagnosticAnswers; label: string }[] = [
+  { key: "statut", label: "Statut" },
+  { key: "secteur", label: "Secteur" },
+  { key: "anciennete", label: "Ancienneté" },
+  { key: "revenus", label: "Revenus annuels" },
+  { key: "situation_familiale", label: "Situation" },
+  { key: "age", label: "Âge" },
+  { key: "prevoyance_niveau", label: "Prévoyance actuelle" },
 ];
 
 export default function ProfilCompte({ answers }: { answers: DiagnosticAnswers }) {
@@ -18,39 +18,34 @@ export default function ProfilCompte({ answers }: { answers: DiagnosticAnswers }
   const objectifs = answers.objectifs ?? [];
 
   return (
-    <section className="rounded-2xl bg-white p-6 sm:p-7" style={{ border: "1px solid #EEECE6" }} aria-labelledby="profil-titre">
-      <h2 id="profil-titre" className="text-lg sm:text-xl font-bold mb-5" style={{ color: "#2C2C2A" }}>Ton profil</h2>
+    <section className="mt-10" aria-labelledby="profil-titre">
+      <h2 id="profil-titre" className="font-titre text-2xl mb-4" style={{ color: "#2C2C2A" }}>Ton profil</h2>
 
-      <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
-        {faits.map(({ key, label, Icone }) => {
+      <dl className="border-t" style={{ borderColor: "#2C2C2A" }}>
+        {faits.map(({ key, label }) => {
           const val = answers[key];
           return (
-            <div key={key} className="flex items-center gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ backgroundColor: "#EEF6F2", color: "#15805F" }}>
-                <Icone size={19} />
-              </span>
-              <div className="min-w-0">
-                <dt className="text-xs" style={{ color: "#6B6B67" }}>{label}</dt>
-                <dd className="font-semibold leading-snug" style={{ color: "#2C2C2A" }}>{Array.isArray(val) ? val.join(", ") : val}</dd>
-              </div>
+            <div key={key} className="flex items-baseline justify-between gap-6 border-b py-3" style={{ borderColor: "#D9D6CB" }}>
+              <dt className="text-sm" style={{ color: "#5A5A56" }}>{label}</dt>
+              <dd className="text-right font-semibold" style={{ color: "#2C2C2A" }}>{Array.isArray(val) ? val.join(", ") : val}</dd>
             </div>
           );
         })}
       </dl>
 
-      <div className="mt-6 pt-6 grid gap-6 sm:grid-cols-2" style={{ borderTop: "1px solid #F1EFE8" }}>
+      <div className="mt-8 grid gap-8 sm:grid-cols-2">
         <div>
           <h3 className="font-semibold mb-3" style={{ color: "#2C2C2A" }}>Déjà en place</h3>
           {enPlace.length > 0 ? (
             <ul className="flex flex-wrap gap-2">
               {enPlace.map((item) => (
-                <li key={item} className="inline-flex items-center gap-1.5 rounded-full py-1.5 pl-2.5 pr-3.5 text-sm" style={{ backgroundColor: "#E1F5EE", color: "#0F5C46" }}>
+                <li key={item} className="inline-flex items-center gap-1.5 rounded-full py-1.5 pl-2.5 pr-3.5 text-sm" style={{ backgroundColor: "#DDF1E8", color: "#0E3B32" }}>
                   <Check size={14} strokeWidth={3} /> {item}
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="text-sm" style={{ color: "#6B6B67" }}>Rien de renseigné pour l&apos;instant.</p>
+            <p className="text-sm" style={{ color: "#5A5A56" }}>Rien de renseigné pour l&apos;instant.</p>
           )}
         </div>
         <div>
@@ -58,13 +53,13 @@ export default function ProfilCompte({ answers }: { answers: DiagnosticAnswers }
           {objectifs.length > 0 ? (
             <ul className="flex flex-wrap gap-2">
               {objectifs.map((obj) => (
-                <li key={obj} className="inline-flex items-center gap-1.5 rounded-full py-1.5 pl-2.5 pr-3.5 text-sm" style={{ border: "1px solid #E3E0D6", color: "#2C2C2A", backgroundColor: "#FAF9F5" }}>
+                <li key={obj} className="inline-flex items-center gap-1.5 rounded-full bg-white py-1.5 pl-2.5 pr-3.5 text-sm" style={{ color: "#2C2C2A", boxShadow: "0 1px 2px rgba(31,74,63,0.1)" }}>
                   <Target size={14} style={{ color: "#15805F" }} /> {obj}
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="text-sm" style={{ color: "#6B6B67" }}>Aucun objectif renseigné.</p>
+            <p className="text-sm" style={{ color: "#5A5A56" }}>Aucun objectif renseigné.</p>
           )}
         </div>
       </div>

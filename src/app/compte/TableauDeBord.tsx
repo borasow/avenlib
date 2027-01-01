@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
-import { ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
-import { ICONES, NIVEAU } from "@/components/domaineUi";
+import { ArrowRight, ChevronRight } from "lucide-react";
+import { NIVEAU } from "@/components/domaineUi";
 import type { ScoreDomaine } from "@/lib/scoring";
 
 export default function TableauDeBord({ scores, entete = true }: { scores: Record<string, ScoreDomaine>; entete?: boolean }) {
@@ -58,39 +58,31 @@ export default function TableauDeBord({ scores, entete = true }: { scores: Recor
       {prioriteUrgente && (
         <Link
           href={`/resultats/${priorite.key}`}
-          className="group mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl bg-white p-5 transition-shadow hover:shadow-md"
-          style={{ border: "1px solid #EEECE6", borderLeft: `5px solid ${NIVEAU[priorite.niveau].bar}` }}
+          className="group mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl bg-white p-6 transition-transform hover:-translate-y-0.5"
+          style={{ boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}
         >
           <div className="min-w-0">
-            <p className="text-sm" style={{ color: "#6B6B67" }}>À traiter en premier</p>
-            <p className="font-titre text-xl" style={{ color: "#2C2C2A" }}>{priorite.titre}</p>
-            <p className="text-sm mt-0.5 line-clamp-2" style={{ color: "#4B4B47" }}>{priorite.message}</p>
+            <p className="text-sm font-semibold" style={{ color: "#5A5A56" }}>À traiter en premier</p>
+            <p className="font-titre text-2xl mt-1"><span className="surligne">{priorite.titre}</span></p>
+            <p className="text-sm mt-2 line-clamp-2" style={{ color: "#5A5A56" }}>{priorite.message}</p>
           </div>
-          <span className="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-bold text-white" style={{ backgroundColor: "#15805F" }}>
+          <span className="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-full px-5 py-3 text-sm font-semibold text-white" style={{ backgroundColor: "#15805F" }}>
             Voir le plan <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" />
           </span>
         </Link>
       )}
 
       {/* Domaines */}
-      <ul className="mt-3 overflow-hidden rounded-2xl bg-white" style={{ border: "1px solid #EEECE6" }}>
-        {lignes.map((l, i) => {
+      <ul className="mt-6 border-t" style={{ borderColor: "#2C2C2A" }}>
+        {lignes.map((l) => {
           const N = NIVEAU[l.niveau];
-          const Icone = ICONES[l.key] ?? ShieldCheck;
           return (
-            <li key={l.key} style={i > 0 ? { borderTop: "1px solid #F1EFE8" } : undefined}>
-              <Link href={`/resultats/${l.key}`} className="group flex items-center gap-4 px-5 py-4 transition-colors hover:bg-[#FAF9F5]">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ backgroundColor: N.bg, color: N.fg }}>
-                  <Icone size={20} strokeWidth={2} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block font-semibold" style={{ color: "#2C2C2A" }}>{l.titre}</span>
-                  <span className="mt-1.5 flex items-center gap-3">
-                    <span className="h-1.5 w-24 sm:w-32 overflow-hidden rounded-full" style={{ backgroundColor: "#EEECE6" }}>
-                      <span className="block h-full rounded-full" style={{ width: `${Math.max(6, Math.min(100, l.score))}%`, backgroundColor: N.bar }} />
-                    </span>
-                    <span className="text-xs font-semibold rounded-full px-2.5 py-0.5" style={{ backgroundColor: N.bg, color: N.fg }}>{N.label}</span>
-                  </span>
+            <li key={l.key} className="border-b" style={{ borderColor: "#D9D6CB" }}>
+              <Link href={`/resultats/${l.key}`} className="group flex items-center gap-4 py-4 transition-colors hover:bg-[#E9E6DC]/60 -mx-3 px-3 rounded-lg">
+                <span className="min-w-0 flex-1 text-[17px] font-semibold" style={{ color: "#2C2C2A", letterSpacing: "-0.01em" }}>{l.titre}</span>
+                <span className="flex shrink-0 items-center gap-2 text-sm" style={{ color: "#5A5A56" }}>
+                  <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: N.bar }} aria-hidden />
+                  {N.label}
                 </span>
                 <ChevronRight size={18} className="shrink-0 transition-transform group-hover:translate-x-0.5" style={{ color: "#A8A6A0" }} />
               </Link>

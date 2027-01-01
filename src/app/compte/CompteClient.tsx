@@ -26,7 +26,7 @@ export default function CompteClient() {
 
   if (!profile) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+      <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center" style={{ backgroundColor: "#F1EFE8" }}>
         <div
           className="w-16 h-16 rounded-full flex items-center justify-center mb-6"
           style={{ backgroundColor: "#EFF9F5" }}
@@ -39,7 +39,7 @@ export default function CompteClient() {
         <p className="text-secondary mb-8 max-w-sm">
           Fais ton bilan pour créer ton profil et accéder à ton tableau de bord.
         </p>
-        <BilanLink className="inline-flex items-center gap-2 px-6 py-3 rounded-btn text-white font-semibold"
+        <BilanLink className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-white font-semibold"
           style={{ backgroundColor: "#15805F" }} label="Faire mon bilan" icon={<ArrowRight size={18} />} />
       </div>
     );
@@ -48,19 +48,19 @@ export default function CompteClient() {
   const scores = calculerScores(profile.answers);
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#F1EFE8" }}>
       <div className="max-w-3xl mx-auto px-6 py-12">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-10">
           <div>
-            <h1 className="text-2xl sm:text-3xl font-bold mb-1" style={{ color: "#2C2C2A" }}>
+            <h1 className="text-4xl sm:text-5xl leading-[1.06] mb-2" style={{ color: "#2C2C2A" }}>
               Bonjour {profile.prenom.charAt(0).toUpperCase() + profile.prenom.slice(1)}
             </h1>
-            <p className="text-secondary text-sm">Voici ton espace personnel Avenlib</p>
+            <p className="text-base" style={{ color: "#5A5A56" }}>Voici ton espace personnel Avenlib.</p>
           </div>
           <button
             onClick={handleReset}
-            className="flex items-center gap-2 text-sm text-secondary hover:text-secondary transition-colors border border-gray-200 rounded-btn px-3 py-2 self-start shrink-0"
+            className="flex items-center gap-2 text-sm font-semibold rounded-full bg-white px-4 py-2.5 self-start shrink-0 transition-transform hover:-translate-y-0.5" style={{ color: "#2C2C2A", boxShadow: "0 1px 2px rgba(31,74,63,0.1)" }}
           >
             <RefreshCw size={14} /> Mettre à jour mon bilan
           </button>

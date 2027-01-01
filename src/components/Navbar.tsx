@@ -206,8 +206,8 @@ export default function Navbar() {
       {/* Mobile menu */}
       {mobileOpen && (
         <div
-          className="xl:hidden px-6 pb-5 flex flex-col gap-4"
-          style={{ backgroundColor: "#F1EFE8", borderTop: "0.5px solid #D3D1C7" }}
+          className="xl:hidden px-6 pb-5 pt-4 flex flex-col gap-4 overflow-y-auto overscroll-contain"
+          style={{ backgroundColor: "#F1EFE8", borderTop: "1px solid #D9D6CB", maxHeight: "calc(100dvh - 64px)" }}
         >
           {NAV_LINKS.slice(0, 3).map((l) => (
             <Link key={l.label} href={l.href} className="py-1 transition-opacity hover:opacity-70" style={linkStyle} onClick={() => setMobileOpen(false)}>
@@ -215,9 +215,15 @@ export default function Navbar() {
             </Link>
           ))}
 
-          <div>
-            <Link href="/outils" style={linkStyle} className="py-1 block" onClick={() => setMobileOpen(false)}>Calculateur Avenlib</Link>
-            <div className="pl-3 flex flex-col gap-2 mt-1">
+          <details className="group">
+            <summary className="flex cursor-pointer list-none items-center justify-between py-1" style={linkStyle}>
+              Calculateur Avenlib
+              <ChevronDown size={18} className="transition-transform group-open:rotate-180" />
+            </summary>
+            <div className="pl-3 flex flex-col gap-2 mt-2">
+              <Link href="/outils" className="text-sm font-semibold py-1" style={{ color: "#15805F" }} onClick={() => setMobileOpen(false)}>
+                Voir tous les calculateurs
+              </Link>
               {CALCULATEURS.map((c) =>
                 c.href ? (
                   <Link key={c.label} href={c.href} className="text-sm font-medium py-1" style={{ color: "#2C2C2A" }} onClick={() => setMobileOpen(false)}>
@@ -228,7 +234,7 @@ export default function Navbar() {
                 )
               )}
             </div>
-          </div>
+          </details>
 
           {NAV_LINKS.slice(3).map((l) => (
             <Link key={l.label} href={l.href} className="py-1 transition-opacity hover:opacity-70" style={linkStyle} onClick={() => setMobileOpen(false)}>

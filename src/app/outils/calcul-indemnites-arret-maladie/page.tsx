@@ -36,7 +36,7 @@ export default function PageCalculateur() {
         <section className="max-w-3xl mx-auto px-6 pb-12">
           <div className="rounded-3xl p-8 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)", color: "#4B4B47" }}>
             <h2 className="text-xl font-bold" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
-            <p>L&apos;indemnité journalière correspond à 1/730 de ton revenu annuel moyen des 3 dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 060 €), soit 65,84 € brut par jour au maximum. Elle démarre après 3 jours de carence.</p>
+            <p>L&apos;indemnité journalière correspond à 1/730 de ton revenu annuel moyen des 3 dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 900 €), soit 66,99 € brut par jour au maximum. Elle démarre après 3 jours de carence.</p>
             <p>Pour un micro-entrepreneur, le revenu retenu est le chiffre d&apos;affaires moins l&apos;abattement forfaitaire (71 % vente, 50 % services, 34 % libéral BNC).</p>
             <h2 className="text-xl font-bold pt-2" style={{ color: "#2C2C2A" }}>Ce que cet outil ne couvre pas</h2>
             <ul className="list-disc pl-5 space-y-1">
@@ -45,7 +45,7 @@ export default function PageCalculateur() {
               <li>Montants bruts, avant prélèvements sociaux.</li>
               <li>Les professions libérales réglementées (médecins, avocats, architectes...) relèvent d&apos;une caisse propre, aux règles différentes.</li>
             </ul>
-            <p style={{ color: "#6B6B67" }}>Information générale, pas un conseil personnalisé. Chiffres 2026, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier. Sources : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36708" target="_blank" rel="noopener noreferrer" className="underline">service-public.gouv.fr</a>, ameli.fr.</p>
+            <p style={{ color: "#6B6B67" }}>Information générale, pas un conseil personnalisé. Chiffres 2027, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier. Sources : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36708" target="_blank" rel="noopener noreferrer" className="underline">service-public.gouv.fr</a>, ameli.fr.</p>
           </div>
         </section>
         <OutilSuite slug="calcul-indemnites-arret-maladie" />

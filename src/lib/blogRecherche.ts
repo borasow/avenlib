@@ -11,15 +11,15 @@ export const ARTICLES_RECHERCHE: Article[] = [
     "lecture": "6 min",
     "intro": "Un auto-entrepreneur qui tombe malade touche bien des indemnités, mais elles sont plafonnées et ne démarrent pas tout de suite. Voici comment elles se calculent, ce qu'il faut pour y avoir droit, et ce que cela représente concrètement.",
     "aretenir": [
-      "Le maximum est de 65,84 € brut par jour en 2026.",
+      "Le maximum est de 66,99 € brut par jour en 2027.",
       "Les 3 premiers jours d'arrêt ne sont pas indemnisés.",
       "Il faut au moins 12 mois d'affiliation et un revenu minimal."
     ],
     "sections": [
       {
-        "titre": "Le montant : au maximum 65,84 € par jour",
+        "titre": "Le montant : au maximum 66,99 € par jour",
         "paragraphes": [
-          "L'indemnité journalière d'un indépendant affilié à la Sécurité sociale des indépendants est plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence. Le montant exact correspond à 1/730 de votre revenu annuel moyen des trois dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 060 €).",
+          "L'indemnité journalière d'un indépendant affilié à la Sécurité sociale des indépendants est plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence. Le montant exact correspond à 1/730 de votre revenu annuel moyen des trois dernières années, dans la limite du plafond annuel de la Sécurité sociale (48 900 €).",
           "Pour un micro-entrepreneur, le revenu retenu est le chiffre d'affaires moins l'abattement forfaitaire : 71 % pour la vente, 50 % pour les services, 34 % pour les professions libérales relevant des BNC. Un chiffre d'affaires modeste donne donc une indemnité bien inférieure au maximum."
         ]
       },
@@ -38,7 +38,7 @@ export const ARTICLES_RECHERCHE: Article[] = [
       {
         "titre": "Et si l'indemnité ne suffit pas",
         "paragraphes": [
-          "Avec un maximum de 65,84 € par jour, l'écart avec votre niveau de vie peut être important. Une prévoyance individuelle peut verser un complément. Le calculateur d'arrêt maladie estime votre indemnité, et celui de prévoyance chiffre le montant à garantir."
+          "Avec un maximum de 66,99 € par jour, l'écart avec votre niveau de vie peut être important. Une prévoyance individuelle peut verser un complément. Le calculateur d'arrêt maladie estime votre indemnité, et celui de prévoyance chiffre le montant à garantir."
         ]
       }
     ],
@@ -492,7 +492,7 @@ export const ARTICLES_RECHERCHE: Article[] = [
       {
         "titre": "Pourquoi y penser",
         "paragraphes": [
-          "La Sécurité sociale verse des indemnités plafonnées (65,84 € brut par jour au maximum en 2026, après 3 jours de carence). Une prévoyance complète cet écart et peut verser une rente en cas d'invalidité durable."
+          "La Sécurité sociale verse des indemnités plafonnées (66,99 € brut par jour au maximum en 2027, après 3 jours de carence). Une prévoyance complète cet écart et peut verser une rente en cas d'invalidité durable."
         ]
       },
       {

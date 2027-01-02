@@ -99,7 +99,7 @@ export default function PageEpargne() {
                 <div>
                   <h3 className="text-lg font-semibold mb-2" style={{ color: "#2C2C2A" }}>Le PEA : investir en actions avec une fiscalité allégée</h3>
                   <p>
-                    Le Plan d'Épargne en Actions permet d'investir en actions européennes avec une exonération totale d'impôt sur les plus-values après 5 ans de détention (hors prélèvements sociaux à 17,2 %). Plafonné à 150 000 € de versements, le PEA est idéal pour les indépendants qui veulent investir à long terme avec une fiscalité maîtrisée.
+                    Le Plan d'Épargne en Actions permet d'investir en actions européennes avec une exonération totale d'impôt sur les plus-values après 5 ans de détention (hors prélèvements sociaux à 18,6 % depuis 2026). Plafonné à 150 000 € de versements, le PEA est idéal pour les indépendants qui veulent investir à long terme avec une fiscalité maîtrisée.
                   </p>
                 </div>
 

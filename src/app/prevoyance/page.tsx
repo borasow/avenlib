@@ -38,7 +38,7 @@ export default function PagePrevoyance() {
         <section className="max-w-3xl mx-auto px-6 pb-12">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {[
-              { chiffre: "65,84 €", label: "Indemnité journalière maximale en 2026 pour un indépendant au SSI (brut)" },
+              { chiffre: "66,99 €", label: "Indemnité journalière maximale en 2027 pour un indépendant au SSI (brut)" },
               { chiffre: "3 jours", label: "De carence avant le début de l'indemnisation" },
               { chiffre: "12 mois", label: "D'affiliation continue nécessaires pour ouvrir droit aux indemnités" },
             ].map((s) => (

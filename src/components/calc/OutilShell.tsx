@@ -40,7 +40,7 @@ export default function OutilShell({ slug, children, methode }: { slug: string; 
           <div className="rounded-3xl p-8 md:p-10 space-y-4 text-sm leading-relaxed" style={{ backgroundColor: "#FFFFFF", color: "#4B4B47", boxShadow: "0 1px 2px rgba(31,74,63,0.06), 0 12px 32px -16px rgba(31,74,63,0.18)" }}>
             <h2 className="text-2xl" style={{ color: "#2C2C2A" }}>Comment c&apos;est calculé</h2>
             {methode}
-            <p style={{ color: "#6B6B67" }}>Estimation indicative, pas un conseil personnalisé. Chiffres 2026, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier.</p>
+            <p style={{ color: "#6B6B67" }}>Estimation indicative, pas un conseil personnalisé. Chiffres 2027, mis à jour le {MAJ_CHIFFRES}, revérifiés chaque 1er janvier.</p>
             {(SOURCES[slug] ?? []).length > 0 && (
               <p style={{ color: "#6B6B67" }}>
                 Sources :{" "}

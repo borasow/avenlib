@@ -1,9 +1,9 @@
 // Calcul des indemnités journalières (IJ) maladie des indépendants affiliés à la Sécurité sociale des indépendants (SSI).
 // Sources : ameli.fr (travailleurs indépendants, indemnités journalières), service-public.fr.
-// Valeurs 2026. À revérifier chaque 1er janvier.
+// PASS et plafond 2027. Minimums et seuil d'ouverture : valeurs 2026, non revérifiées pour 2027. À revérifier chaque 1er janvier.
 
-export const PASS = 48060; // plafond annuel de la Sécurité sociale
-export const IJ_MAX = 65.84; // PASS / 730, brut par jour
+export const PASS = 48900; // plafond annuel de la Sécurité sociale
+export const IJ_MAX = 66.99; // PASS / 730 (48 900 / 730 = 66,986), brut par jour
 export const IJ_MIN_ENTREPRENEUR = 26.33;
 export const IJ_MIN_MICRO = 6.27;
 // Seuil d'ouverture des droits : 10 % de la moyenne des PASS des 3 années précédentes ((43 992 + 46 368 + 47 100) / 3 = 45 820 → 4 582 €).

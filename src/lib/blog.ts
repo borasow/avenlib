@@ -534,7 +534,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "Que se passe-t-il si vous ne pouvez plus travailler",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Vos charges, elles, continuent : loyer, logement, assurances, logiciels et abonnements. Un graphiste qui ne peut plus dessiner pendant plusieurs semaines voit son activité s'arrêter net, d'où l'intérêt d'examiner une prévoyance."
         ]
       },
@@ -592,7 +592,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "Un bon TJM ne change pas l'indemnité d'arrêt",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Un développeur qui facture bien mais tombe malade verra donc un écart important entre ses revenus habituels et ses indemnités. La prévoyance sert à combler cette différence."
         ]
       },
@@ -649,7 +649,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "L'arrêt maladie, le risque sous-estimé",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Pour un consultant qui facture à la journée, chaque jour d'arrêt est un jour sans facture. Calculez ce qu'il vous manque avec le calculateur d'indemnités."
         ]
       },
@@ -707,7 +707,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "Quand le corps ne suit plus",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Pour un artisan, la prévoyance est donc un sujet central. Elle prévoit des indemnités complémentaires et, selon les contrats, une rente en cas d'invalidité."
         ]
       },
@@ -771,7 +771,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "En cas d'arrêt maladie",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Une séance ou un mariage manqué, c'est aussi un client à rembourser ou à reporter. Mesurez l'écart avec le calculateur d'indemnités."
         ]
       },
@@ -829,7 +829,7 @@ const ARTICLES_BASE: Article[] = [
       {
         "titre": "Se protéger en cas d'arrêt",
         "paragraphes": [
-          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.",
+          "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants perçoit une indemnité journalière plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.",
           "Une formation annulée pour cause de maladie, c'est un revenu perdu. La prévoyance peut prendre le relais, à condition de choisir une franchise et un niveau d'indemnisation adaptés."
         ]
       },

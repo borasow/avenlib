@@ -22,7 +22,7 @@ export default function PageOutils() {
             Calculateur Avenlib
           </p>
           <h1 className="text-4xl sm:text-6xl leading-[1.05] mb-5" style={{ color: "#2C2C2A" }}>Tous tes chiffres d&apos;indépendant, au même endroit</h1>
-          <p className="text-lg leading-relaxed max-w-2xl" style={{ color: "#6B6B67" }}>Des calculateurs gratuits, basés sur les règles 2026.</p>
+          <p className="text-lg leading-relaxed max-w-2xl" style={{ color: "#6B6B67" }}>Des calculateurs gratuits, basés sur les règles 2027.</p>
         </section>
         <section className="max-w-5xl mx-auto px-6 pb-20 space-y-12">
           {themes.map((t) => (

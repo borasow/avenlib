@@ -4,7 +4,7 @@ type Ligne = { nom: string; fait: string; etat: string; couleur: string };
 
 const LIGNES: Ligne[] = [
   { nom: "Retraite", fait: "environ 620 € par mois", etat: "urgent", couleur: "#D2554B" },
-  { nom: "Arrêt maladie", fait: "65,84 € par jour au maximum", etat: "urgent", couleur: "#D2554B" },
+  { nom: "Arrêt maladie", fait: "66,99 € par jour au maximum", etat: "urgent", couleur: "#D2554B" },
   { nom: "Santé", fait: "mutuelle à comparer", etat: "à optimiser", couleur: "#E0A526" },
   { nom: "Fiscalité", fait: "régime à vérifier", etat: "à optimiser", couleur: "#E0A526" },
   { nom: "Banque pro", fait: "compte séparé en place", etat: "en ordre", couleur: "#2E9E78" },

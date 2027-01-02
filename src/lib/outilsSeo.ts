@@ -10,12 +10,12 @@ export interface OutilSeo {
   articles: string[];
 }
 
-const IJ = "65,84 € brut par jour en 2026, après 3 jours de carence";
+const IJ = "66,99 € brut par jour en 2027, après 3 jours de carence";
 
 export const OUTILS_SEO: Record<string, OutilSeo> = {
   "calcul-indemnites-arret-maladie": {
     seoTitre: "Arrêt maladie indépendant : calcul des indemnités 2026",
-    seoDescription: "Combien touche un indépendant en arrêt maladie ? Calcule tes indemnités journalières 2026 (jusqu'à 65,84 € par jour, 3 jours de carence) et ton manque à gagner.",
+    seoDescription: "Combien touche un indépendant en arrêt maladie ? Calcule tes indemnités journalières 2027 (jusqu'à 66,99 € par jour, 3 jours de carence) et ton manque à gagner.",
     faq: [
       { q: "Combien touche un indépendant en arrêt maladie ?", r: `L'indemnité journalière d'un indépendant affilié à la Sécurité sociale des indépendants est plafonnée à ${IJ}. Le montant exact dépend de tes revenus passés.` },
       { q: "Les 3 jours de carence sont-ils indemnisés ?", r: "Non. Les indemnités ne démarrent qu'après ces 3 jours, tu les supportes donc sur tes revenus ou ton épargne." },
@@ -74,8 +74,8 @@ export const OUTILS_SEO: Record<string, OutilSeo> = {
     articles: ["calculer-tjm-freelance-exemple", "developpeur-freelance-protection-sociale", "consultant-independant-protection-sociale", "graphiste-freelance-protection-revenus"],
   },
   "calcul-impot-revenu": {
-    seoTitre: "Calcul de l'impôt sur le revenu 2026 : barème et parts",
-    seoDescription: "Estime ton impôt sur le revenu avec le barème 2026 (revenus 2025), le nombre de parts et le quotient familial. Simulateur gratuit.",
+    seoTitre: "Calcul de l'impôt sur le revenu 2027 : barème et parts",
+    seoDescription: "Estime ton impôt sur le revenu avec le barème 2027 (revenus 2026), le nombre de parts et le quotient familial. Simulateur gratuit.",
     faq: [
       { q: "Comment est calculé l'impôt sur le revenu ?", r: "Le revenu imposable est divisé par le nombre de parts, le barème progressif par tranches s'applique à chaque part, puis le résultat est multiplié par le nombre de parts." },
       { q: "Le quotient familial est-il limité ?", r: "Oui, l'avantage procuré par les demi-parts supplémentaires est plafonné. L'outil applique ce plafonnement." },

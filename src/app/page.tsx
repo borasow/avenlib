@@ -70,7 +70,7 @@ const faq = [
 // Cas concrets tirés des calculateurs (chiffres 2026 vérifiés, exemples libellés comme tels)
 const CAS = [
   { slug: "freelance-vs-salarie", tag: "Freelance ou CDI", chiffre: "283 €", unite: "par jour", texte: "À facturer pour égaler 45 000 € brut en CDI (exemple, micro-entrepreneur BNC).", cta: "Calculer mon TJM" },
-  { slug: "calcul-indemnites-arret-maladie", tag: "Arrêt maladie", chiffre: "65,84 €", unite: "par jour, au maximum", texte: "Indemnité journalière d'un indépendant en 2026, après 3 jours de carence.", cta: "Estimer mes indemnités" },
+  { slug: "calcul-indemnites-arret-maladie", tag: "Arrêt maladie", chiffre: "66,99 €", unite: "par jour, au maximum", texte: "Indemnité journalière d'un indépendant en 2027, après 3 jours de carence.", cta: "Estimer mes indemnités" },
   { slug: "seuil-tva-independant", tag: "TVA", chiffre: "37 500 €", unite: "de chiffre d'affaires", texte: "Seuil de la franchise de TVA en prestation de services. Au-delà, tu factures la TVA.", cta: "Vérifier mon seuil" },
   { slug: "echeances-independant", tag: "Échéances", chiffre: "5 jours", unite: "avant chaque date", texte: "On t'envoie un rappel par email pour l'Urssaf, les impôts et la CFE.", cta: "Recevoir mes rappels" },
 ];
@@ -306,7 +306,7 @@ export default function Home() {
               {[
                 { chiffre: "13,5 %", label: "des personnes en emploi en France sont indépendantes (Insee, 2025)" },
                 { chiffre: "3 jours", label: "de carence avant toute indemnité en arrêt maladie" },
-                { chiffre: "65,84 €", label: "indemnité journalière maximale par jour en 2026 (SSI)" },
+                { chiffre: "66,99 €", label: "indemnité journalière maximale par jour en 2027 (SSI)" },
                 { chiffre: "9", label: "domaines analysés par ton bilan, en 3 minutes" },
               ].map((s, i) => (
                 <div

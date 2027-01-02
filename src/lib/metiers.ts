@@ -14,7 +14,7 @@ export interface Metier {
 }
 
 const COMMUN_IJ =
-  "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants touche une indemnité plafonnée à 65,84 € brut par jour en 2026, après 3 jours de carence.";
+  "En arrêt maladie, un indépendant affilié à la Sécurité sociale des indépendants touche une indemnité plafonnée à 66,99 € brut par jour en 2027, après 3 jours de carence.";
 
 export const METIERS: Metier[] = [
   {

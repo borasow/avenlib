@@ -1,7 +1,7 @@
-// Calculs des outils Avenlib. Valeurs 2026, à revérifier chaque 1er janvier.
+// Calculs des outils Avenlib. Valeurs 2027, à revérifier chaque 1er janvier.
 // Sources : economie.gouv.fr (taux micro), service-public.gouv.fr (barème IR), Assurance retraite / Urssaf (retraite, RCI).
 
-export const PASS_2026 = 48060;
+export const PASS_2027 = 48900;
 
 export type RegimeMicro = "vente" | "service" | "bnc" | "cipav";
 
@@ -12,15 +12,15 @@ export const MICRO: Record<RegimeMicro, { label: string; cotis: number; cfp: num
   cipav: { label: "Professions libérales réglementées, Cipav (BNC)", cotis: 0.232, cfp: 0.002, abatt: 0.34, vl: 0.022 },
 };
 
-// ---------- Impôt sur le revenu (barème 2026, revenus 2025) ----------
+// ---------- Impôt sur le revenu (barème 2027, revenus 2026) ----------
 const TRANCHES: [number, number][] = [
-  [11600, 0],
-  [29579, 0.11],
-  [84577, 0.3],
-  [181917, 0.41],
+  [11855, 0],
+  [30230, 0.11],
+  [86438, 0.3],
+  [185919, 0.41],
   [Infinity, 0.45],
 ];
-const PLAFOND_DEMI_PART = 1807;
+const PLAFOND_DEMI_PART = 1847;
 
 export function bareme(quotient: number): number {
   let impot = 0;
@@ -131,9 +131,9 @@ export const RETRAITE = { taux: 0.5, trimestresTauxPlein: 172, valeurPointRCI: 1
 export function retraiteSsi(revenuAnnuel: number, trimestresValides: number, anneesRestantes: number) {
   const revenu = Math.max(0, revenuAnnuel);
   const trimestres = Math.min(RETRAITE.trimestresTauxPlein, Math.max(0, trimestresValides) + 4 * Math.max(0, anneesRestantes));
-  const ram = Math.min(revenu, PASS_2026);
+  const ram = Math.min(revenu, PASS_2027);
   const base = ram * RETRAITE.taux * (trimestres / RETRAITE.trimestresTauxPlein);
-  const cotisRci = Math.min(revenu, PASS_2026) * RETRAITE.cotisRCI1 + Math.max(0, Math.min(revenu, 4 * PASS_2026) - PASS_2026) * RETRAITE.cotisRCI2;
+  const cotisRci = Math.min(revenu, PASS_2027) * RETRAITE.cotisRCI1 + Math.max(0, Math.min(revenu, 4 * PASS_2027) - PASS_2027) * RETRAITE.cotisRCI2;
   const annees = trimestres / 4;
   const points = (cotisRci / RETRAITE.achatPointRCI) * annees;
   const complementaire = points * RETRAITE.valeurPointRCI;

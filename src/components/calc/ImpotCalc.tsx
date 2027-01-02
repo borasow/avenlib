@@ -10,7 +10,7 @@ export default function ImpotCalc() {
   const impot = impotRevenu(revenu, parts, couple);
   const base = couple ? 2 : 1;
   const p = Math.max(base, parts);
-  const tmi = [0, 0.11, 0.3, 0.41, 0.45].find((_, i) => (revenu / p) <= [11600, 29579, 84577, 181917, Infinity][i]) ?? 0.45;
+  const tmi = [0, 0.11, 0.3, 0.41, 0.45].find((_, i) => (revenu / p) <= [11855, 30230, 86438, 185919, Infinity][i]) ?? 0.45;
   void bareme;
   return (
     <Layout
@@ -28,7 +28,7 @@ export default function ImpotCalc() {
           { l: "Quotient familial", v: eur(revenu / p) },
           { l: "Taux moyen d'imposition", v: revenu ? (impot / revenu * 100).toFixed(1).replace(".", ",") + " %" : "0 %", strong: true },
         ]} />
-        <Note>Barème 2026 (revenus 2025). Hors décote, réductions et crédits d&apos;impôt, qui peuvent faire baisser le montant.</Note>
+        <Note>Barème 2027 (revenus 2026). Hors décote, réductions et crédits d&apos;impôt, qui peuvent faire baisser le montant.</Note>
         <Cta pitch="Certains dispositifs, comme le PER, peuvent réduire cet impôt : à voir selon ta situation." />
       </>}
     />
